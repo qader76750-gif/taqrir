@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاضرة ٣١ في علم الأصول | مزايا تقسيمَي الشهيد الصدر والإشكال الأوّل المشترك — آية الله الشيخ محسن الأراكي</title>
+  <style>
+    /* =====================================================================
+       1. المتغيرات اللونية والسمات الثلاث (مستقلة بالكامل بدون إنترنت)
+       ===================================================================== */
+    :root,
+    [data-theme="emerald"] {
+      --bg-page: #f4f7f5;
+      --bg-surface: #ffffff;
+      --bg-subtle: #edf3ef;
+      --bg-hero-1: #0c4a38;
+      --bg-hero-2: #062b20;
+      --text-main: #18231f;
+      --text-muted: #4b5d56;
+      --primary: #0f513e;
+      --primary-light: #e4f1ec;
+      --accent: #b8862d;
+      --accent-light: #fbf4e4;
+      --danger: #9f1239;
+      --danger-light: #fff1f3;
+      --border: #d5e2db;
+      --shadow: 0 8px 24px rgba(12, 74, 56, 0.08);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #f2f7f4;
+      --canvas-primary: #0f513e;
+      --canvas-accent: #b8862d;
+      --canvas-text: #18231f;
+      --canvas-muted: #4b5d56;
+    }
+
+    [data-theme="azure"] {
+      --bg-page: #f2f6fb;
+      --bg-surface: #ffffff;
+      --bg-subtle: #e7f0fa;
+      --bg-hero-1: #124378;
+      --bg-hero-2: #082342;
+      --text-main: #132238;
+      --text-muted: #485d78;
+      --primary: #144d8a;
+      --primary-light: #e2eefb;
+      --accent: #c77d14;
+      --accent-light: #fef6e7;
+      --danger: #b42336;
+      --danger-light: #fff1f2;
+      --border: #cddceb;
+      --shadow: 0 8px 24px rgba(18, 67, 120, 0.09);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #eef4fb;
+      --canvas-primary: #144d8a;
+      --canvas-accent: #c77d14;
+      --canvas-text: #132238;
+      --canvas-muted: #485d78;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0c1220;
+      --bg-surface: #141d30;
+      --bg-subtle: #1c2842;
+      --bg-hero-1: #182947;
+      --bg-hero-2: #0a101d;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-light: #162a45;
+      --accent: #f59e0b;
+      --accent-light: #2b2316;
+      --danger: #fb7185;
+      --danger-light: #2d1722;
+      --border: #273756;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+      --canvas-bg: #11192b;
+      --canvas-surface: #1a2640;
+      --canvas-primary: #38bdf8;
+      --canvas-accent: #f59e0b;
+      --canvas-text: #f8fafc;
+      --canvas-muted: #cbd5e1;
+    }
+
+    /* =====================================================================
+       2. التهيئة العامة والخطوط العربية
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Tajawal", "Cairo", "Segoe UI", Tahoma, "Geeza Pro", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.9;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .classical {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", "Times New Roman", serif;
+      font-size: 1.15em;
+      line-height: 2.1;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       3. الشريط العلوي الثابت والتنقل
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: var(--border);
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.15s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--primary); line-height: 1.35; }
+    .brand-sub { font-size: 0.72rem; color: var(--text-muted); line-height: 1.45; }
+    .brand-sub strong { color: var(--accent); }
+
+    .mode-switcher {
+      display: flex;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 6px;
+    }
+
+    .theme-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease;
+    }
+    .theme-btn:hover { transform: scale(1.15); }
+
+    .font-btn {
+      padding: 2px 8px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .font-btn:hover { background-color: var(--bg-surface); }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 10px;
+      background-color: var(--bg-subtle);
+      color: var(--text-main);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .sub-nav a:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* =====================================================================
+       4. البطاقات والأقسام والشبكات
+       ===================================================================== */
+    main { padding: 24px 0 48px; display: flex; flex-direction: column; gap: 26px; }
+
+    .card-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 130px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--primary-light);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .sec-badge.accent { background-color: var(--accent-light); color: var(--accent); }
+    .sec-badge.danger { background-color: var(--danger-light); color: var(--danger); }
+
+    .sec-title { font-size: 1.3rem; font-weight: 900; color: var(--primary); line-height: 1.45; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    /* Hero */
+    .hero-card {
+      background: linear-gradient(135deg, var(--bg-hero-1), var(--bg-hero-2));
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .hero-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .hero-tag.gold {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+    }
+
+    .hero-h1 { font-size: 1.45rem; font-weight: 900; line-height: 1.5; margin-bottom: 10px; }
+    @media (min-width: 768px) { .hero-h1 { font-size: 2rem; } }
+    .hero-h1 span { color: #fcd34d; }
+    .hero-p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.9); max-width: 880px; margin-bottom: 20px; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .meta-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+    .meta-label { font-size: 0.7rem; color: rgba(255, 255, 255, 0.75); }
+    .meta-val { font-size: 0.9rem; font-weight: 800; margin-top: 2px; }
+
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: #18231f;
+      border-radius: 16px;
+      padding: 14px 16px;
+      border-top: 4px solid #d97706;
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.92rem; color: #0f513e; margin-bottom: 4px; }
+    .hero-axis-card p { font-size: 0.78rem; color: #475569; line-height: 1.65; }
+
+    /* Grids & Boxes */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .box-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-primary {
+      background-color: var(--primary-light);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .box-accent {
+      background-color: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-danger {
+      background-color: var(--danger-light);
+      border: 1px solid var(--danger);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .quote-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-top: 10px;
+      color: var(--primary);
+    }
+
+    h3 { font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    p, li { font-size: 0.88rem; }
+    .muted { color: var(--text-muted); }
+
+    /* Tabs */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Flow Steps */
+    .flow-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    @media (min-width: 768px) {
+      .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; }
+    }
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--accent);
+    }
+
+    /* Table */
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: 0.85rem; }
+    th, td { padding: 12px 14px; text-align: right; border-bottom: 1px solid var(--border); }
+    th { background-color: var(--primary); color: #ffffff; font-weight: 800; }
+    tr:nth-child(even) td { background-color: var(--bg-subtle); }
+    tr:last-child td { border-bottom: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--primary); color: #ffffff; }
+    .btn-accent { background-color: var(--accent); color: #ffffff; }
+    .btn-subtle { background-color: var(--bg-subtle); border: 1px solid var(--border); color: var(--text-main); }
+
+    /* Quiz */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--primary); }
+    .quiz-opt.correct { background-color: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .quiz-opt.wrong { background-color: var(--danger-light); color: var(--danger); border-color: var(--danger); }
+
+    /* Studio */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (min-width: 860px) {
+      .studio-layout { grid-template-columns: 310px 1fr; }
+    }
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+    .slide-list-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .canvas-stage {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+    }
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .caption-area {
+      width: 100%;
+      min-height: 120px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.82rem;
+      line-height: 1.75;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 380px;
+      z-index: 999;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    footer strong { color: var(--primary); }
+  </style>
+</head>
+<body>
+
+  <!-- إشعار فوري -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== الشريط العلوي الثابت (إعداد وتنظيم + المقرّر: الشيخ قادر بريسم) ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">٣١</div>
+          <div>
+            <div class="brand-title">تقرير دروس البحث الخارج في علم الأصول — آية الله الشيخ محسن الأراكي (دام ظلّه)</div>
+            <div class="brand-sub"><strong>إعداد وتنظيم: الشيخ قادر بريسم</strong> | المقرّر: الشيخ قادر بريسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active" onclick="switchView('info')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            القالب الغرافيكي
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn" onclick="switchView('studio')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            استوديو تصدير الصور
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <div class="tool-group" title="تبديل السمة اللونية">
+            <button type="button" class="theme-btn" onclick="setTheme('emerald')" style="background:linear-gradient(135deg,#0f513e 50%,#b8862d 50%)" aria-label="السمة الزمردية"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('azure')" style="background:linear-gradient(135deg,#144d8a 50%,#c77d14 50%)" aria-label="السمة اللازوردية"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('dark')" style="background:linear-gradient(135deg,#0c1220 50%,#38bdf8 50%)" aria-label="السمة الليلية"></button>
+          </div>
+          <div class="tool-group" title="تغيير حجم الخط">
+            <button type="button" class="font-btn" onclick="adjustFont(-1)">أ-</button>
+            <button type="button" class="font-btn" onclick="adjustFont(0)">أ</button>
+            <button type="button" class="font-btn" onclick="adjustFont(1)">أ+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec-1">١. مراجعة الأطروحتين والمزايا الثلاث</a>
+        <a href="#sec-2">٢. الإشكال الأوّل المشترك والتقسيم المختار</a>
+        <a href="#sec-3">٣. مختبر التنظير (النحو والطبّ والأصول)</a>
+        <a href="#sec-4">٤. اختبار المراجعة (٥ أسئلة)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== الوضع الأوّل: القالب الغرافيكي ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- الواجهة الرئيسية -->
+    <section class="hero-card">
+      <div class="hero-tags">
+        <span class="hero-tag gold">إعداد وتنظيم: الشيخ قادر بريسم</span>
+        <span class="hero-tag">المقرّر: الشيخ قادر بريسم</span>
+        <span class="hero-tag">المحاضرة ٣١</span>
+        <span class="hero-tag">التاريخ: ٢٣ / ٠٩ / ١٤٠٥</span>
+        <span class="hero-tag">نسخة تفاعلية مستقلة بدون إنترنت</span>
+      </div>
+
+      <h1 class="hero-h1">المقدّمة السادسة: تقسيم مسائل علم الأصول — <span>المزايا الثلاث والإشكال الأوّل المشترك</span></h1>
+      <p class="hero-p">
+        مراجعة أطروحتَي السيّد الشهيد الصدر (قدّس سرّه) في تقسيم مسائل علم الأصول، واستعراض المزايا الثلاث لهما، ثمّ تأسيس الإشكال المنهجي الأوّل المشترك بين التقسيمين حول اشتراط تأثير جهة التقسيم في تحصيل غاية العلم، مع التنظير النحوي والطبّي وبيان التقسيم المختار للأستاذ.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="meta-label">أستاذ البحث الخارج</div>
+          <div class="meta-val">آية الله الشيخ محسن الأراكي (دام ظلّه)</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">إعداد وتنظيم</div>
+          <div class="meta-val">الشيخ قادر بريسم</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">المقرّر</div>
+          <div class="meta-val">الشيخ قادر بريسم</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">بيانات المحاضرة</div>
+          <div class="meta-val">المحاضرة ٣١ — ٢٣ / ٠٩ / ١٤٠٥</div>
+        </div>
+      </div>
+
+      <!-- ملخّص المحاور الثلاثة -->
+      <div class="hero-axes">
+        <a href="#sec-1" class="hero-axis-card">
+          <h3>المحور الأوّل: المزايا الثلاث للأطروحتين</h3>
+          <p>الفائدة النظرية للأوّل والعملية للثاني، وإلفات النظر لجهتَي التمايز، وإحكام الفصل ومنع تداخل الأقسام.</p>
+        </a>
+        <a href="#sec-2" class="hero-axis-card">
+          <h3>المحور الثاني: الإشكال الأوّل المشترك</h3>
+          <p>عدم كفاية مطلق التمايز الواقعي للتقسيم المنهجي، واشتراط تأثير المميّز في غاية العلم (استنباط الحكم الشرعي).</p>
+        </a>
+        <a href="#sec-3" class="hero-axis-card">
+          <h3>المحور الثالث: التنظير النحوي والطبّي</h3>
+          <p>تدعيم النقد المنهجي بتقسيم الكلمة في النحو وتقسيم الجسد في الطبّ، والتمهيد لإشكال وحدة جهة التقسيم.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- القسم الأوّل: مراجعة أطروحتَي الشهيد الصدر والمزايا الثلاث -->
+    <section id="sec-1" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">القسم الأوّل</span>
+        <h2 class="sec-title">مراجعة أطروحتَي السيّد الشهيد الصدر (قدّس سرّه) والمزايا الثلاث لهما</h2>
+        <p class="sec-desc">الحمد لله ربّ العالمين وصلّى الله على سيّدنا محمّد وآله الطيّبين الطاهرين</p>
+      </div>
+
+      <!-- مقارنة موجزة بين الأطروحتين -->
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="box-surface">
+          <span class="sec-badge">الأطروحة الأولى (التقسيم الأوّل)</span>
+          <h3 style="color:var(--primary)">القائم على أساس «نوع دليلية الدليل»</h3>
+          <p class="muted" style="margin-top:4px;">يقسّم المسائل إلى: <strong>أدلّة لفظية لغوية</strong>، و<strong>أدلّة عقلية برهانية (غير استقرائية)</strong>، و<strong>أدلّة عقلية استقرائية</strong>، و<strong>أدلّة شرعية</strong> تقوم دليليّتها على جعل الشارع (الأمارات والأصول العملية).</p>
+        </div>
+        <div class="box-surface">
+          <span class="sec-badge accent">الأطروحة الثانية (التقسيم الثاني)</span>
+          <h3 style="color:var(--primary)">القائم على أساس «نوع ذات الدليل نفسه»</h3>
+          <p class="muted" style="margin-top:4px;">يقسّم الأدلّة إلى ثلاثة أنواع مرتّبة عملياً: <strong>١. الأدلّة الشرعية</strong>، ثمّ <strong>٢. الأدلّة العقلية</strong>، ثمّ <strong>٣. الأصول العملية</strong> عند فقدان الدليل على الحكم الواقعي.</p>
+        </div>
+      </div>
+
+      <!-- تبويبات المزايا الثلاث -->
+      <h3 style="color:var(--primary); margin-bottom:10px;">المزايا الثلاث لتقسيمَي الشهيد الصدر (اختر كلّ ميزة للتفصيل):</h3>
+      <div id="meritsTabs" class="tabs-bar"></div>
+      <div id="meritsPanel" class="box"></div>
+    </section>
+
+    <!-- القسم الثاني: الإشكال الأوّل المشترك والمقارنة مع التقسيم المختار -->
+    <section id="sec-2" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">القسم الثاني — النقد المنهجي</span>
+        <h2 class="sec-title">الإشكال الأوّل المشترك: اشتراط تأثير جهة التقسيم في غاية العلم</h2>
+        <p class="sec-desc">ترد على التقسيمين إشكالات مشتركة بينهما وإشكالات خاصّة بكلّ تقسيم بانفراده؛ وهذا أوّل الإشكالات المشتركة</p>
+      </div>
+
+      <div class="box-danger" style="margin-bottom: 18px;">
+        <strong style="color:var(--danger)">القاعدة المنهجية في تقسيم مسائل العلوم:</strong>
+        <p style="margin-top:4px;">
+          حينما نريد تقسيم قضايا العلم الواحد، <strong>لا ينبغي البحث عن مطلق ما يميّز المسألة عن الأخرى</strong> وإن كان الفرق واقعياً وصحيحاً، بل لابدّ أن يكون المميّز <strong>مؤثّراً في تحصيل الغاية المطلوبة من ذلك العلم</strong> (وغاية علم الأصول هي: استنباط الحكم الشرعي من الدليل).
+        </p>
+      </div>
+
+      <!-- مقارنة بين التقسيم غير المؤثّر والتقسيم المؤثّر -->
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="box">
+          <span class="sec-badge danger">تقسيمات غير مؤثّرة في النتيجة الفقهية</span>
+          <h3 style="color:var(--danger)">مجرّد تمايز واقعي بلا أثر استنباطي</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>في التقسيم الأوّل (أنواع الدليلية):</strong> سواء كانت الدليلية لفظيةً أو عقليةً برهانيةً أو استقرائيةً، فكلّها تثبت الحكم الشرعي ولا يختلف الحكم المستنبط من جهة هذا التمايز.</li>
+            <li><strong>في التقسيم الثاني (الشرعي مقابل العقلي):</strong> كلا الدليلين — الشرعي والعقلي — يثبت الحكم الواقعي، فالتمايز بينهما هنا لا يغيّر من النتيجة الفقهية.</li>
+          </ul>
+        </div>
+
+        <div class="box-primary">
+          <span class="sec-badge">تقسيمات مؤثّرة في الغاية الأصولية</span>
+          <h3 style="color:var(--primary)">التقسيم المنهجي ذو الأثر العملي المباشر</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>الاستثناء الصحيح داخل التقسيم الثاني (الأمارة مقابل الأصل العملي):</strong> له أثر فقهي عملي حقيقي؛ لأنّ الأمارة تتقدّم على الأصل العملي ولا يعارضها الأصل.</li>
+            <li><strong>التقسيم المختار للأستاذ (قواعد الدليل على الاستنباط):</strong> ينقسم إلى <strong>قواعد إثبات الدليل (إثبات دليليته)</strong> ثمّ <strong>قواعد إثبات دلالة الدليل</strong>؛ وهو يطابق حاجة المجتهد المباشرة في الاستنباط.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- مخطط التقسيم المختار للأستاذ -->
+      <div class="box-accent">
+        <strong style="color:var(--accent)">مسار التقسيم المختار لسماحة الأستاذ (دام ظلّه):</strong>
+        <div class="flow-row">
+          <div class="box-surface" style="text-align:center;">
+            <strong style="color:var(--primary)">١. قواعد إثبات الدليل</strong>
+            <p class="muted" style="font-size:0.8rem; margin-top:4px;">إثبات كون الدليل دليلاً وثبوت دليليته أوّلاً</p>
+          </div>
+          <div class="flow-arrow">⬅</div>
+          <div class="box-surface" style="text-align:center;">
+            <strong style="color:var(--primary)">٢. قواعد إثبات دلالة الدليل</strong>
+            <p class="muted" style="font-size:0.8rem; margin-top:4px;">استكشاف مدلول الدليل بعد الفراغ عن دليليته</p>
+          </div>
+          <div class="flow-arrow">⬅</div>
+          <div class="box-primary" style="text-align:center; padding:12px;">
+            <strong>الغاية: استنباط الحكم الشرعي</strong>
+            <p style="font-size:0.78rem; margin-top:4px;">ارتباط مباشر ومؤثّر في غرض علم الأصول</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثالث: مختبر التنظير التطبيقي (النحو والطبّ والأصول) -->
+    <section id="sec-3" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">القسم الثالث — المختبر التطبيقي للمعيار المنهجي</span>
+        <h2 class="sec-title">التنظير النحوي والطبّي والأصولي في التمييز بين التقسيم المنهجي وغير المنهجي</h2>
+        <p class="sec-desc">اختر أحد العلوم الثلاثة لمقارنة «التقسيم المنهجي المرتبط بالغاية» مع «التقسيم الاعتباري غير المؤثّر»:</p>
+      </div>
+
+      <div id="labTabs" class="tabs-bar"></div>
+      <div id="labPanel" class="box" style="margin-bottom: 18px;"></div>
+
+      <!-- التمهيد للمحاضرة القادمة -->
+      <div class="box-accent">
+        <span class="sec-badge accent" style="margin-bottom:6px;">آفاق المحاضرة القادمة (المحاضرة ٣٢)</span>
+        <h3 style="color:var(--accent)">الإشكال الثاني المشترك: وحدة جهة التقسيم</h3>
+        <p class="muted">
+          أشار سماحة الأستاذ (دام ظلّه) في ختام المحاضرة إلى وجود إشكال منهجي آخر يرد على التقسيمين من جهة <strong>«وحدة جهة التقسيم»</strong>، وسيأتي تفصيله في البحث القادم إن شاء الله تعالى.
+        </p>
+      </div>
+    </section>
+
+    <!-- القسم الرابع: اختبار المراجعة التفاعلي -->
+    <section id="sec-4" class="card-section">
+      <div class="sec-header" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge">القسم الرابع</span>
+          <h2 class="sec-title">اختبار المراجعة التفاعلي (٥ أسئلة اختيار من متعدّد)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge" style="margin:0; font-size:0.82rem;">النتيجة: ٠ من ٥</span>
+          <button type="button" class="btn btn-subtle" onclick="initQuiz()">إعادة الاختبار</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== الوضع الثاني: استوديو تصدير الصور أوفلاين ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 48px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">استوديو محلي بالكامل بدون إنترنت</span>
+        <h2 class="sec-title">استوديو تصدير الصور (٦ شرائح جاهزة للنشر)</h2>
+        <p class="sec-desc">توليد مباشر للشرائح بدقّة عالية وبمقاسَي المنشور (٤:٥) والقصّة (٩:١٦) وفق السمة اللونية النشطة.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio-4-5" class="btn btn-primary" style="flex:1;" onclick="setCanvasRatio('4:5')">منشور ٤:٥</button>
+            <button type="button" id="ratio-9-16" class="btn btn-subtle" style="flex:1;" onclick="setCanvasRatio('9:16')">قصّة ٩:١٦</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <button type="button" class="btn btn-primary" style="width:100%; margin-top:10px;" onclick="downloadCurrentSlide()">تحميل الشريحة الحالية</button>
+          <button type="button" class="btn btn-accent" style="width:100%; margin-top:8px;" onclick="downloadAllSlides()">تحميل جميع الشرائح الستّ تباعاً</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong>نصّ المنشور الجاهز للنسخ:</strong>
+              <button type="button" class="btn btn-subtle" onclick="copyCaption()">نسخ النصّ</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== التذييل (اسم الدرس وإعداد وتنظيم فقط بدون تكرار المقرّر) ==================== -->
+  <footer>
+    <strong>تقرير دروس البحث الخارج في علم الأصول — آية الله الشيخ محسن الأراكي (دام ظلّه) — المحاضرة ٣١</strong> | إعداد وتنظيم: الشيخ قادر بريسم
+  </footer>
+
+  <!-- ==================== البرمجة التفاعلية المستقلة ==================== -->
+  <script>
+    function toAr(n) {
+      return String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progressBar').style.width = `${dh > 0 ? (st / dh) * 100 : 0}%`;
+    });
+
+    let baseFontSize = 16;
+    function adjustFont(delta) {
+      if (delta === 0) baseFontSize = 16;
+      else baseFontSize = Math.max(13, Math.min(20, baseFontSize + delta));
+      document.documentElement.style.fontSize = baseFontSize + 'px';
+    }
+
+    let currentView = 'info';
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (currentView === 'studio') drawCurrentSlide();
+      showToast('تمّ تغيير السمة اللونية بنجاح.');
+    }
+
+    function switchView(view) {
+      currentView = view;
+      const info = document.getElementById('viewInfo');
+      const studio = document.getElementById('viewStudio');
+      const subNav = document.getElementById('subNav');
+      document.getElementById('btnViewInfo').classList.toggle('active', view === 'info');
+      document.getElementById('btnViewStudio').classList.toggle('active', view === 'studio');
+
+      if (view === 'info') {
+        info.classList.remove('hidden');
+        studio.classList.add('hidden');
+        subNav.classList.remove('hidden');
+      } else {
+        info.classList.add('hidden');
+        studio.classList.remove('hidden');
+        subNav.classList.add('hidden');
+        renderSlideList();
+        drawCurrentSlide();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== القسم الأوّل: المزايا الثلاث ====================
+    const meritsData = [
+      {
+        id: 1,
+        tab: 'الميزة الأولى: الفائدة النظرية والعملية',
+        badge: 'توزيع الفائدة بين التقسيمين',
+        title: 'فائدة نظرية في التقسيم الأوّل، وفائدة عملية تطبيقية في التقسيم الثاني',
+        body: `
+          <div class="grid-2" style="margin-top:10px;">
+            <div class="box-surface">
+              <strong style="color:var(--primary)">التقسيم الأوّل ← فائدة نظرية</strong>
+              <p class="muted" style="margin-top:4px;">يفرّق في عالم النظر بين جهات الدليلية (القواعد اللغوية، البرهان العقلي، الاستقراء كالتواتر والإجماع، وجعل الشارع كخبر الواحد والأصل العملي). لكنّه <strong>لا يترتّب عليه أثر عملي تطبيقي</strong>؛ إذ قد يجتمع في مصداق واحد كونه لفظياً وشرعياً (كخبر الواحد، وحجّية الظواهر القائمة على الجعل العرفي العقلائي).</p>
+            </div>
+            <div class="box-primary">
+              <strong style="color:var(--primary)">التقسيم الثاني ← فائدة عملية</strong>
+              <p style="margin-top:4px;">يطابق <strong>الترتّب العملي لخطوات المجتهد</strong> في مقام الاستنباط: ١. الفحص أوّلاً عن الأدلّة الشرعية (دلالتها وثبوتها) ← ٢. التمسّك بالدليل العقلي عند عدم الدليل الشرعي ← ٣. الانتقال إلى الأصول العملية لتحديد الوظيفة العملية عند العجز عن إثبات الحكم الواقعي.</p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 2,
+        tab: 'الميزة الثانية: جهتان للتمايز',
+        badge: 'إبداع منهجي في النظر الأصولي',
+        title: 'إلفات النظر إلى وجود نوعين من التمايز بين المسائل الأصولية',
+        body: `
+          <p class="muted" style="margin-top:6px;">
+            نبّه السيّد الشهيد الصدر (قدّس سرّه) إلى إمكان التمييز بين المسائل الأصولية من جهتين مختلفتين:
+          </p>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+            <li><strong>جهة نوع الدليلية:</strong> قواعد لغوية لفظية، أو برهان عقلي، أو برهان استقرائي، أو جعل شرعي.</li>
+            <li><strong>جهة نوع ذات الدليل نفسه:</strong> هل الدليل شرعي، أو عقلي، أو أصل عملي؟</li>
+          </ul>
+        `
+      },
+      {
+        id: 3,
+        tab: 'الميزة الثالثة: إحكام الفصل وعدم التداخل',
+        badge: 'تباين الأقسام ومنع التشابك',
+        title: 'استقلال الأقسام ومنع تداخلها في كلا التقسيمين',
+        body: `
+          <p class="muted" style="margin-top:6px;">
+            خلافاً لكثير من التقسيمات الأصولية الأخرى التي تتداخل فيها الأقسام وتتشابك، نجح السيّد الشهيد في جعل الأقسام <strong>متباينةً غير متداخلة</strong>:
+          </p>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+            <li><strong>في التقسيم الأوّل:</strong> دليلية الظواهر (قواعد لغوية)، دليلية مقدّمة الواجب (حكم عقلي)، ودليلية خبر الواحد والأصل العملي (جعل شرعي).</li>
+            <li><strong>في التقسيم الثاني:</strong> دليل شرعي على الحكم الواقعي، دليل عقلي على الحكم الواقعي، وأصل عملي للوظيفة العملية.</li>
+          </ul>
+        `
+      }
+    ];
+
+    function renderMerits(activeId) {
+      document.getElementById('meritsTabs').innerHTML = meritsData.map(m => `
+        <button type="button" class="tab-btn ${m.id === activeId ? 'active' : ''}" onclick="renderMerits(${m.id})">${m.tab}</button>
+      `).join('');
+      const cur = meritsData.find(m => m.id === activeId);
+      document.getElementById('meritsPanel').innerHTML = `
+        <span class="sec-badge accent">${cur.badge}</span>
+        <h3 style="color:var(--primary)">${cur.title}</h3>
+        ${cur.body}
+      `;
+    }
+    renderMerits(1);
+
+    // ==================== القسم الثالث: مختبر التنظير التطبيقي ====================
+    const labData = [
+      {
+        id: 1,
+        tab: '١. علم النحو والصرف',
+        goal: 'معرفة أحوال آخر الكلمة (الإعراب والبناء)',
+        goodTitle: 'التقسيم المنهجي المؤثّر في الغاية',
+        goodDesc: 'تقسيم الكلمة إلى: <strong>حرف</strong> (مبنيّ)، و<strong>فعل</strong> (قد يكون مبنياً وقد لا يكون)، و<strong>اسم</strong> (في العادة والأكثر معرب غير مبنيّ). هذا التقسيم مرتبط مباشرةً بمعرفة أحوال آخر الكلمة.',
+        badTitle: 'تقسيمات واقعية لكنّها غير منهجية',
+        badDesc: 'تقسيم الكلمة إلى ما يتكوّن من أربعة حروف أو خمسة حروف، أو الكلمة التي فيها ما يشمئزّ الإنسان من الرنين المنطلق من الحرف! هذه الفروق موجودة لكن لا أثر لها في مقصود علم النحو.'
+      },
+      {
+        id: 2,
+        tab: '٢. علم الطبّ',
+        goal: 'حفظ الصحّة ومعالجة المرض في جسم الإنسان',
+        goodTitle: 'التقسيم المنهجي المؤثّر في الغاية',
+        goodDesc: 'تقسيم الطبيب لأنواع الجسد الإنساني من حيث <strong>العلّة والسلامة (الصحّة والمرض)</strong>، لأنّه يفيده في علمه واستنباطه لقضايا الطبّ.',
+        badTitle: 'تقسيمات واقعية لكنّها غير منهجية',
+        badDesc: 'جسم الإنسان يمكن أن يُقسّم إلى خمسين نوعاً من التقسيمات الأخرى، لكنّها لا أثر لها في تحقيق الغرض الطبّي.'
+      },
+      {
+        id: 3,
+        tab: '٣. علم الأصول',
+        goal: 'استنباط الحكم الشرعي من الدليل',
+        goodTitle: 'التقسيم المنهجي المؤثّر في الغاية',
+        goodDesc: '١. <strong>التقسيم المختار للأستاذ:</strong> قواعد إثبات الدليل (دليليته) ← قواعد إثبات دلالته.<br/>٢. <strong>التفريق بين الأمارة والأصل العملي:</strong> لأنّ الأمارة تتقدّم على الأصل ولا يصل الدور معه للأصل.',
+        badTitle: 'تقسيمات واقعية لكنّها غير مؤثّرة في النتيجة',
+        badDesc: 'تقسيم الدليل إلى لفظي وعقلي واستقرائي، أو إلى شرعي وعقلي؛ فكلّها تثبت الحكم الشرعي الواقعي، ومجرّد التمايز بين المسائل لا يجعل التقسيم علمياً منهجياً.'
+      }
+    ];
+
+    function renderLab(activeId) {
+      document.getElementById('labTabs').innerHTML = labData.map(l => `
+        <button type="button" class="tab-btn ${l.id === activeId ? 'active' : ''}" onclick="renderLab(${l.id})">${l.tab}</button>
+      `).join('');
+      const cur = labData.find(l => l.id === activeId);
+      document.getElementById('labPanel').innerHTML = `
+        <div class="box-surface" style="margin-bottom:12px;">
+          <strong style="color:var(--accent)">غاية العلم ومقصوده:</strong> <span>${cur.goal}</span>
+        </div>
+        <div class="grid-2">
+          <div class="box-primary">
+            <span class="sec-badge">تقسيم منهجي مقبول</span>
+            <h3>${cur.goodTitle}</h3>
+            <p style="margin-top:4px;">${cur.goodDesc}</p>
+          </div>
+          <div class="box-danger">
+            <span class="sec-badge danger">تقسيم غير منهجي</span>
+            <h3 style="color:var(--danger)">${cur.badTitle}</h3>
+            <p style="margin-top:4px;">${cur.badDesc}</p>
+          </div>
+        </div>
+      `;
+    }
+    renderLab(1);
+
+    // ==================== القسم الرابع: اختبار المراجعة (٥ أسئلة) ====================
+    const quizData = [
+      {
+        q: '١. ما هو الفارق الأساسي بين الفائدة المترتّبة على التقسيم الأوّل والفائدة المترتّبة على التقسيم الثاني للشهيد الصدر؟',
+        opts: [
+          'التقسيم الأوّل يحقّق فائدةً نظريةً (التمييز بين جهات الدليلية)، والثاني يحقّق فائدةً عمليةً (ترتّب خطوات المجتهد)',
+          'التقسيم الأوّل عملي تطبيقي والثاني نظري بحت',
+          'كلاهما لا يحقّق أيّ فائدة نظرية أو عملية',
+          'التقسيم الثاني يعاني من تداخل الأقسام وتشابكها'
+        ],
+        c: 0,
+        exp: 'التقسيم الأوّل يميّز نظرياً بين أنواع الدليلية، بينما يرتّب الثاني خطوات المجتهد عملياً: الدليل الشرعي ← العقلي ← الأصل العملي.'
+      },
+      {
+        q: '٢. ما هو مضمون «الإشكال الأوّل المشترك» الذي أورده سماحة الأستاذ على كلا تقسيمَي الشهيد الصدر؟',
+        opts: [
+          'أنّ أقسامهما متداخلة وغير متمايزة في الواقع',
+          'أنّ مجرّد وجود تمايز واقعي بين المسائل لا يكفي للتقسيم المنهجي، بل لابدّ من تأثير المميّز في تحصيل غاية العلم',
+          'أنّ الشهيد الصدر أغفل مبحث الأصول العملية العقلية',
+          'أنّ علم الأصول لا غاية له سوى جمع الأخبار'
+        ],
+        c: 1,
+        exp: 'المعيار المنهجي لتقسيم مسائل أيّ علم هو تأثير جهة التقسيم في تحقيق غاية ذلك العلم، لا مجرّد وجود فرق واقعي بين المسائل.'
+      },
+      {
+        q: '٣. أيّ جزء من التقسيم الثاني للشهيد الصدر استثناه الأستاذ وعدّه تقسيماً مؤثّراً له أثر فقهي عملي؟',
+        opts: [
+          'التمييز بين الدليل الشرعي والدليل العقلي',
+          'التمييز بين الدليل اللفظي والدليل الاستقرائي',
+          'التمييز بين الأمارة والأصل العملي (لتقدّم الأمارة على الأصل وعدم تعارضهما)',
+          'التمييز بين القياس الصوري والاستقراء'
+        ],
+        c: 2,
+        exp: 'التفريق بين الأمارة والأصل العملي مؤثّر عملياً في مقام الاستنباط لأنّ الأمارة تتقدّم على الأصل ولا يصل الدور معه للأصل.'
+      },
+      {
+        q: '٤. ما هو التقسيم المختار الذي أشار إليه الأستاذ بوصفه مرتبطاً مباشرةً بغاية علم الأصول وحاجة المجتهد؟',
+        opts: [
+          'تقسيم المسائل إلى قواعد إثبات الدليل (إثبات دليليته) وقواعد إثبات دلالة الدليل',
+          'تقسيم المسائل إلى مباحث ألفاظ ومباحث حجج فقط',
+          'تقسيم المسائل حسب عدد رواة الدليل',
+          'تقسيم المسائل إلى مقدّمات تصوّرية وخاتمة'
+        ],
+        c: 0,
+        exp: 'المجتهد يحتاج في الاستنباط إلى أمرين متتاليين: إثبات دليلية الدليل أوّلاً، ثمّ إثبات دلالة الدليل ثانياً.'
+      },
+      {
+        q: '٥. لماذا مثّل الأستاذ بتقسيم الكلمة في النحو (اسم وفعل وحرف) وتقسيم الجسد في الطبّ؟',
+        opts: [
+          'لإثبات أنّ علم الأصول فرع من علم النحو والطبّ',
+          'لبيان أنّ التقسيم العلمي المنهجي هو ما يخدم غاية العلم (كأحوال آخر الكلمة أو الصحّة والعلّة) لا التقسيمات غير المؤثّرة كعدد الحروف',
+          'للإشارة إلى أنّ النحو يقبل خمسين تقسيماً منهجياً',
+          'لإثبات وحدة جهة التقسيم في كلّ العلوم'
+        ],
+        c: 1,
+        exp: 'التقسيم إلى اسم وفعل وحرف يخدم غاية النحو (الإعراب والبناء)، وتقسيم الجسد حسب الصحّة والعلّة يخدم غاية الطبّ.'
+      }
+    ];
+
+    let qScore = 0;
+    let qAnswered = new Set();
+    function initQuiz() {
+      qScore = 0;
+      qAnswered = new Set();
+      document.getElementById('quizScore').textContent = 'النتيجة: ٠ من ٥';
+      const box = document.getElementById('quizContainer');
+      box.innerHTML = '';
+
+      quizData.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'box';
+        div.innerHTML = `
+          <div style="font-weight:800; margin-bottom:10px;">${item.q}</div>
+          <div id="q-opts-${idx}" style="display:flex; flex-direction:column; gap:6px;"></div>
+          <div id="q-exp-${idx}" class="hidden" style="margin-top:10px; font-size:0.8rem; padding:10px; border-radius:10px;"></div>
+        `;
+        box.appendChild(div);
+
+        const oWrap = document.getElementById(`q-opts-${idx}`);
+        item.opts.forEach((txt, oIdx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-opt';
+          b.textContent = txt;
+          b.onclick = () => {
+            if (qAnswered.has(idx)) return;
+            qAnswered.add(idx);
+            const expEl = document.getElementById(`q-exp-${idx}`);
+            expEl.classList.remove('hidden');
+
+            Array.from(oWrap.children).forEach((btn, bi) => {
+              btn.disabled = true;
+              if (bi === item.c) btn.classList.add('correct');
+              else if (bi === oIdx) btn.classList.add('wrong');
+            });
+
+            if (oIdx === item.c) {
+              qScore++;
+              document.getElementById('quizScore').textContent = `النتيجة: ${toAr(qScore)} من ٥`;
+              expEl.style.background = 'var(--primary-light)';
+              expEl.style.color = 'var(--primary)';
+              expEl.innerHTML = `<strong>إجابة صحيحة!</strong> ${item.exp}`;
+            } else {
+              expEl.style.background = 'var(--danger-light)';
+              expEl.style.color = 'var(--danger)';
+              expEl.innerHTML = `<strong>إجابة غير صحيحة.</strong> ${item.exp}`;
+            }
+          };
+          oWrap.appendChild(b);
+        });
+      });
+    }
+    initQuiz();
+
+    // ==================== استوديو تصدير الصور أوفلاين (٦ شرائح عربية) ====================
+    let canvasRatio = '4:5';
+    let currentSlideIdx = 0;
+
+    const slidesData = [
+      {
+        num: 1,
+        badge: 'بطاقة المحاضرة ٣١',
+        title: 'مزايا تقسيمَي الشهيد الصدر والإشكال الأوّل المشترك',
+        points: [
+          'الأطروحة الأولى: التقسيم على أساس نوع الدليلية (لفظية، عقلية برهانية، استقرائية، شرعية مجعولة).',
+          'الأطروحة الثانية: التقسيم على أساس نوع ذات الدليل (أدلّة شرعية، أدلّة عقلية، أصول عملية).',
+          'محور المحاضرة: استعراض المزايا الثلاث، ثمّ إيراد الإشكال المنهجي الأوّل المشترك بينهما.'
+        ],
+        quote: 'التاريخ: ٢٣ / ٠٩ / ١٤٠٥ — المقدّمة السادسة: تقسيم مسائل علم الأصول'
+      },
+      {
+        num: 2,
+        badge: 'الميزة الأولى للأطروحتين',
+        title: 'فائدة نظرية في الأوّل، وفائدة عملية في الثاني',
+        points: [
+          'التقسيم الأوّل: يحقّق فائدةً نظريةً في التمييز بين جهات الدليلية، لكن بلا أثر عملي تطبيقي لاتّحاد اللفظي والشرعي في خبر الواحد.',
+          'التقسيم الثاني: يحقّق فائدةً عمليةً لأنّه يطابق خطوات المجتهد: الدليل الشرعي ← الدليل العقلي ← الأصل العملي.'
+        ],
+        quote: 'الترتّب العملي في الاستنباط هو ميزة التقسيم الثاني للشهيد الصدر'
+      },
+      {
+        num: 3,
+        badge: 'الميزتان الثانية والثالثة',
+        title: 'جهتا التمايز الأصولي وإحكام الفصل بين الأقسام',
+        points: [
+          'الميزة الثانية: إلفات النظر إلى وجود جهتين للتمايز بين مسائل الأصول (نوع الدليلية ونوع ذات الدليل).',
+          'الميزة الثالثة: إحكام الفصل وعدم تداخل الأقسام وتباينها في كلا التقسيمين، خلافاً لكثير من التقسيمات المتشابكة.'
+        ],
+        quote: 'نجح السيّد الشهيد في جعل الأقسام متباينةً غير متداخلة'
+      },
+      {
+        num: 4,
+        badge: 'الإشكال الأوّل المشترك',
+        title: 'اشتراط تأثير جهة التقسيم في تحصيل غاية العلم',
+        points: [
+          'مجرّد وجود تمايز واقعي بين المسائل لا يكفي لجعل التقسيم علمياً منهجياً، بل لابدّ أن يؤثّر في غاية العلم (استنباط الحكم الشرعي).',
+          'التمييز بين اللفظي والعقلي والاستقرائي، أو بين الشرعي والعقلي (مع إثباتهما للحكم الواقعي) لا يغيّر النتيجة الفقهية المطلوبة.'
+        ],
+        quote: 'مجرّد التمايز لا يجعل تقسيم قضايا العلم تقسيماً منهجياً'
+      },
+      {
+        num: 5,
+        badge: 'الاستثناء والتقسيم المختار',
+        title: 'ما الذي يؤثّر حقاً في الغاية الأصولية؟',
+        points: [
+          'التمييز بين الأمارة والأصل العملي: له أثر فقهي عملي حقيقي لتقدّم الأمارة على الأصل.',
+          'التقسيم المختار للأستاذ: تقسيم قواعد الأصول إلى «قواعد إثبات الدليل (دليليته)» و«قواعد إثبات دلالة الدليل» لمطابقته المباشرة لحاجة المجتهد.'
+        ],
+        quote: 'يحتاج المجتهد أوّلاً لإثبات دليلية الدليل، ثمّ لإثبات دلالة الدليل'
+      },
+      {
+        num: 6,
+        badge: 'التنظير النحوي والطبّي والتمهيد',
+        title: 'شواهد النحو والطبّ والتمهيد لإشكال وحدة جهة التقسيم',
+        points: [
+          'في النحو: تقسيم الكلمة إلى اسم وفعل وحرف يخدم الغاية (أحوال آخر الكلمة)، بخلاف تقسيمها بعدد الحروف أو رنينها.',
+          'في الطبّ: تقسيم الجسد من حيث الصحّة والعلّة يخدم الغرض الطبّي دون خمسين تقسيماً غير مؤثّر.',
+          'المحاضرة القادمة: بيان الإشكال الثاني المشترك من جهة «وحدة جهة التقسيم».'
+        ],
+        quote: 'وصلّى الله على محمّد وآله الطاهرين'
+      }
+    ];
+
+    function setCanvasRatio(r) {
+      canvasRatio = r;
+      document.getElementById('ratio-4-5').className = r === '4:5' ? 'btn btn-primary' : 'btn btn-subtle';
+      document.getElementById('ratio-9-16').className = r === '9:16' ? 'btn btn-primary' : 'btn btn-subtle';
+      drawCurrentSlide();
+    }
+
+    function renderSlideList() {
+      document.getElementById('slideList').innerHTML = slidesData.map((s, i) => `
+        <button type="button" class="slide-list-btn ${i === currentSlideIdx ? 'active' : ''}" onclick="selectSlide(${i})">
+          الشريحة ${toAr(s.num)}: ${s.badge}
+        </button>
+      `).join('');
+    }
+
+    function selectSlide(idx) {
+      currentSlideIdx = idx;
+      renderSlideList();
+      drawCurrentSlide();
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawWrapped(ctx, text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '', curY = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, curY);
+          line = words[i];
+          curY += lineH;
+        } else line = test;
+      }
+      if (line) {
+        ctx.fillText(line, x, curY);
+        curY += lineH;
+      }
+      return curY;
+    }
+
+    function drawSlide(idx) {
+      const canvas = document.getElementById('slideCanvas');
+      const W = 1080;
+      const H = canvasRatio === '4:5' ? 1350 : 1920;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const st = getComputedStyle(document.documentElement);
+      const c = {
+        bg: st.getPropertyValue('--canvas-bg').trim(),
+        surface: st.getPropertyValue('--canvas-surface').trim(),
+        primary: st.getPropertyValue('--canvas-primary').trim(),
+        accent: st.getPropertyValue('--canvas-accent').trim(),
+        text: st.getPropertyValue('--canvas-text').trim(),
+        muted: st.getPropertyValue('--canvas-muted').trim(),
+        border: st.getPropertyValue('--border').trim()
+      };
+
+      const uiFont = '"Tajawal", "Cairo", "Segoe UI", Tahoma, Arial, sans-serif';
+      const arFont = '"Amiri", "Traditional Arabic", "Geeza Pro", serif';
+      const sl = slidesData[idx];
+
+      ctx.direction = 'rtl';
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = c.accent;
+      ctx.lineWidth = 6;
+      drawRoundRect(ctx, 34, 34, W - 68, H - 68, 32);
+      ctx.stroke();
+
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      drawRoundRect(ctx, 50, 50, W - 100, H - 100, 22);
+      ctx.stroke();
+
+      const pad = 88;
+
+      // الشريط العلوي للشريحة
+      ctx.fillStyle = c.primary;
+      drawRoundRect(ctx, pad, 82, W - pad * 2, 68, 16);
+      ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `800 28px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(sl.badge, W - pad - 24, 126);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#fde68a';
+      ctx.fillText(`${toAr(sl.num)} / ٦`, pad + 24, 126);
+
+      // شريط التوثيق العلوي (إعداد وتنظيم + المقرّر: الشيخ قادر بريسم)
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, 162, W - pad * 2, 48, 12);
+      ctx.fill();
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = c.accent;
+      ctx.font = `700 21px ${uiFont}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('إعداد وتنظيم: الشيخ قادر بريسم  |  المقرّر: الشيخ قادر بريسم', W / 2, 193);
+
+      // عنوان الشريحة
+      ctx.textAlign = 'right';
+      ctx.fillStyle = c.primary;
+      ctx.font = `900 ${canvasRatio === '4:5' ? 42 : 48}px ${uiFont}`;
+      let curY = drawWrapped(ctx, sl.title, W - pad, 272, W - pad * 2, canvasRatio === '4:5' ? 62 : 72);
+      curY += 16;
+
+      // النقاط
+      const ptSize = canvasRatio === '4:5' ? 29 : 34;
+      const ptLH = canvasRatio === '4:5' ? 48 : 56;
+      const gap = canvasRatio === '4:5' ? 22 : 32;
+
+      sl.points.forEach(pt => {
+        ctx.font = `600 ${ptSize}px ${uiFont}`;
+        const words = pt.split(' ');
+        let line = '', lines = 1;
+        for (const w of words) {
+          const test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > W - pad * 2 - 70 && line) { lines++; line = w; }
+          else line = test;
+        }
+        const boxH = lines * ptLH + 34;
+
+        ctx.fillStyle = c.surface;
+        drawRoundRect(ctx, pad, curY, W - pad * 2, boxH, 16);
+        ctx.fill();
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = c.accent;
+        ctx.beginPath();
+        ctx.arc(W - pad - 24, curY + 34, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = c.text;
+        drawWrapped(ctx, pt, W - pad - 46, curY + 46, W - pad * 2 - 70, ptLH);
+        curY += boxH + gap;
+      });
+
+      // صندوق الاقتباس
+      const qY = H - 300;
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, qY, W - pad * 2, 126, 16);
+      ctx.fill();
+      ctx.fillStyle = c.accent;
+      ctx.fillRect(W - pad - 10, qY + 14, 8, 98);
+
+      ctx.fillStyle = c.primary;
+      ctx.font = `700 30px ${arFont}`;
+      ctx.textAlign = 'center';
+      drawWrapped(ctx, sl.quote, W / 2, qY + 56, W - pad * 2 - 60, 48);
+
+      // التذييل السفلي للشريحة (اسم الدرس + إعداد وتنظيم فقط بدون تكرار المقرّر)
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(pad, H - 138);
+      ctx.lineTo(W - pad, H - 138);
+      ctx.stroke();
+
+      ctx.fillStyle = c.muted;
+      ctx.font = `700 21px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText('تقرير دروس البحث الخارج في علم الأصول — المحاضرة ٣١', W - pad, H - 94);
+      ctx.textAlign = 'left';
+      ctx.fillStyle = c.accent;
+      ctx.fillText('إعداد وتنظيم: الشيخ قادر بريسم', pad, H - 94);
+    }
+
+    function drawCurrentSlide() {
+      drawSlide(currentSlideIdx);
+    }
+
+    function downloadCurrentSlide() {
+      drawSlide(currentSlideIdx);
+      const canvas = document.getElementById('slideCanvas');
+      const a = document.createElement('a');
+      a.download = `usul-arabi-s31-slide-0${currentSlideIdx + 1}-${canvasRatio.replace(':', 'x')}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+      showToast(`تمّ تحميل الشريحة ${toAr(currentSlideIdx + 1)} بنجاح.`);
+    }
+
+    function downloadAllSlides() {
+      slidesData.forEach((s, i) => {
+        setTimeout(() => {
+          drawSlide(i);
+          const canvas = document.getElementById('slideCanvas');
+          const a = document.createElement('a');
+          a.download = `usul-arabi-s31-slide-0${s.num}-${canvasRatio.replace(':', 'x')}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+          if (i === slidesData.length - 1) setTimeout(drawCurrentSlide, 300);
+        }, i * 380);
+      });
+      showToast('جارٍ تحميل الشرائح الستّ تباعاً...');
+    }
+
+    const captionText = [
+      'تقرير دروس البحث الخارج في علم الأصول لسماحة آية الله الشيخ محسن الأراكي (دام ظلّه)',
+      'المحاضرة ٣١ — التاريخ: ٢٣ / ٠٩ / ١٤٠٥',
+      'إعداد وتنظيم: الشيخ قادر بريسم | المقرّر: الشيخ قادر بريسم',
+      '',
+      'الموضوع: المقدّمة السادسة — المزايا الثلاث لتقسيمَي الشهيد الصدر، والإشكال الأوّل المشترك (اشتراط تأثير جهة التقسيم في غاية العلم)',
+      '',
+      'أبرز محاور المحاضرة:',
+      '١. المزايا الثلاث: الفائدة النظرية للأوّل والعملية للثاني، وإلفات النظر لجهتَي التمايز، وإحكام الفصل ومنع تداخل الأقسام.',
+      '٢. الإشكال الأوّل المشترك: عدم كفاية مجرّد التمايز الواقعي للتقسيم المنهجي دون تأثير في غاية العلم (استنباط الحكم الشرعي).',
+      '٣. الاستثناء (الأمارة والأصل العملي) والتقسيم المختار للأستاذ (قواعد إثبات الدليل وقواعد إثبات دلالته) والتنظير النحوي والطبّي.',
+      '',
+      'إعداد وتنظيم: الشيخ قادر بريسم',
+      '#علم_الأصول #آية_الله_الأراكي #الشهيد_الصدر #البحث_الخارج #المحاضرة_٣١'
+    ].join('\n');
+
+    document.getElementById('captionArea').value = captionText;
+
+    function copyCaption() {
+      const ta = document.getElementById('captionArea');
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تمّ نسخ نصّ المنشور بنجاح.');
+      } catch (e) {
+        showToast('تعذّر النسخ التلقائي.');
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جلسه ۴۱ درس خارج اصول فقه آیت‌الله اراکی | اشکالات سه‌گانۀ استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ»</title>
+  <style>
+    /* =====================================================================
+       1. THEME VARIABLES (ZERO EXTERNAL DEPENDENCIES / 100% OFFLINE)
+       ===================================================================== */
+    :root,
+    [data-theme="emerald"] {
+      --bg-page: #f4f7f5;
+      --bg-surface: #ffffff;
+      --bg-subtle: #edf3ef;
+      --bg-hero-1: #0c4a38;
+      --bg-hero-2: #062b20;
+      --text-main: #18231f;
+      --text-muted: #4b5d56;
+      --primary: #0f513e;
+      --primary-light: #e4f1ec;
+      --accent: #b8862d;
+      --accent-light: #fbf4e4;
+      --danger: #9f1239;
+      --danger-light: #fff1f3;
+      --border: #d5e2db;
+      --shadow: 0 8px 24px rgba(12, 74, 56, 0.08);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #f2f7f4;
+      --canvas-primary: #0f513e;
+      --canvas-accent: #b8862d;
+      --canvas-text: #18231f;
+      --canvas-muted: #4b5d56;
+    }
+
+    [data-theme="azure"] {
+      --bg-page: #f2f6fb;
+      --bg-surface: #ffffff;
+      --bg-subtle: #e7f0fa;
+      --bg-hero-1: #124378;
+      --bg-hero-2: #082342;
+      --text-main: #132238;
+      --text-muted: #485d78;
+      --primary: #144d8a;
+      --primary-light: #e2eefb;
+      --accent: #c77d14;
+      --accent-light: #fef6e7;
+      --danger: #b42336;
+      --danger-light: #fff1f2;
+      --border: #cddceb;
+      --shadow: 0 8px 24px rgba(18, 67, 120, 0.09);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #eef4fb;
+      --canvas-primary: #144d8a;
+      --canvas-accent: #c77d14;
+      --canvas-text: #132238;
+      --canvas-muted: #485d78;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0c1220;
+      --bg-surface: #141d30;
+      --bg-subtle: #1c2842;
+      --bg-hero-1: #182947;
+      --bg-hero-2: #0a101d;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-light: #162a45;
+      --accent: #f59e0b;
+      --accent-light: #2b2316;
+      --danger: #fb7185;
+      --danger-light: #2d1722;
+      --border: #273756;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+      --canvas-bg: #11192b;
+      --canvas-surface: #1a2640;
+      --canvas-primary: #38bdf8;
+      --canvas-accent: #f59e0b;
+      --canvas-text: #f8fafc;
+      --canvas-muted: #cbd5e1;
+    }
+
+    /* =====================================================================
+       2. RESET & TYPOGRAPHY
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.85;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", serif;
+      font-size: 1.18em;
+      line-height: 2.15;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       3. STICKY HEADER & NAVIGATION
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: var(--border);
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.15s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--primary); line-height: 1.35; }
+    .brand-sub { font-size: 0.72rem; color: var(--text-muted); line-height: 1.4; }
+    .brand-sub strong { color: var(--accent); }
+
+    .mode-switcher {
+      display: flex;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 6px;
+    }
+
+    .theme-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease;
+    }
+    .theme-btn:hover { transform: scale(1.15); }
+
+    .font-btn {
+      padding: 2px 7px;
+      border-radius: 7px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .font-btn:hover { background-color: var(--bg-surface); }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 10px;
+      background-color: var(--bg-subtle);
+      color: var(--text-main);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .sub-nav a:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* =====================================================================
+       4. LAYOUT, CARDS & COMPONENTS
+       ===================================================================== */
+    main { padding: 24px 0 48px; display: flex; flex-direction: column; gap: 26px; }
+
+    .card-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 130px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--primary-light);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .sec-badge.accent { background-color: var(--accent-light); color: var(--accent); }
+    .sec-badge.danger { background-color: var(--danger-light); color: var(--danger); }
+
+    .sec-title { font-size: 1.3rem; font-weight: 900; color: var(--primary); line-height: 1.45; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    /* Hero */
+    .hero-card {
+      background: linear-gradient(135deg, var(--bg-hero-1), var(--bg-hero-2));
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.84);
+      margin-bottom: 14px;
+    }
+    .breadcrumb span.sep { color: #fcd34d; font-weight: 900; }
+    .breadcrumb span.cur { color: #fde68a; font-weight: 800; }
+
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .hero-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .hero-tag.gold {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+    }
+
+    .hero-h1 { font-size: 1.45rem; font-weight: 900; line-height: 1.5; margin-bottom: 10px; }
+    @media (min-width: 768px) { .hero-h1 { font-size: 2rem; } }
+    .hero-h1 span { color: #fcd34d; }
+    .hero-p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.9); max-width: 880px; margin-bottom: 20px; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .meta-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+    .meta-label { font-size: 0.7rem; color: rgba(255, 255, 255, 0.75); }
+    .meta-val { font-size: 0.9rem; font-weight: 800; margin-top: 2px; }
+
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: #18231f;
+      border-radius: 16px;
+      padding: 14px 16px;
+      border-top: 4px solid #d97706;
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.92rem; color: #0f513e; margin-bottom: 4px; }
+    .hero-axis-card p { font-size: 0.78rem; color: #475569; line-height: 1.65; }
+
+    /* Grids & Boxes */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .box-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-primary {
+      background-color: var(--primary-light);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .box-accent {
+      background-color: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-danger {
+      background-color: var(--danger-light);
+      border: 1px solid var(--danger);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .quote-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-top: 10px;
+      color: var(--primary);
+    }
+
+    h3 { font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    p, li { font-size: 0.88rem; }
+    .muted { color: var(--text-muted); }
+
+    /* Tabs */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Logical Gate Simulator */
+    .gate-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .gate-btn {
+      padding: 14px;
+      border-radius: 16px;
+      background-color: var(--bg-subtle);
+      border: 2px solid var(--border);
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .gate-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(15, 81, 62, 0.22);
+    }
+    .gate-btn .gate-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      align-self: flex-start;
+    }
+    .gate-btn.active .gate-tag {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: #fde68a;
+    }
+
+    /* Flow Diagram */
+    .flow-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+    @media (min-width: 768px) {
+      .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; }
+    }
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--primary); color: #ffffff; }
+    .btn-accent { background-color: var(--accent); color: #ffffff; }
+    .btn-subtle { background-color: var(--bg-subtle); border: 1px solid var(--border); color: var(--text-main); }
+
+    /* Quiz */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--primary); }
+    .quiz-opt.correct { background-color: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .quiz-opt.wrong { background-color: var(--danger-light); color: var(--danger); border-color: var(--danger); }
+
+    /* Studio */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (min-width: 860px) {
+      .studio-layout { grid-template-columns: 310px 1fr; }
+    }
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+    .slide-list-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .canvas-stage {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+    }
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .caption-area {
+      width: 100%;
+      min-height: 120px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.82rem;
+      line-height: 1.75;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 380px;
+      z-index: 999;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    footer strong { color: var(--primary); }
+  </style>
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== STICKY HEADER (BOTH تهیه و تنظیم AND مقرر) ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۴۱</div>
+          <div>
+            <div class="brand-title">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۱</div>
+            <div class="brand-sub"><strong>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</strong> | مقرر: حجت‌الاسلام محمدعلی زحمت‌کش</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active" onclick="switchView('info')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn" onclick="switchView('studio')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <div class="tool-group" title="تغییر تم رنگی">
+            <button type="button" class="theme-btn" onclick="setTheme('emerald')" style="background:linear-gradient(135deg,#0f513e 50%,#b8862d 50%)" aria-label="تم زمردی"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('azure')" style="background:linear-gradient(135deg,#144d8a 50%,#c77d14 50%)" aria-label="تم لاجوردی"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('dark')" style="background:linear-gradient(135deg,#0c1220 50%,#38bdf8 50%)" aria-label="تم شب"></button>
+          </div>
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" class="font-btn" onclick="adjustFont(-1)">A-</button>
+            <button type="button" class="font-btn" onclick="adjustFont(0)">A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(1)">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec-1">۱. اشکال اول: عذاب دنیوی</a>
+        <a href="#sec-2">۲. اشکال دوم: ورود ادلۀ احتیاط</a>
+        <a href="#sec-3">۳. اشکال سوم: بیان اجمالی و تنجز</a>
+        <a href="#sec-4">۴. شبیه‌ساز سنجش استدلال</a>
+        <a href="#sec-5">۵. آزمونک مرور (۵ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MODE 1: GRAPHIC TEMPLATE ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero-card">
+      <div class="breadcrumb">
+        <span>اصول عملیه</span><span class="sep">›</span>
+        <span>اصل برائت</span><span class="sep">›</span>
+        <span>برائت شرعی</span><span class="sep">›</span>
+        <span>بررسی ادلۀ برائت شرعیه</span><span class="sep">›</span>
+        <span>نوع اول: آیات قرآن کریم</span><span class="sep">›</span>
+        <span class="cur">اشکالات سه‌گانۀ استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</span>
+      </div>
+
+      <div class="hero-tags">
+        <span class="hero-tag">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-tag gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-tag">مقرر: حجت‌الاسلام محمدعلی زحمت‌کش</span>
+        <span class="hero-tag">جلسه ۴۱ | ۲۳/۰۹/۱۴۰۵</span>
+      </div>
+
+      <h1 class="hero-h1">سه اشکال اساسی بر استدلال به آیۀ <span>«وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</span> در برائت شرعیه</h1>
+      <p class="hero-p">
+        تبیین و تحلیل سه مانع بنیادین در برابر استدلال به آیۀ نفی تعذیب برای اثبات برائت شرعیه: اختصاص عذاب به دنیوی، ورود ادلۀ وجوب احتیاط اخباریون بر آیه (با پاسخ به پرسش‌های کلاسی)، و موضوعیت رسول همراه با کفایت بیان اجمالی اجتماعی در تنجز تکلیف احتمالی.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">مقرر جلسه</div>
+          <div class="meta-val">حجت‌الاسلام محمدعلی زحمت‌کش</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">مشخصات جلسه</div>
+          <div class="meta-val">جلسه ۴۱ — ۲۳/۰۹/۱۴۰۵ (۱۴۰۵–۱۴۰۶)</div>
+        </div>
+      </div>
+
+      <!-- 3-Axis Executive Summary -->
+      <div class="hero-axes">
+        <a href="#sec-1" class="hero-axis-card">
+          <h3>اشکال نخست (شیخ انصاری رح)</h3>
+          <p>اختصاص «عذاب» در آیه به عذاب دنیوی؛ درحالی‌که بحث برائت شرعیه ناظر به نفی عقاب اخروی بر ترک تکلیف بدون بیان است.</p>
+        </a>
+        <a href="#sec-2" class="hero-axis-card">
+          <h3>اشکال دوم (ورود ادلۀ احتیاط)</h3>
+          <p>حتی با فرض شمول عذاب اخروی، روایات احتیاط اخباریون («أَخُوكَ دِينُكَ...») بیان محسوب شده و بر آیه ورود پیدا می‌کنند.</p>
+        </a>
+        <a href="#sec-3" class="hero-axis-card">
+          <h3>اشکال سوم (موضوعیت و بیان اجمالی)</h3>
+          <p>بعثت رسول بیان اجمالی و علم اجمالی به تکالیف واصل به جامعه است؛ پس احتمال تکلیف برای تنجز و استحقاق عقاب کافی است.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 1: OBJECTION 1 (WORLDLY PUNISHMENT) -->
+    <section id="sec-1" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">اشکال اول — منقول از مرحوم شیخ انصاری (رح)</span>
+        <h2 class="sec-title">اختصاص «عذاب» در آیه به عذاب دنیوی و عدم منافات با عقاب اخروی</h2>
+        <p class="sec-desc">تفکیک دقیق میان قلمرو دلالت آیه (دنیا) و قلمرو بحث برائت شرعیه (آخرت)</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-surface">
+          <span class="sec-badge accent">قلمرو دلالت آیۀ شریفه</span>
+          <h3 style="color:var(--primary)">نفی عذاب دنیوی پیش از بعثت رسول</h3>
+          <div class="quote-box arabic">«وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</div>
+          <p class="muted" style="margin-top:10px;">
+            مفاد آیه آن است که در این دنیا کسی (یا امتی) عذاب نمی‌شود مگر اینکه رسولی فرستاده شود. حتی اگر بپذیریم «رسول» طریقیت الی البیان دارد، نهایت دلالت آیه این است که <strong>اگر بیانی نباشد، در این دنیا عذاب نمی‌شود</strong>؛ و این هیچ منافاتی با وقوع عقاب در عالم آخرت ندارد.
+          </p>
+        </div>
+
+        <div class="box-primary">
+          <span class="sec-badge">قلمرو بحث برائت شرعیه</span>
+          <h3 style="color:var(--primary)">نفی عقاب اخروی بر ترک تکلیف بدون بیان</h3>
+          <p style="margin-top:8px;">
+            در مبحث برائت (قبح عقاب بلا بیان یا نفی عقاب شرعاً)، پرسش اصلی این است که آیا مکلف در <strong>عالم آخرت</strong> بر ترک تکلیفی که بیان بر آن وجود ندارد عقاب می‌شود یا نه؟
+          </p>
+          <div class="box-danger" style="margin-top:12px;">
+            <strong>نتیجۀ اشکال اول:</strong> چون آیه در صدد نفی عقاب در آخرت نیست، استدلال به آن برای اثبات برائت شرعیه ناتمام است.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: OBJECTION 2 (WURUD OF AKHBARI PRECAUTION PROOFS) -->
+    <section id="sec-2" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">اشکال دوم — منقول از مرحوم شیخ انصاری (رح)</span>
+        <h2 class="sec-title">ورود ادلۀ وجوب احتیاط اخباریون بر آیۀ نفی تعذیب</h2>
+        <p class="sec-desc">بر فرض اعم بودن عذاب از دنیوی و اخروی، آیه توان ردّ مدعای اخباریون در شبهۀ وجوبیه یا تحریمیه را ندارد</p>
+      </div>
+
+      <!-- Wurud Mechanism Flowchart -->
+      <div class="flow-row" style="margin-bottom: 18px;">
+        <div class="box-surface">
+          <span class="sec-badge">مفاد آیۀ نفی تعذیب</span>
+          <h3>نفی عقاب عند عدم البیان المطلق</h3>
+          <p class="muted">تا زمانی که هیچ بیانی وجود نداشته باشد (نه بیان بر تکلیف الزامی و نه بیان بر وجوب احتیاط)، عقابی نخواهد بود.</p>
+        </div>
+
+        <div class="flow-arrow">⬅</div>
+
+        <div class="box-accent">
+          <span class="sec-badge accent">ادلۀ احتیاط اخباریون (ورود)</span>
+          <div class="arabic" style="color:var(--primary); font-weight:700;">«أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ»</div>
+          <p style="margin-top:6px;">این روایات می‌گویند: <strong>«هَذَا بَيَانٌ»</strong>؛ پس موضوع آیه (عدم البیان) را تکویناً و تعبداً برطرف کرده و بر آن <strong>ورود</strong> پیدا می‌کنند.</p>
+        </div>
+
+        <div class="flow-arrow">⬅</div>
+
+        <div class="box-danger">
+          <span class="sec-badge danger">نتیجۀ تقابل با اخباریون</span>
+          <h3>ناتوانی در ردّ وجوب احتیاط</h3>
+          <p>دو دلیل با هم تعارضی ندارند بلکه <strong>مکمل هم</strong> می‌شوند؛ لذا آیه نمی‌تواند ادعای اخباریون بر وجوب احتیاط در شبهۀ وجوبیه یا تحریمیه را ابطال کند.</p>
+        </div>
+      </div>
+
+      <!-- Classroom Q&A on Wurud -->
+      <h3 style="color:var(--primary); margin-bottom:10px;">تالار پرسش و پاسخ کلاسی دربارۀ مکانیزم «ورود» (روی هر پرسش کلیک کنید):</h3>
+      <div id="wurudTabs" class="tabs-bar"></div>
+      <div id="wurudPanel" class="box"></div>
+    </section>
+
+    <!-- SECTION 3: OBJECTION 3 (SUBJECTHOOD OF RASUL & BAYAN IJMALI) -->
+    <section id="sec-3" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">اشکال سوم — مبتنی بر مبنای مختار استاد در سنت‌های اجتماعی</span>
+        <h2 class="sec-title">موضوعیت رسول، علم اجمالی اجتماعی و تنجز تکلیف احتمالی</h2>
+        <p class="sec-desc">چرا به محض تحقق بعثت رسول در جامعه، دیگر مجالی برای اجرای برائت باقی نمی‌ماند؟</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 16px;">
+        <div class="box-surface">
+          <span class="sec-badge">گام ۱: موضوعیت رسول</span>
+          <h3>تمرد بر رسول عذاب‌آور است</h3>
+          <p class="muted">آیه در مقام بیان سنت‌های اجتماعی است و رسول طریقیت الی البیان ندارد، بلکه خود رسول موضوعیت دارد؛ تا پیش از بعثت عذابی نیست، اما با بعثت رسول تمرد عذاب‌آور می‌شود.</p>
+        </div>
+
+        <div class="box-surface">
+          <span class="sec-badge accent">گام ۲: بیان اجمالی و وصول اجتماعی</span>
+          <h3>«وجود الرسول» = علم اجمالی</h3>
+          <p class="muted">به محض بعثت، وجود رسول بیان اجمالی بر همۀ تکالیف و <strong>علم اجمالی به تکلیف واصل به جامعه و کل مخاطبین</strong> است؛ ولو آنکه ابلاغ به شخص مکلف نرسیده باشد!</p>
+        </div>
+
+        <div class="box-danger">
+          <span class="sec-badge danger">گام ۳: تنجز تکلیف احتمالی</span>
+          <h3>انسداد باب برائت</h3>
+          <p>با تحقق بعثت، همۀ تکالیف واقعی حتی به‌صورت احتمالی منجز می‌شوند و دیگر نمی‌توان برای نفی عقاب از خود برائت جاری کرد.</p>
+        </div>
+      </div>
+
+      <div class="quote-box arabic" style="text-align:center; font-size:1.25rem;">
+        «وُجُودُ الِاحْتِمَالِ يَكْفِي فِي تَنَجُّزِ التَّكْلِيفِ» — «يَكْفِي فِي اسْتِحْقَاقِ الْعِقَابِ عِنْدَ التَّمَرُّدِ وَعِنْدَ الْمُخَالَفَةِ»
+      </div>
+
+      <div class="box-primary" style="margin-top: 14px;">
+        <strong>جمع‌بندی اشکال سوم:</strong>
+        <p style="margin-top:4px;">
+          به عبارت دیگر، «رسول» نهایتاً <strong>طریق الی البیان الإجمالي</strong> می‌شود و همین بیان اجمالی در تنجز عقاب کفایت می‌کند؛ پس آیه نه‌تنها اثبات‌کنندۀ برائت نیست، بلکه بر تنجز تکالیف احتمالی پس از بعثت دلالت دارد.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE 3-LAYER ARGUMENT EVALUATOR & NEXT SESSION -->
+    <section id="sec-4" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">بخش چهارم — شبیه‌ساز تحلیلی</span>
+        <h2 class="sec-title">شبیه‌ساز سنجش استدلال به آیۀ تعذیب در ۳ لایۀ فرضی</h2>
+        <p class="sec-desc">روی هر فرض کلیک کنید تا ببینید استدلال به آیه برای اثبات برائت شرعیه در هر لایه به چه مانعی برخورد می‌کند:</p>
+      </div>
+
+      <div id="gateGrid" class="gate-grid"></div>
+      <div id="gateResult" class="box" style="margin-bottom: 18px;"></div>
+
+      <!-- Next Session Preview -->
+      <div class="box-accent">
+        <span class="sec-badge accent" style="margin-bottom:6px;">چشم‌انداز جلسۀ آینده (جلسه ۴۲)</span>
+        <h3 style="color:var(--accent)">ادامۀ بررسی آیات برائت شرعیه: آیۀ نفی اضلال</h3>
+        <div class="quote-box arabic" style="text-align:center;">
+          «وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا بَعْدَ إِذْ هَدَاهُمْ حَتَّىٰ يُبَيِّنَ لَهُمْ مَا يَتَّقُونَ»
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 5-QUESTION QUIZ -->
+    <section id="sec-5" class="card-section">
+      <div class="sec-header" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge">بخش پنجم</span>
+          <h2 class="sec-title">آزمونک مرور جلسۀ ۴۱ (۵ پرسش تعاملی)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge" style="margin:0; font-size:0.82rem;">امتیاز: ۰ از ۵</span>
+          <button type="button" class="btn btn-subtle" onclick="initQuiz()">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODE 2: OFFLINE CANVAS EXPORT STUDIO ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 48px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">۱۰۰٪ بومی و آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر (۶ اسلاید آماده پست و استوری)</h2>
+        <p class="sec-desc">تولید مستقیم اسلایدهای گرافیکی با نسبت ۴:۵ و ۹:۱۶ هماهنگ با تم رنگی فعال، بدون نیاز به اینترنت.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio-4-5" class="btn btn-primary" style="flex:1;" onclick="setCanvasRatio('4:5')">پست ۴:۵</button>
+            <button type="button" id="ratio-9-16" class="btn btn-subtle" style="flex:1;" onclick="setCanvasRatio('9:16')">استوری ۹:۱۶</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <button type="button" class="btn btn-primary" style="width:100%; margin-top:10px;" onclick="downloadCurrentSlide()">دانلود تصویر اسلاید فعلی (PNG)</button>
+          <button type="button" class="btn btn-accent" style="width:100%; margin-top:8px;" onclick="downloadAllSlides()">دانلود همۀ ۶ اسلاید (یکی‌یکی)</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong>کپشن آماده انتشار:</strong>
+              <button type="button" class="btn btn-subtle" onclick="copyCaption()">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER (ONLY COURSE NAME + تهیه و تنظیم — NO مقرر) ==================== -->
+  <footer>
+    <strong>درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۱</strong> | تهیه و تنظیم: حجت‌الاسلام قادر بریسم
+  </footer>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    function toFa(n) {
+      return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progressBar').style.width = `${dh > 0 ? (st / dh) * 100 : 0}%`;
+    });
+
+    let baseFontSize = 16;
+    function adjustFont(delta) {
+      if (delta === 0) baseFontSize = 16;
+      else baseFontSize = Math.max(13, Math.min(20, baseFontSize + delta));
+      document.documentElement.style.fontSize = baseFontSize + 'px';
+    }
+
+    let currentView = 'info';
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (currentView === 'studio') drawCurrentSlide();
+      showToast('تم رنگی با موفقیت تغییر یافت.');
+    }
+
+    function switchView(view) {
+      currentView = view;
+      const info = document.getElementById('viewInfo');
+      const studio = document.getElementById('viewStudio');
+      const subNav = document.getElementById('subNav');
+      document.getElementById('btnViewInfo').classList.toggle('active', view === 'info');
+      document.getElementById('btnViewStudio').classList.toggle('active', view === 'studio');
+
+      if (view === 'info') {
+        info.classList.remove('hidden');
+        studio.classList.add('hidden');
+        subNav.classList.remove('hidden');
+      } else {
+        info.classList.add('hidden');
+        studio.classList.remove('hidden');
+        subNav.classList.add('hidden');
+        renderSlideList();
+        drawCurrentSlide();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== SECTION 2: WURUD Q&A ====================
+    const wurudQA = [
+      {
+        id: 1,
+        tab: '۱. نسبت دو دلیل چیست؟',
+        title: 'نسبت ادلۀ وجوب احتیاط با آیۀ نفی تعذیب: «ورود» و تکمیل متقابل',
+        body: '<p>ادلۀ وجوب احتیاط بر این آیه <strong>ورود</strong> پیدا می‌کنند؛ به این معنا که آیه می‌گوید بدون بیان عقابی نیست، و دلیل وجوب احتیاط توضیح می‌دهد که مراد از بیان، اعم از بیان بر تکلیف الزامی و بیان بر وجوب احتیاط است. لذا دو دلیل با هم تعارضی ندارند بلکه <strong>مکمل یکدیگر</strong> می‌شوند.</p>'
+      },
+      {
+        id: 2,
+        tab: '۲. چه موردی برای آیه باقی می‌ماند؟',
+        title: 'پاسخ به اشکال: آیا با ورود ادلۀ احتیاط، آیه بی‌مورد نمی‌شود؟',
+        body: '<p>خیر؛ نخست آنکه لااقل نفی عذاب دنیوی برای آیه باقی می‌ماند. ثانیاً این اشکال در همۀ تخصیص‌های ورودی و تعارضات منجر به ورود مطرح است و پاسخش آن است که در مجموع از ترکیب دو دلیل نتیجه گرفته می‌شود: هرجا <strong>«مطلق البیان»</strong> نباشد (نه بیان بر حکم تکلیفی الزامی و نه بیان بر وجوب احتیاط)، عذاب اخروی منتفی است؛ اما اگر بیانی — ولو بر وجوب احتیاط — موجود باشد، عذاب اخروی ثابت است.</p>'
+      },
+      {
+        id: 3,
+        tab: '۳. شمول بر عذاب اخروی چه می‌شود؟',
+        title: 'آیا با این بیان، فرض شمول آیه بر عذاب اخروی نقض نمی‌شود؟',
+        body: '<p>خیر؛ آیه همچنان شامل نفی عذاب اخروی هست، اما تنها در فرض <strong>فقدان مطلق البیان</strong>. اثبات وجود بیانِ احتیاط بر عهدۀ روایات احتیاط است و آیه تنها نفی عقاب در صورت نبود مطلق بیان را تضمین می‌کند؛ از این‌رو برای ردّ اخباریون ناکافی است.</p>'
+      }
+    ];
+
+    function renderWurud(id) {
+      document.getElementById('wurudTabs').innerHTML = wurudQA.map(q => `
+        <button type="button" class="tab-btn ${q.id === id ? 'active' : ''}" onclick="renderWurud(${q.id})">${q.tab}</button>
+      `).join('');
+      const cur = wurudQA.find(q => q.id === id);
+      document.getElementById('wurudPanel').innerHTML = `<h3 style="color:var(--primary)">${cur.title}</h3>${cur.body}`;
+    }
+    renderWurud(1);
+
+    // ==================== SECTION 4: 3-LAYER ARGUMENT EVALUATOR ====================
+    const gatesData = [
+      {
+        id: 1,
+        tag: 'لایۀ اول (نقد شیخ انصاری)',
+        title: 'فرض ۱: رسول طریق الی البیان است، اما عذاب در آیه دنیوی است',
+        verdict: 'نتیجه: استدلال به برائت شرعیه ناتمام است',
+        detail: 'حتی با تسلیم طریقیت رسول نسبت به بیان، آیه صرفاً نفی عذاب دنیوی در نبود بیان را اثبات می‌کند و هیچ منافاتی با وقوع عقاب اخروی ندارد؛ درحالی‌که مطلوب اصولی در برائت، نفی عقاب اخروی است.'
+      },
+      {
+        id: 2,
+        tag: 'لایۀ دوم (نقد شیخ انصاری)',
+        title: 'فرض ۲: عذاب اعم از دنیوی و اخروی است، اما ادلۀ احتیاط اخباریون مطرح است',
+        verdict: 'نتیجه: استدلال توان ردّ اخباریون را ندارد',
+        detail: 'روایات احتیاط (مانند «أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ») مصداق «هَذَا بَيَانٌ» هستند و بر آیه ورود پیدا می‌کنند؛ زیرا آیه تنها «برائت عند عدم البیان المطلق» را ثابت می‌کند و در برابر بیانِ وجوب احتیاط ساکت و مقهور است.'
+      },
+      {
+        id: 3,
+        tag: 'لایۀ سوم (مبنای استاد)',
+        title: 'فرض ۳: آیه ناظر به سنت‌های اجتماعی و موضوعیت رسول است',
+        verdict: 'نتیجه: تکلیف احتمالی منجز شده و باب برائت مسدود می‌شود',
+        detail: 'بعثت رسول در جامعه، «بیان اجمالی» و «علم اجمالی به تکلیف واصل به جامعه» ایجاد می‌کند (ولو به شخص مکلف نرسیده باشد). در نتیجه، مجرد احتمال تکلیف برای تنجز و استحقاق عقاب کافی است و مجالی برای اجرای برائت باقی نمی‌ماند.'
+      }
+    ];
+
+    function renderGate(activeId) {
+      document.getElementById('gateGrid').innerHTML = gatesData.map(g => `
+        <button type="button" class="gate-btn ${g.id === activeId ? 'active' : ''}" onclick="renderGate(${g.id})">
+          <span class="gate-tag">${g.tag}</span>
+          <strong style="font-size:0.86rem; line-height:1.55;">${g.title}</strong>
+        </button>
+      `).join('');
+
+      const cur = gatesData.find(g => g.id === activeId);
+      document.getElementById('gateResult').innerHTML = `
+        <div class="box-danger" style="margin-bottom:10px;">
+          <strong style="color:var(--danger); font-size:0.96rem;">${cur.verdict}</strong>
+        </div>
+        <p>${cur.detail}</p>
+      `;
+    }
+    renderGate(1);
+
+    // ==================== SECTION 5: 5-QUESTION QUIZ ====================
+    const quizData = [
+      {
+        q: '۱. اشکال اول (که مرحوم شیخ انصاری نیز به آن اشاره کرده) بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ» چیست؟',
+        opts: [
+          'مراد از عذاب در آیه عذاب دنیوی است نه اخروی، درحالی‌که بحث برائت ناظر به نفی عقاب اخروی است',
+          'آیه مکی است و توسط آیات مدنی نسخ شده است',
+          'لفظ «رسول» در آیه شامل پیامبر اسلام نمی‌شود',
+          'عذاب در آیه مختص به کفار حربی است'
+        ],
+        c: 0,
+        exp: 'حتی با فرض طریقیت رسول الی البیان، آیه تنها عذاب دنیوی را نفی می‌کند و با ثبوت عقاب اخروی منافاتی ندارد.'
+      },
+      {
+        q: '۲. نسبت میان ادلۀ وجوب احتیاط اخباریون (نظیر «أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ») با آیۀ نفی تعذیب چیست؟',
+        opts: [
+          'تعارض مستقر و تساقط هر دو دلیل',
+          'ورود ادلۀ وجوب احتیاط بر آیه (زیرا این روایات خود مصداق «بیان» هستند)',
+          'تخصص آیه نسبت به روایات احتیاط',
+          'نسخ روایات احتیاط به وسیلۀ آیه'
+        ],
+        c: 1,
+        exp: 'آیه تنها نفی عقاب در صورت فقدان مطلق بیان را ثابت می‌کند و روایات احتیاط با اثبات بیان («هَذَا بَيَانٌ») بر آن ورود پیدا می‌کنند.'
+      },
+      {
+        q: '۳. در پاسخ به پرسش کلاسی دربارۀ نتیجۀ ترکیب آیۀ نفی تعذیب و ادلۀ احتیاط، چه حاصلی به دست می‌آید؟',
+        opts: [
+          'آیه به طور کلی از حیز انتفاع ساقط می‌شود',
+          'دو دلیل مکمل هم می‌شوند: اگر مطلق البیان (نه بر تکلیف و نه بر احتیاط) نباشد عذاب اخروی نیست، و اگر بیان بر احتیاط باشد عذاب ثابت است',
+          'عذاب دنیوی نیز برای همیشه منتفی می‌شود',
+          'برائت فقط در شبهات موضوعیه جاری می‌شود'
+        ],
+        c: 1,
+        exp: 'دو دلیل تعارضی ندارند بلکه مکمل یکدیگرند و تنها در فرض نبود «مطلق البیان» عذاب اخروی را نفی می‌کنند.'
+      },
+      {
+        q: '۴. در اشکال سوم، «وجود الرسول» در جامعه چه اثری بر تنجز تکالیف دارد؟',
+        opts: [
+          'تا زمانی که بیان تفصیلی به شخص مکلف نرسد هیچ تکلیفی منجز نمی‌شود',
+          'وجود رسول به معنای بیان اجمالی و علم اجمالی به تکلیف واصل به جامعه است؛ لذا احتمال تکلیف برای تنجز کافی است',
+          'باعث جریان برائت شرعیه در تمام شبهات وجوبیه می‌شود',
+          'فقط تکالیف ضروری دین را منجز می‌کند'
+        ],
+        c: 1,
+        exp: 'رسول طریق الی البیان الاجمالی است و با بعثت او و ابلاغ تکالیف به جامعه، مجرد احتمال تکلیف («وُجُودُ الِاحْتِمَالِ يَكْفِي فِي تَنَجُّزِ التَّكْلِيفِ») منجز می‌شود.'
+      },
+      {
+        q: '۵. موضوع بحث جلسۀ آینده در ادامۀ ادلۀ قرآنی برائت شرعیه کدام آیۀ شریفه خواهد بود؟',
+        opts: [
+          '«لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا»',
+          '«وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا بَعْدَ إِذْ هَدَاهُمْ حَتَّىٰ يُبَيِّنَ لَهُمْ مَا يَتَّقُونَ»',
+          '«قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا»',
+          '«وَأْمُرْ بِالْعُرْفِ وَأَعْرِضْ عَنِ الْجَاهِلِينَ»'
+        ],
+        c: 1,
+        exp: 'در پایان جلسه تصریح شد که بحث جلسۀ آینده پیرامون آیۀ «وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا بَعْدَ إِذْ هَدَاهُمْ حَتَّىٰ يُبَيِّنَ لَهُمْ مَا يَتَّقُونَ» خواهد بود.'
+      }
+    ];
+
+    let qScore = 0;
+    let qAnswered = new Set();
+    function initQuiz() {
+      qScore = 0;
+      qAnswered = new Set();
+      document.getElementById('quizScore').textContent = 'امتیاز: ۰ از ۵';
+      const box = document.getElementById('quizContainer');
+      box.innerHTML = '';
+
+      quizData.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'box';
+        div.innerHTML = `
+          <div style="font-weight:800; margin-bottom:10px;">${item.q}</div>
+          <div id="q-opts-${idx}" style="display:flex; flex-direction:column; gap:6px;"></div>
+          <div id="q-exp-${idx}" class="hidden" style="margin-top:10px; font-size:0.8rem; padding:10px; border-radius:10px;"></div>
+        `;
+        box.appendChild(div);
+
+        const oWrap = document.getElementById(`q-opts-${idx}`);
+        item.opts.forEach((txt, oIdx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-opt';
+          b.textContent = txt;
+          b.onclick = () => {
+            if (qAnswered.has(idx)) return;
+            qAnswered.add(idx);
+            const expEl = document.getElementById(`q-exp-${idx}`);
+            expEl.classList.remove('hidden');
+
+            Array.from(oWrap.children).forEach((btn, bi) => {
+              btn.disabled = true;
+              if (bi === item.c) btn.classList.add('correct');
+              else if (bi === oIdx) btn.classList.add('wrong');
+            });
+
+            if (oIdx === item.c) {
+              qScore++;
+              document.getElementById('quizScore').textContent = `امتیاز: ${toFa(qScore)} از ۵`;
+              expEl.style.background = 'var(--primary-light)';
+              expEl.style.color = 'var(--primary)';
+              expEl.innerHTML = `<strong>صحیح!</strong> ${item.exp}`;
+            } else {
+              expEl.style.background = 'var(--danger-light)';
+              expEl.style.color = 'var(--danger)';
+              expEl.innerHTML = `<strong>نادرست.</strong> ${item.exp}`;
+            }
+          };
+          oWrap.appendChild(b);
+        });
+      });
+    }
+    initQuiz();
+
+    // ==================== MODE 2: OFFLINE CANVAS STUDIO (6 SLIDES) ====================
+    let canvasRatio = '4:5';
+    let currentSlideIdx = 0;
+
+    const slidesData = [
+      {
+        num: 1,
+        badge: 'جلد و شناسنامۀ جلسه ۴۱',
+        title: 'سه اشکال اساسی بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ»',
+        points: [
+          'مبحث: اصول عملیه › اصل برائت › برائت شرعی › آیات قرآن کریم | تاریخ: ۲۳/۰۹/۱۴۰۵',
+          'محور جلسه: تبیین سه مانع بنیادین در برابر اثبات برائت شرعیه با آیۀ نفی تعذیب.',
+          'اشکالات: ۱. اختصاص عذاب به دنیوی | ۲. ورود ادلۀ وجوب احتیاط | ۳. موضوعیت رسول و کفایت بیان اجمالی.'
+        ],
+        quote: '«وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»'
+      },
+      {
+        num: 2,
+        badge: 'اشکال اول (شیخ انصاری رح)',
+        title: 'اختصاص عذاب در آیه به عذاب دنیوی',
+        points: [
+          'مفاد آیه نفی عذاب در این دنیا پیش از ارسال رسول است، نه نفی عقاب در عالم آخرت.',
+          'حتی با فرض طریقیت رسول نسبت به بیان، آیه تنها عذاب دنیوی را در نبود بیان نفی می‌کند و منافاتی با عقاب اخروی ندارد.',
+          'درحالی‌که بحث برائت شرعیه ناظر به نفی عقاب اخروی بر ترک تکلیف بدون بیان است.'
+        ],
+        quote: 'تفاوت قلمرو دلالت آیه (عذاب دنیوی) با مطلوب اصولی در برائت (عقاب اخروی)'
+      },
+      {
+        num: 3,
+        badge: 'اشکال دوم (شیخ انصاری رح)',
+        title: 'ورود ادلۀ وجوب احتیاط اخباریون بر آیۀ نفی تعذیب',
+        points: [
+          'حتی با فرض شمول عذاب نسبت به آخرت، آیه نمی‌تواند مدعای اخباریون در وجوب احتیاط را رد کند.',
+          'روایاتی نظیر «أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ» خود بیان محسوب شده («هَذَا بَيَانٌ») و بر آیه ورود پیدا می‌کنند.',
+          'آیه تنها برائت «عند عدم البیان المطلق» را ثابت می‌کند و در برابر بیانِ وجوب احتیاط کارایی ندارد.'
+        ],
+        quote: '«أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ» ← ورود ادلۀ احتیاط بر آیۀ نفی تعذیب'
+      },
+      {
+        num: 4,
+        badge: 'پرسش و پاسخ کلاسی دربارۀ ورود',
+        title: 'مکمل بودن دو دلیل و فرض فقدان «مطلق البیان»',
+        points: [
+          'با ورود ادلۀ احتیاط، آیه بی‌مورد نمی‌شود؛ لااقل نفی عذاب دنیوی و نیز نفی عذاب اخروی در نبود مطلق البیان باقی می‌ماند.',
+          'آیه و دلیل احتیاط با هم تعارضی ندارند بلکه مکمل یکدیگرند.',
+          'نتیجه: در نبود هیچ بیانی (نه تکلیفی و نه احتیاطی) عذاب نیست، اما با وجود بیانِ احتیاط عذاب اخروی ثابت است.'
+        ],
+        quote: 'دو دلیل تعارضی ندارند، بلکه در کنار هم مکمل یکدیگر می‌شوند'
+      },
+      {
+        num: 5,
+        badge: 'اشکال سوم (مبنای مختار استاد)',
+        title: 'موضوعیت رسول، بیان اجمالی و تنجز تکلیف احتمالی',
+        points: [
+          'آیه ناظر به سنت‌های اجتماعی است و رسول در آن موضوعیت دارد، نه طریقیت تفصیلی الی البیان.',
+          '«وجود الرسول» به معنای بیان اجمالی و علم اجمالی به تکلیف واصل به جامعه است (ولو به شخص مکلف نرسیده باشد).',
+          'با تحقق بعثت، مجرد احتمال تکلیف برای تنجز و استحقاق عقاب کافی است و مجالی برای برائت نمی‌ماند.'
+        ],
+        quote: '«وُجُودُ الِاحْتِمَالِ يَكْفِي فِي تَنَجُّزِ التَّكْلِيفِ وَاسْتِحْقَاقِ الْعِقَابِ»'
+      },
+      {
+        num: 6,
+        badge: 'جمع‌بندی و چشم‌انداز جلسۀ آینده',
+        title: 'ناتمامی استدلال به آیۀ تعذیب و ورود به آیۀ نفی اضلال',
+        points: [
+          'در هر سه لایۀ تحلیلی (دنیوی بودن عذاب، ورود ادلۀ احتیاط و کفایت بیان اجمالی اجتماعی)، استدلال به این آیه برای برائت شرعیه ناتمام است.',
+          'ادامۀ بحث در جلسۀ آینده: بررسی استدلال به آیۀ شریفۀ نفی اضلال در سورۀ توبه.'
+        ],
+        quote: '«وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا بَعْدَ إِذْ هَدَاهُمْ حَتَّىٰ يُبَيِّنَ لَهُمْ مَا يَتَّقُونَ»'
+      }
+    ];
+
+    function setCanvasRatio(r) {
+      canvasRatio = r;
+      document.getElementById('ratio-4-5').className = r === '4:5' ? 'btn btn-primary' : 'btn btn-subtle';
+      document.getElementById('ratio-9-16').className = r === '9:16' ? 'btn btn-primary' : 'btn btn-subtle';
+      drawCurrentSlide();
+    }
+
+    function renderSlideList() {
+      document.getElementById('slideList').innerHTML = slidesData.map((s, i) => `
+        <button type="button" class="slide-list-btn ${i === currentSlideIdx ? 'active' : ''}" onclick="selectSlide(${i})">
+          اسلاید ${toFa(s.num)}: ${s.badge}
+        </button>
+      `).join('');
+    }
+
+    function selectSlide(idx) {
+      currentSlideIdx = idx;
+      renderSlideList();
+      drawCurrentSlide();
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawWrapped(ctx, text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '', curY = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, curY);
+          line = words[i];
+          curY += lineH;
+        } else line = test;
+      }
+      if (line) {
+        ctx.fillText(line, x, curY);
+        curY += lineH;
+      }
+      return curY;
+    }
+
+    function drawSlide(idx) {
+      const canvas = document.getElementById('slideCanvas');
+      const W = 1080;
+      const H = canvasRatio === '4:5' ? 1350 : 1920;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const st = getComputedStyle(document.documentElement);
+      const c = {
+        bg: st.getPropertyValue('--canvas-bg').trim(),
+        surface: st.getPropertyValue('--canvas-surface').trim(),
+        primary: st.getPropertyValue('--canvas-primary').trim(),
+        accent: st.getPropertyValue('--canvas-accent').trim(),
+        text: st.getPropertyValue('--canvas-text').trim(),
+        muted: st.getPropertyValue('--canvas-muted').trim(),
+        border: st.getPropertyValue('--border').trim()
+      };
+
+      const uiFont = '"Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif';
+      const arFont = '"Amiri", "Traditional Arabic", "Geeza Pro", serif';
+      const sl = slidesData[idx];
+
+      ctx.direction = 'rtl';
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = c.accent;
+      ctx.lineWidth = 6;
+      drawRoundRect(ctx, 34, 34, W - 68, H - 68, 32);
+      ctx.stroke();
+
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      drawRoundRect(ctx, 50, 50, W - 100, H - 100, 22);
+      ctx.stroke();
+
+      const pad = 88;
+
+      // Top Badge Bar
+      ctx.fillStyle = c.primary;
+      drawRoundRect(ctx, pad, 82, W - pad * 2, 68, 16);
+      ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `800 28px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(sl.badge, W - pad - 24, 126);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#fde68a';
+      ctx.fillText(`${toFa(sl.num)} / ۶`, pad + 24, 126);
+
+      // TOP ATTRIBUTION BAR (BOTH تهیه و تنظیم AND مقرر)
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, 162, W - pad * 2, 48, 12);
+      ctx.fill();
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = c.accent;
+      ctx.font = `700 21px ${uiFont}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم  |  مقرر: حجت‌الاسلام محمدعلی زحمت‌کش', W / 2, 193);
+
+      // Slide Title
+      ctx.textAlign = 'right';
+      ctx.fillStyle = c.primary;
+      ctx.font = `900 ${canvasRatio === '4:5' ? 42 : 48}px ${uiFont}`;
+      let curY = drawWrapped(ctx, sl.title, W - pad, 272, W - pad * 2, canvasRatio === '4:5' ? 62 : 72);
+      curY += 16;
+
+      // Points
+      const ptSize = canvasRatio === '4:5' ? 29 : 34;
+      const ptLH = canvasRatio === '4:5' ? 48 : 56;
+      const gap = canvasRatio === '4:5' ? 22 : 32;
+
+      sl.points.forEach(pt => {
+        ctx.font = `600 ${ptSize}px ${uiFont}`;
+        const words = pt.split(' ');
+        let line = '', lines = 1;
+        for (const w of words) {
+          const test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > W - pad * 2 - 70 && line) { lines++; line = w; }
+          else line = test;
+        }
+        const boxH = lines * ptLH + 34;
+
+        ctx.fillStyle = c.surface;
+        drawRoundRect(ctx, pad, curY, W - pad * 2, boxH, 16);
+        ctx.fill();
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = c.accent;
+        ctx.beginPath();
+        ctx.arc(W - pad - 24, curY + 34, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = c.text;
+        drawWrapped(ctx, pt, W - pad - 46, curY + 46, W - pad * 2 - 70, ptLH);
+        curY += boxH + gap;
+      });
+
+      // Quote Box
+      const qY = H - 300;
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, qY, W - pad * 2, 126, 16);
+      ctx.fill();
+      ctx.fillStyle = c.accent;
+      ctx.fillRect(W - pad - 10, qY + 14, 8, 98);
+
+      ctx.fillStyle = c.primary;
+      ctx.font = `700 29px ${arFont}`;
+      ctx.textAlign = 'center';
+      drawWrapped(ctx, sl.quote, W / 2, qY + 56, W - pad * 2 - 60, 48);
+
+      // BOTTOM FOOTER BAR (ONLY COURSE NAME + تهیه و تنظیم — NO مقرر!)
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(pad, H - 138);
+      ctx.lineTo(W - pad, H - 138);
+      ctx.stroke();
+
+      ctx.fillStyle = c.muted;
+      ctx.font = `700 22px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText('درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۱', W - pad, H - 94);
+      ctx.textAlign = 'left';
+      ctx.fillStyle = c.accent;
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', pad, H - 94);
+    }
+
+    function drawCurrentSlide() {
+      drawSlide(currentSlideIdx);
+    }
+
+    function downloadCurrentSlide() {
+      drawSlide(currentSlideIdx);
+      const canvas = document.getElementById('slideCanvas');
+      const a = document.createElement('a');
+      a.download = `usul-fiqh-s41-slide-0${currentSlideIdx + 1}-${canvasRatio.replace(':', 'x')}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+      showToast(`اسلاید ${toFa(currentSlideIdx + 1)} ذخیره شد.`);
+    }
+
+    function downloadAllSlides() {
+      slidesData.forEach((s, i) => {
+        setTimeout(() => {
+          drawSlide(i);
+          const canvas = document.getElementById('slideCanvas');
+          const a = document.createElement('a');
+          a.download = `usul-fiqh-s41-slide-0${s.num}-${canvasRatio.replace(':', 'x')}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+          if (i === slidesData.length - 1) setTimeout(drawCurrentSlide, 300);
+        }, i * 380);
+      });
+      showToast('در حال دانلود یک‌به‌یک هر ۶ اسلاید...');
+    }
+
+    const captionText = [
+      'درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۱ (۲۳/۰۹/۱۴۰۵)',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم | مقرر: حجت‌الاسلام محمدعلی زحمت‌کش',
+      '',
+      'موضوع: سه اشکال اساسی بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» در برائت شرعیه',
+      '',
+      'محورهای کلیدی جلسه:',
+      '۱. اشکال اول (شیخ انصاری): اختصاص عذاب در آیه به عذاب دنیوی و عدم منافات با عقاب اخروی',
+      '۲. اشکال دوم (شیخ انصاری): ورود ادلۀ وجوب احتیاط اخباریون («أَخُوكَ دِينُكَ فَاحْتَطْ لِدِينِكَ») بر آیۀ نفی تعذیب',
+      '۳. اشکال سوم: موضوعیت رسول در سنت‌های اجتماعی، تحقق بیان اجمالی و علم اجمالی اجتماعی و تنجز تکلیف احتمالی',
+      '',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '#اصول_فقه #آیت_الله_اراکی #اصل_برائت #برائت_شرعیه #جلسه_۴۱'
+    ].join('\n');
+
+    document.getElementById('captionArea').value = captionText;
+
+    function copyCaption() {
+      const ta = document.getElementById('captionArea');
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('کپشن آماده شبکه‌های اجتماعی کپی شد.');
+      } catch (e) {
+        showToast('امکان کپی خودکار وجود نداشت.');
+      }
+    }
+  </script>
+</body>
+</html>
