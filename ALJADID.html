@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الجديد في علم الأصول — الجزء الأوّل | عرض تعريفي تفاعلي</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FAF8F4',
+                        parchment: '#F3EFE6',
+                        emeraldDeep: '#0F4C3A',
+                        emeraldDark: '#0A3528',
+                        emeraldLight: '#176B53',
+                        goldAntique: '#C59B27',
+                        goldLight: '#E5C76B',
+                        charcoal: '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'system-ui', '-apple-system', 'sans-serif'],
+                        serif: ['Amiri', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F4;
+            color: #1F2937;
+            font-family: 'Cairo', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+        .font-amiri {
+            font-family: 'Amiri', Georgia, serif;
+        }
+        /* Subtle Islamic Geometric Pattern for Hero */
+        .islamic-pattern {
+            background-color: #0F4C3A;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C59B27' fill-opacity='0.12'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom scrollbar for horizontal tabs on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-goldAntique/30 selection:text-emeraldDeep">
+
+    <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+    <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-goldAntique/25 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-goldLight flex items-center justify-center shadow-md group-hover:bg-emeraldDark transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-base font-extrabold text-emeraldDeep leading-tight">الجديد في علم الأصول</span>
+                        <span class="block text-xs text-goldAntique font-semibold">الجزء الأوّل • إنفوغراف تفاعلي</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold">
+                    <a href="#foundations" class="px-3 py-2 rounded-lg text-charcoal hover:text-emeraldDeep hover:bg-parchment transition">الأسس المنهجية</a>
+                    <a href="#definitions" class="px-3 py-2 rounded-lg text-charcoal hover:text-emeraldDeep hover:bg-parchment transition">تعاريف العلم</a>
+                    <a href="#architecture" class="px-3 py-2 rounded-lg text-charcoal hover:text-emeraldDeep hover:bg-parchment transition">الموضوع والتقسيم</a>
+                    <a href="#semantics" class="px-3 py-2 rounded-lg text-charcoal hover:text-emeraldDeep hover:bg-parchment transition">منظومة الدلالة</a>
+                    <a href="#wad" class="px-3 py-2 rounded-lg text-charcoal hover:text-emeraldDeep hover:bg-parchment transition">حقيقة الوضع</a>
+                </nav>
+
+                <!-- Mobile Drawer Button -->
+                <button id="mobile-menu-btn" aria-label="فتح القائمة" class="lg:hidden p-2 rounded-xl text-emeraldDeep hover:bg-parchment focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-b border-goldAntique/25 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#foundations" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-charcoal hover:bg-parchment">١. الأسس المنهجية (تمايز العلوم وموضوع العلم)</a>
+            <a href="#definitions" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-charcoal hover:bg-parchment">٢. المسار التاريخي لتعريف علم الأصول</a>
+            <a href="#architecture" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-charcoal hover:bg-parchment">٣. موضوع علم الأصول وتقسيم مسائله</a>
+            <a href="#semantics" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-charcoal hover:bg-parchment">٤. منظومة الدلالة اللفظية</a>
+            <a href="#wad" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-charcoal hover:bg-parchment">٥. حقيقة الوضع والحكاية الاعتبارية</a>
+        </div>
+    </header>
+
+    <!-- ==================== 1. HERO & OVERVIEW ==================== -->
+    <section id="hero" class="islamic-pattern text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-emeraldDark/60 via-emeraldDeep/40 to-emeraldDark/90"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-goldAntique/20 border border-goldLight/40 text-goldLight text-xs sm:text-sm font-bold mb-5">
+                    <span>✦</span> الجزء الأوّل • عرض تفاعلي شامل <span>✦</span>
+                </span>
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    الجديد في علم الأصول
+                </h1>
+
+                <!-- Author & Translator Attribution Pills -->
+                <div class="flex flex-wrap justify-center gap-3 sm:gap-4 mb-8">
+                    <div class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-goldLight/35 shadow-sm">
+                        <span class="text-goldLight text-xs font-extrabold">المؤلف:</span>
+                        <span class="text-sm sm:text-base font-bold text-white">سماحة آية الله الشيخ محسن الأراكي</span>
+                    </div>
+                    <div class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-goldLight/35 shadow-sm">
+                        <span class="text-goldLight text-xs font-extrabold">المترجم:</span>
+                        <span class="text-sm sm:text-base font-bold text-white">قادر بريسم</span>
+                    </div>
+                </div>
+
+                <!-- Concise Introductory Card -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-7 mb-10 text-right sm:text-center shadow-lg">
+                    <p class="text-sm sm:text-base lg:text-lg text-ivory/95 leading-relaxed font-normal">
+                        يقدّم كتاب «الجديد في علم الأصول» قراءةً منهجيةً وتأصيليةً معاصرةً لمباني علم أصول الفقه؛ إذ يعيد بناء الأسس المعرفية لتمايز العلوم وموضوع العلم، ويستعرض المسار التاريخي لتعاريف علم الأصول وتقسيم مسائله بنظرةٍ نقديةٍ فاحصة لأبرز المدارس الأصولية، ليخلص إلى تعريفٍ وتقسيمٍ منطقيٍّ جامعٍ ومانع، ثمّ يشرع في تأسيس نظرية متكاملة للدلالة اللفظية متوّجةٍ بنظريته المختارة «الحكاية الاعتبارية» في تفسير حقيقة الوضع.
+                    </p>
+                </div>
+
+                <!-- Quick-Jump Navigation Buttons -->
+                <div class="flex flex-wrap justify-center gap-3 mb-12">
+                    <a href="#foundations" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-sm font-bold transition backdrop-blur-sm">الأسس المنهجية</a>
+                    <a href="#definitions" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-sm font-bold transition backdrop-blur-sm">تعاريف العلم</a>
+                    <a href="#architecture" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-sm font-bold transition backdrop-blur-sm">الموضوع والتقسيم</a>
+                    <a href="#semantics" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-sm font-bold transition backdrop-blur-sm">منظومة الدلالة</a>
+                    <a href="#wad" class="px-5 py-2.5 rounded-xl bg-goldAntique hover:bg-goldAntique/90 text-emeraldDark text-sm font-extrabold transition shadow-lg">نظرية الحكاية الاعتبارية</a>
+                </div>
+            </div>
+
+            <!-- 4 Quick Metric/Overview Badges -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <div class="text-3xl font-extrabold text-goldLight mb-1">٥</div>
+                    <div class="text-sm font-bold text-white">محاور تأسيسية</div>
+                    <div class="text-xs text-ivory/75 mt-1">من تمايز العلوم إلى حقيقة الوضع</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <div class="text-3xl font-extrabold text-goldLight mb-1">٨</div>
+                    <div class="text-sm font-bold text-white">تعاريف أصولية منقّحة</div>
+                    <div class="text-xs text-ivory/75 mt-1">مع التعريف المختار في الكتاب</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <div class="text-3xl font-extrabold text-goldLight mb-1">٥</div>
+                    <div class="text-sm font-bold text-white">أقسام منطقية للعلم</div>
+                    <div class="text-xs text-ivory/75 mt-1">لهيكلية مسائل علم الأصول</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 text-center hover:bg-white/15 transition">
+                    <div class="text-3xl font-extrabold text-goldLight mb-1">٦</div>
+                    <div class="text-sm font-bold text-white">نظريات في حقيقة الوضع</div>
+                    <div class="text-xs text-ivory/75 mt-1">متوّجة بالحكاية الاعتبارية</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+
+        <!-- ==================== 2. FOUNDATIONS SECTION ==================== -->
+        <section id="foundations" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-goldAntique">القسم الأوّل • المقدّمتان الثانية والثالثة</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-1">الأسس المنهجية: تمايز العلوم وموضوع العلم</h2>
+                </div>
+                <!-- Toggle Buttons -->
+                <div class="inline-flex bg-parchment p-1.5 rounded-2xl border border-goldAntique/25 self-start">
+                    <button onclick="switchFoundationTab('tamayuz')" id="btn-f-tamayuz" class="px-4 py-2 rounded-xl text-sm font-bold transition bg-emeraldDeep text-white shadow-sm">
+                        المقدّمة الثانية: ملاك تمايز العلوم
+                    </button>
+                    <button onclick="switchFoundationTab('mawdu')" id="btn-f-mawdu" class="px-4 py-2 rounded-xl text-sm font-bold transition text-charcoal hover:text-emeraldDeep">
+                        المقدّمة الثالثة: موضوع العلم
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel A: ملاك تمايز العلوم -->
+            <div id="panel-f-tamayuz" class="fade-in space-y-8">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm">
+                    <h3 class="text-lg font-extrabold text-emeraldDeep mb-3 flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-goldAntique"></span>
+                        لماذا يجب أن تتمايز العلوم؟ (نسبة العلوم فيما بينها)
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
+                        العلم هو نتيجة الجهد المبذول لكشف المجهول. ولكي يتيسّر تشخيص المعارف السابقة المناسبة لحلّ المشكلات، لا بدّ من تمايز العلوم؛ إذ إنّ النسبة بين العلوم على نوعين:
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <div class="bg-parchment/70 rounded-2xl p-5 border border-emeraldDeep/15">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-base font-extrabold text-emeraldDeep">١. النسبة الطولية</span>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep">توقّف علم على آخر</span>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                عندما يتوقّف الاستنتاج في العلم اللاحق على مسائل العلم السابق، فلابدّ من فصل مسائلهما ليكون العلم السابق معلوماً قبل الانشغال بحلّ مسائل اللاحق.
+                            </p>
+                            <div class="flex flex-wrap gap-2 text-xs font-bold">
+                                <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-emeraldDeep">المنطق ← الفلسفة</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-emeraldDeep">الرياضيّات ← الفيزياء</span>
+                            </div>
+                        </div>
+                        <div class="bg-parchment/70 rounded-2xl p-5 border border-goldAntique/25">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-base font-extrabold text-emeraldDeep">٢. النسبة العَرْضية</span>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-goldAntique/15 text-amber-900">عدم التوقّف</span>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                عندما لا يتوقّف علمٌ على علمٍ آخر. وفصل مسائلهما ضرورة منطقية أيضاً؛ لأنّ مقدّمات الاستدلال والمتطلّبات المسبقة لقضايا كلّ علم تختلف عن الآخر.
+                            </p>
+                            <div class="text-xs font-bold px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 inline-block">
+                                تشابه المقدّمات داخل العلم الواحد ≠ تفاوتها بين علمين مختلفين
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive 4 Criteria Selector -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm">
+                    <h3 class="text-lg font-extrabold text-emeraldDeep mb-2">أيّ الأمور هو الملاك الأصلي لتمايز العلوم؟</h3>
+                    <p class="text-sm text-slate-600 mb-6">اختر أحد الملاكات الأربعة المقترحة لمعرفة مدى صلاحيّته لأن يكون الحلقة الرابطة بين القضايا المعلومة والمجهولات المستقبلية:</p>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6" id="criteria-buttons">
+                        <button onclick="selectCriterion('subject')" data-crit="subject" class="crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-emeraldDeep text-white border-emeraldDeep shadow-md">
+                            <div class="text-xs opacity-80 mb-1">الملاك الأصلي ✓</div>
+                            <div class="text-base">١. الموضوع</div>
+                        </button>
+                        <button onclick="selectCriterion('predicate')" data-crit="predicate" class="crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                            <div class="text-xs text-rose-700 mb-1">غير صالح ✗</div>
+                            <div class="text-base">٢. المحمول</div>
+                        </button>
+                        <button onclick="selectCriterion('method')" data-crit="method" class="crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                            <div class="text-xs text-rose-700 mb-1">غير صالح ✗</div>
+                            <div class="text-base">٣. المنهج</div>
+                        </button>
+                        <button onclick="selectCriterion('purpose')" data-crit="purpose" class="crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                            <div class="text-xs text-rose-700 mb-1">غير صالح ✗</div>
+                            <div class="text-base">٤. الغرض</div>
+                        </button>
+                    </div>
+
+                    <div id="criterion-detail" class="bg-parchment/80 rounded-2xl p-6 border border-goldAntique/30 fade-in">
+                        <!-- Filled dynamically by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel B: موضوع العلم -->
+            <div id="panel-f-mawdu" class="hidden fade-in space-y-8">
+                <div class="bg-emeraldDeep text-white rounded-3xl p-6 sm:p-8 shadow-md">
+                    <div class="text-xs font-bold text-goldLight mb-2">التعريف المشهور لموضوع العلم</div>
+                    <blockquote class="font-amiri text-2xl sm:text-3xl font-bold leading-relaxed">
+                        «موضوع كلّ علمٍ ما يُبحث فيه عن عوارضه الذاتية»
+                    </blockquote>
+                    <p class="text-sm text-ivory/85 mt-3">لتحديد موضوع علم الأصول بدقّة، يعمد الكتاب إلى تحليل مفردتَي: <strong>«العوارض»</strong> و<strong>«الذاتي»</strong>.</p>
+                </div>
+
+                <!-- 3 Types of الحمل (العروض) -->
+                <div>
+                    <h3 class="text-lg font-extrabold text-emeraldDeep mb-4">١. تحليل «العوارض»: أنواع الحمل الثلاثة</h3>
+                    <div class="grid md:grid-cols-3 gap-5">
+                        <!-- الحمل الفلسفي -->
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">النوع الأوّل</span>
+                                    <span class="text-xs font-bold text-rose-700">ليس المراد هنا ✗</span>
+                                </div>
+                                <h4 class="text-lg font-extrabold text-emeraldDeep mb-2">الحمل الفلسفي (الاتّصاف)</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                    أمرٌ واقعي تكويني بقطع النظر عن العلم به، وليس أمراً علميّاً، بينما المقصود هنا العروض في وعاء العلم والمعرفة.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100 text-xs font-bold">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">لا صدق ولا كذب</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">لا حقيقة ولا مجاز</span>
+                            </div>
+                        </div>
+
+                        <!-- الحمل الأدبي -->
+                        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">النوع الثاني</span>
+                                    <span class="text-xs font-bold text-rose-700">ليس المراد هنا ✗</span>
+                                </div>
+                                <h4 class="text-lg font-extrabold text-emeraldDeep mb-2">الحمل الأدبي (الإسناد)</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                    الإسناد في مقام تركيب الجملة والإرادة الاستعمالية؛ نظير: «زيدٌ عالمٌ» أو «زيدٌ أسدٌ».
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-3 border-t border-slate-100 text-xs font-bold">
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800">يقبل الصدق والكذب</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800">يقبل الحقيقة والمجاز</span>
+                            </div>
+                        </div>
+
+                        <!-- الحمل المنطقي (المختار) -->
+                        <div class="bg-white rounded-2xl p-6 border-2 border-goldAntique shadow-md flex flex-col justify-between relative">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-goldAntique/20 text-amber-900">النوع الثالث</span>
+                                    <span class="text-xs font-extrabold text-emeraldDeep bg-emeraldDeep/10 px-2.5 py-1 rounded-full">المراد في التعريف ✓</span>
+                                </div>
+                                <h4 class="text-lg font-extrabold text-emeraldDeep mb-2">الحمل المنطقي (الإذعان)</h4>
+                                <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                                    «ثبوت شيءٍ لشيءٍ» في عالم التصديق والإذعان (المراد الجدّي). ملاكه المطابقة مع الواقع؛ كقوله تعالى: ﴿إِنْ يَقُولُونَ إِلَّا كَذِباً﴾.
+                                </p>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-3 border-t border-goldAntique/20 text-xs font-bold">
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800">يجري فيه الصدق والكذب</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">لا يُتصوّر فيه الحقيقة والمجاز</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الذاتي في باب البرهان والعلوم الاعتبارية -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm">
+                    <h3 class="text-lg font-extrabold text-emeraldDeep mb-4">٢. تحليل «الذاتي» وسريانه إلى العلوم الاعتبارية</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-parchment/70 rounded-2xl p-5 border border-goldAntique/20">
+                            <div class="text-xs font-bold text-goldAntique mb-1">الذاتي في باب البرهان (ابن سينا والملّا صدرا)</div>
+                            <p class="font-amiri text-xl text-emeraldDeep font-bold mb-2">
+                                «ما يعرُض للشيءِ من دونِ أن يحتاجَ إلى أن يعرُضَ لشيءٍ، قَبلَهُ أو بَعدَه»
+                            </p>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                وهو أعمّ من الذاتي في إيساغوجي؛ فالعرض الذاتي ما كان عروضه على الموضوع <strong>بلا واسطة في العروض</strong>، وإذا احتاج إلى واسطة فهو <strong>عرض غريب</strong>.
+                            </p>
+                        </div>
+                        <div class="bg-emeraldDeep/5 rounded-2xl p-5 border border-emeraldDeep/20">
+                            <div class="text-xs font-bold text-emeraldDeep mb-1">النتيجة في العلوم الاعتبارية (كعلم الأصول)</div>
+                            <p class="text-sm text-slate-700 leading-relaxed mb-3">
+                                خلافا لما قاله بعض الأعيان من اختصاص هذا التعريف بالعلوم البرهانية، فإنّ جوهره يجري في <strong>العلوم الاعتبارية</strong> أيضاً؛ لأنّ الجاعل يمكنه اعتبار محمول اعتباري لموضوعٍ ما بلا واسطة قبلية أو بعدية.
+                            </p>
+                            <div class="text-xs font-bold text-emeraldDeep bg-white p-3 rounded-xl border border-emeraldDeep/15">
+                                الخلاصة: موضوع علم الأصول هو الشيء الذي تُحمل محمولات العلم عليه أو على مصاديقه بلا واسطة، ويتكفّل العلم بإثباتها له تصديقيّاً.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. DEFINITIONS TIMELINE ==================== -->
+        <section id="definitions" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-goldAntique">القسم الثاني • المقدّمة الرابعة</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-1">المسار التاريخي والمدرسي لتعريف علم الأصول</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">استعرض تطوّر تعريف علم الأصول عبر ٨ أعلام ومدارس كبرى وصولاً إلى التعريف المختار في الكتاب، مع تحليل المزايا والإشكالات.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-6 items-start">
+                <!-- Timeline Selector List -->
+                <div class="lg:col-span-4 bg-white rounded-3xl p-4 border border-goldAntique/20 shadow-sm space-y-2" id="definitions-list">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Definition Detail Viewer -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div id="definition-detail" class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/25 shadow-sm fade-in">
+                        <!-- Populated via JS -->
+                    </div>
+
+                    <!-- Highlight Box: 3 Core Needs of the Jurist -->
+                    <div class="bg-emeraldDeep text-white rounded-3xl p-6 sm:p-7 shadow-md">
+                        <h3 class="text-base sm:text-lg font-extrabold text-goldLight mb-4 flex items-center gap-2">
+                            <span>◈</span> الحاجات الثلاث الأساسية للفقيه في الاستدلال الفقهي (أساس التعريف المختار)
+                        </h3>
+                        <div class="grid sm:grid-cols-3 gap-4">
+                            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+                                <div class="text-goldLight font-extrabold text-sm mb-1">١. إثبات الدليل الواقعي</div>
+                                <p class="text-xs text-ivory/90 leading-relaxed">تحصيل الدليل على الحكم الشرعي الواقعي (مباحث الحجج والأمارات والقطع).</p>
+                            </div>
+                            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+                                <div class="text-goldLight font-extrabold text-sm mb-1">٢. إثبات الوظيفة العملية</div>
+                                <p class="text-xs text-ivory/90 leading-relaxed">تحصيل الدليل على الوظيفة العملية للمكلّف عند فقدان الدليل على الحكم الواقعي (الأصول العملية).</p>
+                            </div>
+                            <div class="bg-white/10 rounded-2xl p-4 border border-white/15">
+                                <div class="text-goldLight font-extrabold text-sm mb-1">٣. دلالة الدليل</div>
+                                <p class="text-xs text-ivory/90 leading-relaxed">قواعد فهم الدليل (الدلالة الوضعية العرفية كالألفاظ، والدلالة العقلية الذاتية كالاستلزامات).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. SUBJECT & ARCHITECTURE ==================== -->
+        <section id="architecture" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-goldAntique">القسم الثالث • المقدّمتان الخامسة والسادسة</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-1">موضوع علم الأصول وهيكليّة تقسيم مسائله</h2>
+            </div>
+
+            <!-- Subject Diagram Card -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/25 shadow-sm mb-8">
+                <div class="text-center max-w-2xl mx-auto mb-6">
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-goldAntique/15 text-amber-900">المختار في المقدّمة الخامسة</span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-2">موضوع علم الأصول: «الدليل على الحكم الفقهي»</h3>
+                    <p class="text-sm text-slate-600 mt-2">والمراد بـ «الدليل» هنا: ذات <strong>الكتاب</strong>، و<strong>السنّة</strong>، و<strong>العقل</strong>؛ وليس «الأدلّة الأربعة» ولا «ذات الدليل بقيد الدليلية».</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+                    <div class="bg-parchment/80 rounded-2xl p-5 border border-emeraldDeep/20 text-center">
+                        <div class="text-xs font-bold text-emeraldDeep mb-1">المحمول الأوّل</div>
+                        <div class="text-xl font-extrabold text-emeraldDeep mb-2">قوانين إثبات الدليل</div>
+                        <p class="text-sm text-slate-700">تشكّل مباحث: <strong>القطع، الأمارات والحجج، الأصول العملية، وتعارض الأدلّة</strong>.</p>
+                    </div>
+                    <div class="bg-parchment/80 rounded-2xl p-5 border border-goldAntique/35 text-center">
+                        <div class="text-xs font-bold text-amber-800 mb-1">المحمول الثاني</div>
+                        <div class="text-xl font-extrabold text-emeraldDeep mb-2">قوانين دلالة الدليل</div>
+                        <p class="text-sm text-slate-700">تشكّل مباحث: <strong>الدلالة الوضعية (الألفاظ ولواحقها)، والدلالة العقلية (الاستلزامات)</strong>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Classifications Interactive Tabs -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm">
+                <h3 class="text-lg font-extrabold text-emeraldDeep mb-4">مقارنة تقسيمات مسائل علم الأصول (٥ مناهج)</h3>
+                
+                <div class="flex overflow-x-auto no-scrollbar gap-2 pb-3 mb-6 border-b border-slate-100" id="class-tabs">
+                    <!-- Populated via JS -->
+                </div>
+
+                <div id="class-content" class="fade-in">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. SEMANTICS TAXONOMY ==================== -->
+        <section id="semantics" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-goldAntique">القسم الرابع • الفصل الأوّل (مقدّمات البحث)</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-1">منظومة الدلالة وتقسيماتها الأربع</h2>
+                <div class="mt-4 bg-parchment rounded-2xl p-4 sm:p-5 border-r-4 border-goldAntique">
+                    <span class="text-xs font-bold text-goldAntique block mb-1">حقيقة الدلالة:</span>
+                    <p class="font-amiri text-xl text-emeraldDeep font-bold">
+                        «الدلالة هي علقة تقوم بين معلومين ذهنيّين، توجب استتباع الالتفات الذهني إلى أحدهما الالتفات إلى الآخر».
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4-Tab Taxonomy Explorer -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8" id="sem-tabs">
+                    <button onclick="switchSemTab('haml')" data-sem="haml" class="sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-emeraldDeep text-white border-emeraldDeep">
+                        ١. الحمل الأوّلي والشائع
+                    </button>
+                    <button onclick="switchSemTab('tasawur')" data-sem="tasawur" class="sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                        ٢. التصوّرية والتصديقية (٥ مراتب)
+                    </button>
+                    <button onclick="switchSemTab('mutabaqa')" data-sem="mutabaqa" class="sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                        ٣. المطابقية والالتزامية
+                    </button>
+                    <button onclick="switchSemTab('dhatiyya')" data-sem="dhatiyya" class="sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-ivory text-charcoal border-slate-200 hover:border-goldAntique">
+                        ٤. الذاتية والوضعية
+                    </button>
+                </div>
+
+                <div id="sem-content" class="fade-in">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. REALITY OF WAD & CHOSEN THEORY ==================== -->
+        <section id="wad" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-goldAntique">القسم الخامس • المبحث الأوّل من القواعد العامّة</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldDeep mt-1">حقيقة الوضع ونظرية «الحكاية الاعتبارية» المختارة</h2>
+            </div>
+
+            <!-- Origin Toggle: ذاتية العلاقة vs وضعية العلاقة -->
+            <div class="bg-white rounded-3xl p-6 border border-goldAntique/20 shadow-sm mb-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+                    <h3 class="text-base font-extrabold text-emeraldDeep">مصدر نشوء علاقة السببية بين اللفظ والمعنى:</h3>
+                    <div class="inline-flex bg-parchment p-1 rounded-xl border border-goldAntique/20">
+                        <button onclick="toggleOrigin('wad')" id="orig-wad" class="px-4 py-1.5 rounded-lg text-xs font-bold bg-emeraldDeep text-white transition">وضعية العلاقة (المتسالم عليه)</button>
+                        <button onclick="toggleOrigin('dhat')" id="orig-dhat" class="px-4 py-1.5 rounded-lg text-xs font-bold text-charcoal transition">ذاتية العلاقة (سقراط والصيمري)</button>
+                    </div>
+                </div>
+                <div id="origin-box" class="text-sm text-slate-700 leading-relaxed bg-parchment/60 p-4 rounded-2xl">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Theories of Wad Matrix -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-goldAntique/20 shadow-sm mb-10">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-emeraldDeep">مقارنة المسالك والنظريات في حقيقة الوضع (٦ نظريات)</h3>
+                        <p class="text-xs text-slate-500 mt-1">انقر على أيّ نظرية لاستعراض مضمونها والإشكالات الواردة عليها في الكتاب.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2" id="wad-filters">
+                        <button onclick="filterWad('all')" data-wf="all" class="wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-emeraldDeep text-white">الكل (٦)</button>
+                        <button onclick="filterWad('real')" data-wf="real" class="wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-parchment text-charcoal">التلازم والتكوين</button>
+                        <button onclick="filterWad('taahud')" data-wf="taahud" class="wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-parchment text-charcoal">التعهّد</button>
+                        <button onclick="filterWad('itibar')" data-wf="itibar" class="wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-parchment text-charcoal">مسلك الاعتبار</button>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4" id="wad-grid">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Dedicated Interactive Stepper for Chosen Theory: الحكاية الاعتبارية -->
+            <div class="bg-gradient-to-br from-emeraldDeep to-emeraldDark text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-goldAntique/40">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 border-b border-white/15 pb-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-goldAntique/25 text-goldLight text-xs font-extrabold mb-2">✦ النظرية المختارة في الكتاب ✦</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold">نظرية «الحكاية الاعتبارية»</h3>
+                        <p class="text-sm text-ivory/85 mt-1">الوضع اعتبارٌ ذهنيٌّ يمنح به الذهن للفظ خاصّية الحكاية عن الخارج الكائنة لصورة المعنى.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="switchHikayaTab('muqaddimat')" id="ht-muqaddimat" class="ht-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-goldAntique text-emeraldDark transition">١. المقدّمات الأربع</button>
+                        <button onclick="switchHikayaTab('marahil')" id="ht-marahil" class="ht-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/10 text-white hover:bg-white/20 transition">٢. المراحل الثلاث</button>
+                        <button onclick="switchHikayaTab('nataij')" id="ht-nataij" class="ht-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/10 text-white hover:bg-white/20 transition">٣. النتائج الستّ</button>
+                    </div>
+                </div>
+
+                <div id="hikaya-content" class="fade-in">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-emeraldDark text-ivory/85 py-10 mt-16 border-t border-goldAntique/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-2">
+            <div class="font-amiri text-2xl font-bold text-goldLight">الجديد في علم الأصول — الجزء الأوّل</div>
+            <p class="text-sm font-semibold text-white">
+                المؤلف: سماحة آية الله الشيخ محسن الأراكي &nbsp;|&nbsp; المترجم: قادر بريسم
+            </p>
+            <p class="text-xs text-ivory/70 max-w-2xl mx-auto pt-1">
+                عرضٌ تعريفيٌّ تفاعليٌّ أُعدّ استناداً إلى متن الكتاب: المقدّمات التأسيسية والفصل الأوّل (منظومة الدلالة ونظرية الحكاية الاعتبارية).
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Mobile Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // ==================== SECTION 2: FOUNDATIONS ====================
+        function switchFoundationTab(tab) {
+            const pTam = document.getElementById('panel-f-tamayuz');
+            const pMaw = document.getElementById('panel-f-mawdu');
+            const bTam = document.getElementById('btn-f-tamayuz');
+            const bMaw = document.getElementById('btn-f-mawdu');
+
+            if (tab === 'tamayuz') {
+                pTam.classList.remove('hidden');
+                pMaw.classList.add('hidden');
+                bTam.className = 'px-4 py-2 rounded-xl text-sm font-bold transition bg-emeraldDeep text-white shadow-sm';
+                bMaw.className = 'px-4 py-2 rounded-xl text-sm font-bold transition text-charcoal hover:text-emeraldDeep';
+            } else {
+                pMaw.classList.remove('hidden');
+                pTam.classList.add('hidden');
+                bMaw.className = 'px-4 py-2 rounded-xl text-sm font-bold transition bg-emeraldDeep text-white shadow-sm';
+                bTam.className = 'px-4 py-2 rounded-xl text-sm font-bold transition text-charcoal hover:text-emeraldDeep';
+            }
+        }
+
+        const criteriaData = {
+            subject: {
+                title: 'الموضوع (الملاك الأصلي والأساس الجوهري ✓)',
+                badge: 'المختار',
+                badgeColor: 'bg-emerald-100 text-emerald-900',
+                body: 'لا يتكوّن أيّ سؤال في الفراغ، فلابدّ من تصوّر أوّلي يبدأ العلم بالسؤال عنه وهو «موضوع العلم». وبما أنّ قضايا العلوم تتوسّع، فإنّ الجامع المشترك بين القضايا المعلومة بالفعل والمجهولات التي ستُعلم مستقبلاً هو <strong>الموضوع</strong>. وسائر جهات التمايز (المنهج، المصادر، المعايير، المحمولات) كلّها فرع التمايز في الموضوع.'
+            },
+            predicate: {
+                title: 'المحمول (غير صالح ليكون ملاكاً أصليّاً ✗)',
+                badge: 'مردود',
+                badgeColor: 'bg-rose-100 text-rose-900',
+                body: 'كثيرٌ من المحمولات تُعلم تدريجيّاً مع تطوّر العلم؛ وفي الحقيقة فإنّ كثيراً من قضايا العلوم الحالية كانت محمولاتها مجهولة ثمّ أُضيفت بعد أن صارت معلومة. لذا لا يمكن للمحمول أن يكون الحلقة الرابطة بين المعلومات الموجودة والمجهولات المستقبلية.'
+            },
+            method: {
+                title: 'المنهج (غير صالح ليكون ملاكاً أصليّاً ✗)',
+                badge: 'مردود',
+                badgeColor: 'bg-rose-100 text-rose-900',
+                body: 'لأربعة أسباب: (١) المنهج يرتبط بصورة الاستدلال، بينما التمايز بين العلوم تمايز في موادّ القضايا. (٢) المنهج خارج عن مسائل العلم. (٣) يمكن للمنهج أن يختلف داخل العلم الواحد دون إضرار بانسجامه. (٤) اختلاف المنهج معلولٌ لاختلاف القضايا الراجع بدوره إلى اختلاف الموضوع.'
+            },
+            purpose: {
+                title: 'الغرض (غير صالح ليكون ملاكاً أصليّاً ✗)',
+                badge: 'مردود',
+                badgeColor: 'bg-rose-100 text-rose-900',
+                body: 'الغرض خارجٌ عن مسائل العلم؛ فوجوده الذهني علّة، ووجوده الخارجي معلول، فهو في كلتا الحالتين خارج عن قضايا العلم، بينما العلوم متمايزة في أنفسها وذواتها عن بعضها.'
+            }
+        };
+
+        function selectCriterion(key) {
+            document.querySelectorAll('.crit-btn').forEach(btn => {
+                const isSelected = btn.dataset.crit === key;
+                if (isSelected) {
+                    btn.className = 'crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-emeraldDeep text-white border-emeraldDeep shadow-md';
+                } else {
+                    btn.className = 'crit-btn p-4 rounded-2xl border-2 text-center transition font-bold bg-ivory text-charcoal border-slate-200 hover:border-goldAntique';
+                }
+            });
+            const d = criteriaData[key];
+            document.getElementById('criterion-detail').innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <h4 class="text-base sm:text-lg font-extrabold text-emeraldDeep">${d.title}</h4>
+                    <span class="text-xs font-bold px-3 py-1 rounded-full ${d.badgeColor}">${d.badge}</span>
+                </div>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">${d.body}</p>
+            `;
+        }
+
+        // ==================== SECTION 3: DEFINITIONS ====================
+        const definitionsData = [
+            {
+                id: 'murtada',
+                name: '١. السيّد المرتضى (الذريعة)',
+                era: 'أقدم نصّ أصولي إمامي واصل إلينا',
+                quote: '«اعلم أنّ الكلام في أصول الفقه إنّما هو على الحقيقة كلام في أدلّة الفقه... وكيفية دلالتها على طريق الجملة دون التفصيل»',
+                pros: 'يمثّل النواة التاريخية الأولى؛ وقد فصّله الغزالي (طرق الثبوت، شروط الصحّة، وجوه الدلالة)، وزاد الفاضل التوني والشافعية (حال المفتي والمستفتي).',
+                cons: 'يعتمد على تعداد الأمور معطوفةً على بعضها دون تقديم ضابطة فنية جامعة، ويدخل فيه «حال المفتي والمستفتي».'
+            },
+            {
+                id: 'qawanin',
+                name: '٢. صاحب القوانين (تعريف المشهور)',
+                era: 'تعريف المتأخّرين والمشهور',
+                quote: '«العلم بالقواعد المُمهّدة لاستنباط الأحكام الشرعية الفرعية»',
+                pros: 'أكثر فنّية وتقدّماً من سابقه لأنّ عبارة «القواعد الممهّدة» تجمع الأدلّة والأحوال والدلالات. ونُسب نظيره للحنفية والمالكية والحنابلة.',
+                cons: 'أورد عليه الآخوند إشكالات: (١) عدم شموله للأصول العملية. (٢) قصور لفظ «العلم» لأنّ القواعد آلة للعلم لا العلم نفسه. (٣) دلالته على فعلية التمهيد. (٤) عدم المانعية لشموله العلوم المقدّمية.'
+            },
+            {
+                id: 'kifaya',
+                name: '٣. صاحب الكفاية (الآخوند الخراساني)',
+                era: 'مدرسة النجف — مرحلة التجديد',
+                quote: '«صناعة يُعرف بها القواعد التي يمكن أن تقع في طريق استنباط الأحكام أو التي يُنتهى إليها في مقام العمل»',
+                pros: 'استبدل «العلم» بـ «صناعة»، وأضاف «يمكن» لدفع إشكال الفعلية، وعطف «أو التي يُنتهى إليها في مقام العمل» لإدخال الأصول العملية.',
+                cons: 'أشكل تلامذته عليه بـ: (١) عدم المانعية لشموله الأدب والمنطق والرجال. (٢) عدم الجامعية الحقيقية؛ لأنّ العطف بـ «أو» لا يقدّم ضابطة واحدة جامعة.'
+            },
+            {
+                id: 'naini',
+                name: '٤. المحقّق النائيني',
+                era: 'مدرسة النائيني (الرؤية الأحادية)',
+                quote: '«العلم بالقواعد التي إذا انضمّت إليها صغرياتها أنتجت نتيجة فقهية»',
+                pros: 'أخرج سائر العلوم المقدّمية بقيد «الكبروية المباشرة»، وعمّم «النتيجة الفقهية» لتشمل الحكم الواقعي والظاهري إدخالاً للأصول العملية.',
+                cons: 'أُوردت عليه ٥ إشكالات: عدم المانعية (شمول القواعد الفقهية، ومسألة حجّية الظهور)، وعدم الجامعية (خروج الأصول العملية العقلية، وخروج الصغريات كمباحث الألفاظ واقتضاء الأمر للنهي عن الضدّ).'
+            },
+            {
+                id: 'khoei',
+                name: '٥. المحقّق الخوئي',
+                era: 'مدرسة النائيني — التلميذ الأبرز',
+                quote: '«العلم بالقواعد التي تقع بنفسها في طريق استنباط الأحكام الشرعية الكلّية الإلهية، من دون حاجة إلى ضميمة كبرى أو صغرى أصولية أخرى إليها»',
+                pros: 'أخرج القواعد الفقهية (لأنّ نسبتها التطبيق لا الاستنباط)، وأخرج العلوم المقدّمية وحجّية الظهور، وأدخل الأصول العملية بتعميم الاستنباط للإثبات التنجيزي والتعذيري.',
+                cons: 'نقده الشهيد الصدر بـ: (١) عدم الجامعية لإخراجه قواعد الجمع العرفي والمشتقّ والصحيح والأعمّ. (٢) عدم المانعية لشموله بعض القواعد الفقهية (كالطهارة في الشبهة الحكمية) ومباحث اللغة والرجال في الموارد القطعية الأخرى.'
+            },
+            {
+                id: 'sadr',
+                name: '٦. الأستاذ الشهيد الصدر',
+                era: 'مدرسة النجف المعاصرة',
+                quote: '«العلم بالعناصر المشتركة في الاستدلال الفقهي خاصّة التي يستعملها الفقيه كدليل على الجعل الشرعي الكلّي»',
+                pros: 'أخرج المسائل اللغوية والرجالية والقواعد الفقهية المختصّة بأبواب معيّنة، وأخرج المنطق بقيد «خاصّة»، وشمل الأصول العملية العقلية دون تكلّف في تفسير «الاستنباط».',
+                cons: 'ناقشه الكتاب بأنّ: (١) «الاشتراك» ثمرة للأصولية لا علّتها الذاتية. (٢) لفظ «الاشتراك» مبهم. (٣) قيد «خاصّة» يُخرج مباحث الألفاظ والتواتر المستعملة في التفسير والقانون. (٤) يشمل قواعد رجالية وكلامية مشتركة كالتعويض والعصمة.'
+            },
+            {
+                id: 'iraqi',
+                name: '٧. المحقّق العراقي',
+                era: 'رؤيتان: أحادية المحور وثنائية المحور',
+                quote: '«القواعد الواقعة في طريق استفادة الوظيفة العملية عقلية أو شرعية ولو بجعلها كبرى قياس... بنحو يكون ناظراً إلى إثبات الحكم بنفسه أو بكيفية تعلّقه بموضوعه»',
+                pros: 'أسقط كلمة «العلم»، وفتح باباً جديداً بتقسيم المسائل الأصولية ضمنيّاً إلى ركنين: «الحجّية» (إثبات الحكم) و«الدلالة» (أصل الحكم أو كيفية تعلّقه بموضوعه).',
+                cons: 'تردّده بين الرؤية الأحادية والثنائية دون حسم؛ وعلى الرؤية الأحادية لا يزال التعريف يشمل مسائل العلوم الآلية المقدّمية كالأدب والرجال والمنطق.'
+            },
+            {
+                id: 'isfahani',
+                name: '٨. المحقّق الأصفهاني',
+                era: 'الجامع الغائي (ومعه الإمام الخميني والسيّد الحكيم)',
+                quote: '«ما يُبحث فيه عن القواعد الممهّدة لتحصيل الحجّة على الحكم الشرعي»',
+                pros: 'يرى أنّ الجامع بين مسائل الأصول هو الغاية (إقامة الحجّة على حكم العمل)، فيشمل الأمارات والأصول العملية. وقد صرّح الإمام الخميني والسيّد الحكيم بإخراج مباحث الألفاظ عن الأصول.',
+                cons: 'إخراج مباحث الألفاظ والاستلزامات غير صائب لأنّها النواة التأسيسية لعلم الأصول. كما أنّ عبارة «تحصيل الحجّة» تشمل العلوم المقدّمية، والأمارات والأصول هي بنفسها حجّة وليست قواعد لتحصيل الحجّة.'
+            },
+            {
+                id: 'chosen',
+                name: '٩. التعريف المختار في الكتاب ✦',
+                era: 'المختار — جامع ومانع وسالم من الإشكالات',
+                quote: '«هو العلم بالقواعد الباحثة عن أدلّة الحكم الفقهي إثباتاً ودلالةً»',
+                pros: '«الحكم الفقهي» يشمل الحكم الشرعي الواقعي والوظيفة العملية. و«إثباتاً» يشمل القطع والأمارات والأصول العملية والتعارض. و«دلالةً» يشمل الدلالة الوضعية (الألفاظ والفعل والتقرير) والدلالة العقلية (الاستلزامات).',
+                cons: 'مانعٌ تماماً عن الأغيار؛ فلا يشمل المنطق ولا اللغة ولا الرجال ولا القواعد الفقهية، لأنّ أيّاً منها لا يبحث عن إثبات الدليل ولا عن دلالة الدليل.'
+            }
+        ];
+
+        function renderDefinitionsList() {
+            const container = document.getElementById('definitions-list');
+            container.innerHTML = definitionsData.map((d, idx) => `
+                <button onclick="selectDefinition('${d.id}')" data-def="${d.id}" class="def-btn w-full text-right px-4 py-3 rounded-2xl text-sm font-bold transition flex items-center justify-between ${d.id === 'chosen' ? 'bg-goldAntique/15 text-emeraldDeep border border-goldAntique/40' : 'hover:bg-parchment text-charcoal'}">
+                    <span>${d.name}</span>
+                    <span class="text-xs opacity-60">←</span>
+                </button>
+            `).join('');
+            selectDefinition('chosen');
+        }
+
+        function selectDefinition(id) {
+            const d = definitionsData.find(x => x.id === id);
+            document.querySelectorAll('.def-btn').forEach(btn => {
+                if (btn.dataset.def === id) {
+                    btn.className = 'def-btn w-full text-right px-4 py-3 rounded-2xl text-sm font-extrabold transition flex items-center justify-between bg-emeraldDeep text-white shadow-md';
+                } else {
+                    btn.className = `def-btn w-full text-right px-4 py-3 rounded-2xl text-sm font-bold transition flex items-center justify-between ${btn.dataset.def === 'chosen' ? 'bg-goldAntique/15 text-emeraldDeep border border-goldAntique/40' : 'hover:bg-parchment text-charcoal'}`;
+                }
+            });
+
+            const isChosen = id === 'chosen';
+            document.getElementById('definition-detail').innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <h3 class="text-xl font-extrabold text-emeraldDeep">${d.name}</h3>
+                    <span class="text-xs font-bold px-3 py-1 rounded-full ${isChosen ? 'bg-goldAntique text-emeraldDark' : 'bg-parchment text-emeraldDeep'}">${d.era}</span>
+                </div>
+                <div class="bg-parchment/80 rounded-2xl p-5 border-r-4 ${isChosen ? 'border-emeraldDeep' : 'border-goldAntique'} mb-6">
+                    <p class="font-amiri text-xl sm:text-2xl font-bold text-emeraldDeep leading-relaxed">${d.quote}</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="bg-emerald-50/70 rounded-2xl p-4 border border-emerald-200/70">
+                        <div class="text-xs font-extrabold text-emerald-900 mb-1.5">✓ أبرز المزايا والخصائص</div>
+                        <p class="text-sm text-slate-700 leading-relaxed">${d.pros}</p>
+                    </div>
+                    <div class="${isChosen ? 'bg-amber-50/70 border-amber-200/70' : 'bg-rose-50/70 border-rose-200/70'} rounded-2xl p-4 border">
+                        <div class="text-xs font-extrabold ${isChosen ? 'text-amber-900' : 'text-rose-900'} mb-1.5">${isChosen ? '✦ المانعية والضبط' : '✗ الإشكالات والمناقشات'}</div>
+                        <p class="text-sm text-slate-700 leading-relaxed">${d.cons}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ==================== SECTION 4: CLASSIFICATIONS ====================
+        const classifications = [
+            {
+                id: 'chosen_cls',
+                label: 'التقسيم المختار (٥ أقسام) ✦',
+                summary: 'المَقْسَم معلوم (الدليل على الحكم الفقهي)، وجهة التقسيم معلومة (إثباتاً ودلالةً)، والأقسام غير متداخلة وشاملة لكلّ المسائل بما فيها القطع والتعارض.',
+                isChosen: true,
+                sections: [
+                    { title: '١. قواعد دلالة الدليل اللفظي', desc: 'تبحث في أسباب الدلالة الوضعية وقواعدها العامّة والخاصّة (جميع مباحث الألفاظ دون استثناء، حتّى المشتقّ والحقيقة الشرعية).' },
+                    { title: '٢. قواعد دلالة الدليل غير اللفظي', desc: 'تشمل دلالة الفعل، والحال الشامل للتقرير (وضعية)، والدليل العقلي/الاستلزامات (ذاتية عقلية).' },
+                    { title: '٣. قواعد إثبات الدليل على الحكم الواقعي', desc: 'تشمل مباحث القطع، ومباحث الحجج والأمارات (خبر الواحد، التواتر، الإجماع، حجّية الظهور).' },
+                    { title: '٤. قواعد إثبات الدليل على الحكم العملي', desc: 'عند فقدان الدليل على الحكم الواقعي؛ وتشمل الأصول العملية الشرعية والأصول العملية العقلية.' },
+                    { title: '٥. قواعد إثبات الدليل عند التعارض', desc: 'مباحث التعادل والتراجيح بين المتعارضين (أمارتين، أو أصلين، أو أمارة وأصل).' }
+                ]
+            },
+            {
+                id: 'akhund_cls',
+                label: 'تقسيم الآخوند (٨ مقاصد)',
+                summary: 'جعل مباحث الألفاظ في ٥ مقاصد (وأدرج الاستلزامات ذيلاً لها)، والأمارات في المقصد السادس، والأصول العملية في السابع، والتعارض في الثامن.',
+                critique: 'إشكالاته: عدم وضوح علّة إدراج الاستلزامات ضمن الألفاظ، غموض الترتّب المنطقي بين المقاصد، وعدم التوازن بين إفراد كلّ مبحث لفظي بمقصد وجمع الأمارات كلّها في مقصد واحد.'
+            },
+            {
+                id: 'isfahani_cls',
+                label: 'تقسيم المحقّق الأصفهاني',
+                summary: 'مقدّمة (٤ مبادئ: تصوّرية وتصديقية، لغوية وأحكامية) + ٤ مباحث أصلية (المسائل العقلية، اللفظية، الحجج الشرعية، التعارض) + خاتمة (البراءة والاشتغال، والاجتهاد والتقليد).',
+                critique: 'يمتاز بعدم التداخل وفصل العقليات عن اللفظيات، لكن يُشكل عليه: الخلط بين مبادئ العلم ومبادئ المسألة، تعليل تقديم العقليات بـ «الشرافة» (وجه خطابي)، وإخراج البراءة والاشتغال عن الأصول.'
+            },
+            {
+                id: 'khoei_cls',
+                label: 'تقسيم المحقّق الخوئي',
+                summary: 'بُني على تنوّع النتيجة إلى ٤ أقسام: (١) العلم الوجداني (الاستلزامات)، (٢) العلم التعبّدي (الألفاظ كصغرى والأمارات ككبرى)، (٣) الوظيفة الشرعية، (٤) الوظيفة العقلية.',
+                critique: 'يمتاز بوضوح المقسم والترتيب المنطقي، لكن يُشكل عليه: بناء التقسيم على النتائج لا ذوات القواعد، الجمع بين الصغرى والكبرى في قسم واحد، وإخراج حجّية الظهور والتعارض.'
+            },
+            {
+                id: 'sadr_cls',
+                label: 'تقسيم الشهيد الصدر (أسلوبان)',
+                summary: 'مقدّمة (القطع والحكم الشرعي) وخاتمة (التعارض)، مع أسلوبين: الأوّل نظري بلحاظ «تنوّع الدليلية» (٥ أقسام: لفظي، عقلي، استقرائي، شرعي، أصول عقلية)، والثاني تطبيقي بلحاظ «تنوّع ذات الدليل» (٣ أقسام: أدلّة شرعية، عقلية، أصول عملية).',
+                critique: 'يمتاز بالتنبيه للجانبين النظري والعملي، لكن يُشكل عليه: عدم وحدة جهة التقسيم في كليهما، إخراج التعارض إلى الخاتمة، وعدم وضوح الأثر الأصولي للتنويع، وغموض المراد من «ذات الدليل».'
+            }
+        ];
+
+        function renderClassTabs() {
+            const container = document.getElementById('class-tabs');
+            container.innerHTML = classifications.map(c => `
+                <button onclick="selectClass('${c.id}')" data-cls="${c.id}" class="cls-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition ${c.id === 'chosen_cls' ? 'bg-emeraldDeep text-white shadow-sm' : 'bg-parchment text-charcoal hover:bg-goldAntique/20'}">
+                    ${c.label}
+                </button>
+            `).join('');
+            selectClass('chosen_cls');
+        }
+
+        function selectClass(id) {
+            const c = classifications.find(x => x.id === id);
+            document.querySelectorAll('.cls-btn').forEach(btn => {
+                if (btn.dataset.cls === id) {
+                    btn.className = 'cls-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition bg-emeraldDeep text-white shadow-sm';
+                } else {
+                    btn.className = 'cls-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-parchment text-charcoal hover:bg-goldAntique/20';
+                }
+            });
+
+            const box = document.getElementById('class-content');
+            if (c.isChosen) {
+                box.innerHTML = `
+                    <p class="text-sm sm:text-base text-slate-700 leading-relaxed mb-5 bg-emeraldDeep/5 p-4 rounded-2xl border border-emeraldDeep/15">${c.summary}</p>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        ${c.sections.map(s => `
+                            <div class="bg-parchment/70 hover:bg-parchment rounded-2xl p-5 border border-goldAntique/25 transition">
+                                <h4 class="font-extrabold text-emeraldDeep text-sm sm:text-base mb-2">${s.title}</h4>
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${s.desc}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else {
+                box.innerHTML = `
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <div class="bg-parchment/70 rounded-2xl p-5 border border-slate-200">
+                            <div class="text-xs font-extrabold text-emeraldDeep mb-2">هيكلية التقسيم</div>
+                            <p class="text-sm text-slate-700 leading-relaxed">${c.summary}</p>
+                        </div>
+                        <div class="bg-rose-50/70 rounded-2xl p-5 border border-rose-200/70">
+                            <div class="text-xs font-extrabold text-rose-900 mb-2">الملاحظات والإشكالات</div>
+                            <p class="text-sm text-slate-700 leading-relaxed">${c.critique}</p>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // ==================== SECTION 5: SEMANTICS ====================
+        const semData = {
+            haml: `
+                <div class="grid md:grid-cols-2 gap-5">
+                    <div class="bg-parchment/70 rounded-2xl p-5 border border-emeraldDeep/20">
+                        <h4 class="font-extrabold text-emeraldDeep text-base mb-2">الدلالة بالحمل الشائع (النظر الآلي)</h4>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">حين تُلحظ الصورة الذهنية بما هي فانية في الخارج، فتستتبع اللوازم والآثار الخارجية.</p>
+                        <div class="text-xs font-bold bg-white p-3 rounded-xl border border-slate-200">مثال: دلالة الصورة الذهنية لـ «النار» على «الإحراق» و«الحرارة».</div>
+                    </div>
+                    <div class="bg-parchment/70 rounded-2xl p-5 border border-goldAntique/30">
+                        <h4 class="font-extrabold text-emeraldDeep text-base mb-2">الدلالة بالحمل الأوّلي (النظر الاستقلالي)</h4>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-3">حين يُلقي الذهن نظرة ثانية على الصورة الذهنية مجرّدةً عن الخارج، فتستتبع لوازمها الذهنية.</p>
+                        <div class="text-xs font-bold bg-white p-3 rounded-xl border border-slate-200">مثال: دلالة الصورة الذهنية لـ «النار» على «الكلّية» وقابلية الانطباق على كثيرين.</div>
+                    </div>
+                </div>
+            `,
+            tasawur: `
+                <p class="text-sm text-slate-600 mb-4">تتحصّل في هذا التقسيم <strong>خمس مراتب للدلالة</strong> (مثال المعلّم الذي يرسم «تفّاحة» على السبّورة ليشرح شكل الأرض):</p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                    <div class="bg-parchment/80 p-4 rounded-2xl border border-slate-200">
+                        <span class="text-xs font-bold text-goldAntique">١. التصوّرية الأولى</span>
+                        <div class="font-extrabold text-emeraldDeep text-sm my-1">المعنى الحقيقي</div>
+                        <p class="text-xs text-slate-600">انطباع صورة المعنى الحقيقي (التفّاحة) في الذهن.</p>
+                    </div>
+                    <div class="bg-parchment/80 p-4 rounded-2xl border border-slate-200">
+                        <span class="text-xs font-bold text-goldAntique">٢. التصوّرية الثانية</span>
+                        <div class="font-extrabold text-emeraldDeep text-sm my-1">المعنى المجازي</div>
+                        <p class="text-xs text-slate-600">دلالة اللفظ على المعنى المجازي في عالم التصوّر.</p>
+                    </div>
+                    <div class="bg-emeraldDeep/5 p-4 rounded-2xl border border-emeraldDeep/20">
+                        <span class="text-xs font-bold text-emeraldDeep">٣. التصديقية الأولى</span>
+                        <div class="font-extrabold text-emeraldDeep text-sm my-1">إرادة الاستعمال</div>
+                        <p class="text-xs text-slate-700">إدراك الطلّاب أنّ رسم المعلّم صدر بمحض مشيئته وإرادته.</p>
+                    </div>
+                    <div class="bg-emeraldDeep/5 p-4 rounded-2xl border border-emeraldDeep/20">
+                        <span class="text-xs font-bold text-emeraldDeep">٤. التصديقية الثانية</span>
+                        <div class="font-extrabold text-emeraldDeep text-sm my-1">قصد التفهيم</div>
+                        <p class="text-xs text-slate-700">إدراك قصد المعلّم إيصال معنى معيّن (انبعاج الأرض).</p>
+                    </div>
+                    <div class="bg-emeraldDeep text-white p-4 rounded-2xl shadow-sm">
+                        <span class="text-xs font-bold text-goldLight">٥. التصديقية الثالثة</span>
+                        <div class="font-extrabold text-sm my-1">المراد الجدّي</div>
+                        <p class="text-xs text-ivory/90">دلالة الكلام على أنّ ما تلقّاه السامع هو مراد المتكلّم واقعاً وجدّاً.</p>
+                    </div>
+                </div>
+            `,
+            mutabaqa: `
+                <p class="text-sm text-slate-600 mb-4">تنقسم الدلالة بلحاظ نفس المدلول (المطابقية) أو لازمه (الالتزامية) إلى <strong>أربعة أقسام</strong>:</p>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="bg-parchment/70 p-4 rounded-2xl border border-slate-200">
+                        <div class="font-extrabold text-emeraldDeep text-sm mb-1">١. تصوّرية مطابقية</div>
+                        <p class="text-xs sm:text-sm text-slate-700">مثال: دلالة لفظ «المعلّم» على ذات المعلّم.</p>
+                    </div>
+                    <div class="bg-parchment/70 p-4 rounded-2xl border border-slate-200">
+                        <div class="font-extrabold text-emeraldDeep text-sm mb-1">٢. تصوّرية التزامية</div>
+                        <p class="text-xs sm:text-sm text-slate-700">مثال: دلالة لفظ «المعلّم» على «الصفّ الدراسي».</p>
+                    </div>
+                    <div class="bg-emeraldDeep/5 p-4 rounded-2xl border border-emeraldDeep/20">
+                        <div class="font-extrabold text-emeraldDeep text-sm mb-1">٣. تصديقية مطابقية</div>
+                        <p class="text-xs sm:text-sm text-slate-700">مثال: دلالة جملة «المعلّم مريض» على مرض المعلّم.</p>
+                    </div>
+                    <div class="bg-emeraldDeep/5 p-4 rounded-2xl border border-emeraldDeep/20">
+                        <div class="font-extrabold text-emeraldDeep text-sm mb-1">٤. تصديقية التزامية</div>
+                        <p class="text-xs sm:text-sm text-slate-700">مثال: دلالة جملة «المعلّم مريض» على «تعطيل الدرس».</p>
+                    </div>
+                </div>
+            `,
+            dhatiyya: `
+                <div class="space-y-5">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-parchment/70 p-5 rounded-2xl border border-slate-200">
+                            <h4 class="font-extrabold text-emeraldDeep text-sm mb-2">أقسام الدلالة الأربعة</h4>
+                            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc list-inside">
+                                <li>دلالة ذاتية لفظية / ودلالة ذاتية غير لفظية (العقلية).</li>
+                                <li>دلالة وضعية لفظية / ودلالة وضعية غير لفظية (الكتابية، الفعلية، الحالية، التقريرية).</li>
+                            </ul>
+                        </div>
+                        <div class="bg-emeraldDeep/5 p-5 rounded-2xl border border-emeraldDeep/20">
+                            <h4 class="font-extrabold text-emeraldDeep text-sm mb-2">ركنا الدلالة الوضعية اللفظية</h4>
+                            <div class="flex gap-3 mt-2">
+                                <span class="flex-1 bg-white p-3 rounded-xl border border-emeraldDeep/15 text-center text-xs font-bold text-emeraldDeep">١. الوضع (فعل الواضع)</span>
+                                <span class="flex-1 bg-white p-3 rounded-xl border border-emeraldDeep/15 text-center text-xs font-bold text-emeraldDeep">٢. الاستعمال (فعل المتكلّم)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-parchment/50 p-5 rounded-2xl border border-goldAntique/25">
+                        <div class="text-xs font-extrabold text-amber-900 mb-3">المزايا الستّ التي جعلت «اللفظ» الأداة الأهمّ في حياة الإنسان:</div>
+                        <div class="flex flex-wrap gap-2 text-xs font-bold text-emeraldDeep">
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">١. سهولة إيجاده بلا مؤونة</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">٢. يُسر استعماله</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">٣. مرونته واستيعابه للمعاني</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">٤. قابليّته للتكثّر والوفرة</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">٥. انضباطه بالقواعد</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200">٦. تواجده الدائم في متناول الجميع</span>
+                        </div>
+                    </div>
+                </div>
+            `
+        };
+
+        function switchSemTab(key) {
+            document.querySelectorAll('.sem-btn').forEach(btn => {
+                if (btn.dataset.sem === key) {
+                    btn.className = 'sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-emeraldDeep text-white border-emeraldDeep shadow-sm';
+                } else {
+                    btn.className = 'sem-btn p-3.5 rounded-2xl text-sm font-bold border-2 transition bg-ivory text-charcoal border-slate-200 hover:border-goldAntique';
+                }
+            });
+            document.getElementById('sem-content').innerHTML = semData[key];
+        }
+
+        // ==================== SECTION 6: WAD THEORIES ====================
+        function toggleOrigin(type) {
+            const bWad = document.getElementById('orig-wad');
+            const bDhat = document.getElementById('orig-dhat');
+            const box = document.getElementById('origin-box');
+            if (type === 'wad') {
+                bWad.className = 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emeraldDeep text-white transition';
+                bDhat.className = 'px-4 py-1.5 rounded-lg text-xs font-bold text-charcoal transition';
+                box.innerHTML = '<strong>وضعية العلاقة:</strong> هي الإجابة المتسالم عليها؛ فما يوجب سببية تصوّر اللفظ لتصوّر المعنى هو <strong>الوضع العرفي</strong> (وهو ما يشمل العلامات والرموز أيضاً). ويدور البحث حول حقيقة هذا الوضع.';
+            } else {
+                bDhat.className = 'px-4 py-1.5 rounded-lg text-xs font-bold bg-emeraldDeep text-white transition';
+                bWad.className = 'px-4 py-1.5 rounded-lg text-xs font-bold text-charcoal transition';
+                box.innerHTML = '<strong>ذاتية العلاقة:</strong> نُسبت إلى سقراط وأفلاطون، كما نُسبت إلى المعتزلي «عباد بن سليمان الصيمري» (وإن كان ظاهر كلام الصيمري هو وجود مناسبة حاملة للواضع لا ذاتية العلاقة). ولم يتبنّ هذا المسلك صراحةً مفكّر في تاريخ الفكر الإسلامي.';
+            }
+        }
+
+        const wadTheories = [
+            {
+                cat: 'real',
+                title: '١. جعل التلازم الواقعي',
+                scholar: 'المحقّق العراقي',
+                desc: 'الوضع هو جعل التلازم الواقعي في وعاء «نفس الأمر» بين اللفظ والمعنى، فلا ينتفي بانتفاء اللحاظ الذهني.',
+                critique: 'المجعول بالاعتبار لا ينقلب أمراً تكوينيّاً واقعيّاً؛ والتلازم الذهني من مقولة الكيف النفساني (قد ينتفي بالنسيان) لا من الأمور النفس الأمرية.'
+            },
+            {
+                cat: 'taahud',
+                title: '٢. مسلك التعهّد والالتزام',
+                scholar: 'النهاوندي، أبو المجد، الخوئي',
+                desc: 'تعهّد المتكلّم بألّا يستعمل اللفظ المعيّن إلّا إذا قصد تفهيم المعنى المعيّن؛ ومن نتائجه إنتاج الدلالة التصديقية.',
+                critique: 'نقده الشهيد الصدر بأنّه لا يفسّر الإجمال والإهمال ولا القرائن المنفصلة، ولا ينسجم مع فهم الطفل للغة دون قدرة على الاستدلال.'
+            },
+            {
+                cat: 'itibar',
+                title: '٣. اعتبار الاختصاص',
+                scholar: 'المحقّق الأصفهاني',
+                desc: 'تخصيص اللفظ بالمعنى في عالم الاعتبار على غرار نصب العلامة الخارجية (كعلامة ٥٠ كم) على رأس المسافة.',
+                critique: 'مجرّد الوضع (حتّى الخارجي) لا يوجب الدلالة ما لم تسبقه علقة دلالية؛ كما أنّ الدلالة لا تنتفي بمجرّد اعتبار رفعها.'
+            },
+            {
+                cat: 'itibar',
+                title: '٤. اعتبار وحدة اللفظ والمعنى',
+                scholar: 'العلّامة الطباطبائي',
+                desc: 'اعتبار العينية والاتحاد بين اللفظ والمعنى، فتسري آثار المعنى (كالمحبوبية وحصول التصوّر عند الإحساس) إلى اللفظ.',
+                critique: 'لا تتحقّق بمجرّد الاعتبار وحدة حقيقية خارجية تنقل آثار الإحساس بالمعنى الخارجي إلى الإحساس باللفظ.'
+            },
+            {
+                cat: 'itibar',
+                title: '٥. اعتبار آلية اللفظ للمعنى',
+                scholar: 'مذكور في تقريرات الشهيد الصدر',
+                desc: 'حقيقة الوضع هي اعتبار آلية اللفظ لتصوّر المعنى، ومنه تنشأ الدلالة.',
+                critique: 'الاعتبار المحض لا يُنشئ سببية تكوينية، واللفظ الخارجي غير قابل للتصرّف الاعتباري الذهني، وصورة اللفظ تحكي عن اللفظ لا عن المعنى.'
+            },
+            {
+                cat: 'real',
+                title: '٦. القرن الأكيد (العلقة التكوينية)',
+                scholar: 'الأستاذ الشهيد الصدر',
+                desc: 'يبتني على ٣ قوانين تكوينية (المنعكس الطبيعي، الشرطي الأوّل بالتشابه، والشرطي الثاني بالاقتران الأكيد الكمّي أو الكيفي).',
+                critique: 'وردت عليه ٥ إشكالات: القرن الأكيد أثر للوضع لا عينه (بينهما عموم من وجه)، ينتفي بانتفاء الذهن، من شؤون الاستعمال المتأخّر، الاعتبار لا ينشئ سببية تكوينية، ولزوم الدور.'
+            }
+        ];
+
+        function filterWad(cat) {
+            document.querySelectorAll('.wf-btn').forEach(btn => {
+                if (btn.dataset.wf === cat) {
+                    btn.className = 'wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-emeraldDeep text-white';
+                } else {
+                    btn.className = 'wf-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-parchment text-charcoal hover:bg-goldAntique/20';
+                }
+            });
+            const list = cat === 'all' ? wadTheories : wadTheories.filter(t => t.cat === cat);
+            document.getElementById('wad-grid').innerHTML = list.map(t => `
+                <div class="bg-parchment/60 rounded-2xl p-5 border border-goldAntique/20 flex flex-col justify-between hover:shadow-md transition">
+                    <div>
+                        <div class="text-xs font-bold text-goldAntique mb-1">${t.scholar}</div>
+                        <h4 class="font-extrabold text-emeraldDeep text-base mb-2">${t.title}</h4>
+                        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mb-3">${t.desc}</p>
+                    </div>
+                    <div class="bg-white/90 rounded-xl p-3 border border-rose-200/60 text-xs text-slate-700">
+                        <strong class="text-rose-800">النقد:</strong> ${t.critique}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Hikaya Chosen Theory Stepper
+        const hikayaTabs = {
+            muqaddimat: `
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-white/10 rounded-2xl p-5 border border-white/15">
+                        <div class="text-goldLight font-extrabold text-xs mb-1">المقدّمة الأولى</div>
+                        <div class="font-bold text-base mb-2">التجريد والتجزئة والتركيب</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">يخلق الذهن الكلّيات بالتجريد والتعميم، والمفاهيم الاعتبارية بالتجزئة والتركيب (مثل: جبل الذهب).</p>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-5 border border-white/15">
+                        <div class="text-goldLight font-extrabold text-xs mb-1">المقدّمة الثانية</div>
+                        <div class="font-bold text-base mb-2">تجزئة الصفة والذات</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">يعزل الذهن صفةً عن ذاتٍ ويسندها لذاتٍ أخرى (مثل: الصخرة الصمّاء، والفكرة العمياء).</p>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-5 border border-white/15">
+                        <div class="text-goldLight font-extrabold text-xs mb-1">المقدّمة الثالثة</div>
+                        <div class="font-bold text-base mb-2">الاعتبارات القانونية</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">بنفس الآلية ينتزع الذهن «الملكية» و«السلطنة والآمرية» من علاقته بفعله وأعضائه ويعمّمها اجتماعيّاً.</p>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-5 border border-white/15">
+                        <div class="text-goldLight font-extrabold text-xs mb-1">المقدّمة الرابعة</div>
+                        <div class="font-bold text-base mb-2">سلطة النفس على الحكاية</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">حكاية الصورة الذهنية عن الخارج ظاهرة نفسانية تحت سلطة النفس، فيمكنها إضفاء هذه الخاصّة على صورة اللفظ.</p>
+                    </div>
+                </div>
+            `,
+            marahil: `
+                <div class="grid md:grid-cols-3 gap-5">
+                    <div class="bg-white/10 rounded-2xl p-6 border border-goldLight/30 relative">
+                        <div class="w-8 h-8 rounded-full bg-goldAntique text-emeraldDark font-extrabold flex items-center justify-center mb-3">١</div>
+                        <h4 class="font-extrabold text-lg text-goldLight mb-2">مرحلة اعتبار الحكاية</h4>
+                        <p class="text-xs sm:text-sm text-ivory/90 leading-relaxed">يعتبر الواضع للفظ خاصّية الحكاية عن المعنى الخارجي. إن كان الاعتبار فرديّاً دفعيّاً فهو «وضع تعييني»، وإن كان جمعيّاً تدريجيّاً فهو «وضع تعيّني».</p>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-6 border border-goldLight/30 relative">
+                        <div class="w-8 h-8 rounded-full bg-goldAntique text-emeraldDark font-extrabold flex items-center justify-center mb-3">٢</div>
+                        <h4 class="font-extrabold text-lg text-goldLight mb-2">الحكاية الحقيقية بالاستعمال</h4>
+                        <p class="text-xs sm:text-sm text-ivory/90 leading-relaxed">يتحوّل الاعتبار عبر الاستعمال إلى حكاية حقيقية، وينتقل إلى ذهن السامع عبر «التقليد» الطبيعي، مع حاجة في البداية إلى الالتفات.</p>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-6 border border-goldLight/30 relative">
+                        <div class="w-8 h-8 rounded-full bg-goldAntique text-emeraldDark font-extrabold flex items-center justify-center mb-3">٣</div>
+                        <h4 class="font-extrabold text-lg text-goldLight mb-2">الملكة والمهارة (القرن الأكيد)</h4>
+                        <p class="text-xs sm:text-sm text-ivory/90 leading-relaxed">بكثرة الممارسة تتولّد ملكة ذهنية ينتقل بها الذهن عفويّاً من اللفظ إلى المعنى. وهنا يبرز دور «القرن الأكيد» كوسيلة للتدرّب لا كحقيقة للوضع.</p>
+                    </div>
+                </div>
+            `,
+            nataij: `
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">١. دفع إشكالات القرن الأكيد</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">الوضع يبقى ثابتاً وإن انقرض أهل اللغة، والقرن الأكيد مجرّد وسيلة لاكتساب المهارة لا عين الوضع، فيندفع الدور.</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">٢. إنتاج الدلالة التصوّرية</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">حكاية اللفظ عن المعنى قهرية لا تتوقّف على قصد المتكلّم، فتنتج الدلالة التصوّرية لا التصديقية.</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">٣. تعليل السببية بالحكاية</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">التلازم بين صورتي اللفظ والمعنى معلولٌ لحكاية اللفظ عن الواقع الخارجي، وليس العكس.</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">٤. سريان الآثار النفسانية</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">تفسّر سرّ انتقال الحبّ والبغض والسكينة من المعنى إلى اللفظ: ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾.</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">٥. تعلّم الطفل بالتقليد</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">يتعلّم الطفل اللغة عبر التقبّل التقليدي لحكاية اللفظ عن المعنى محاكاةً لذهن أمّه أو معلّمه.</p>
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-2xl border border-white/15">
+                        <div class="font-extrabold text-goldLight text-sm mb-1">٦. التفريق بين التعييني والتعيّني</div>
+                        <p class="text-xs text-ivory/85 leading-relaxed">في التعييني يتقدّم اعتبار الحكاية على الحكاية الحقيقية، وفي التعيّني تتقدّم الحكاية الحقيقية بالقرينة ثمّ يستقرّ الاعتبار.</p>
+                    </div>
+                </div>
+            `
+        };
+
+        function switchHikayaTab(tab) {
+            document.querySelectorAll('.ht-btn').forEach(btn => {
+                btn.className = 'ht-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/10 text-white hover:bg-white/20 transition';
+            });
+            document.getElementById('ht-' + tab).className = 'ht-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-goldAntique text-emeraldDark transition shadow-md';
+            document.getElementById('hikaya-content').innerHTML = hikayaTabs[tab];
+        }
+
+        // ==================== INITIALIZE APP ====================
+        window.addEventListener('DOMContentLoaded', () => {
+            selectCriterion('subject');
+            renderDefinitionsList();
+            renderClassTabs();
+            switchSemTab('haml');
+            toggleOrigin('wad');
+            filterWad('all');
+            switchHikayaTab('muqaddimat');
+        });
+    </script>
+</body>
+</html>
