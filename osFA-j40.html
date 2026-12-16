@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۰</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       1. DESIGN TOKENS & 3 HIGH-CONTRAST HAWZA THEMES
+       - Dark text (#0F172A, #1E293B, #064E3B) EXPLICITLY on all light cards
+       - White (#FFFFFF) & Light Gold (#FDE68A) STRICTLY on dark backgrounds
+       ===================================================================== */
+    :root,
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #064E3B;
+      --dark-hover: #042F27;
+      --accent: #C5A059;
+      --accent-light: #FDE68A;
+      --accent-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #064E3B;
+    }
+
+    [data-theme="azure"] {
+      --dark-1: #0F2942;
+      --dark-2: #163A63;
+      --dark-hover: #0A1D30;
+      --accent: #D4A03A;
+      --accent-light: #FDE68A;
+      --accent-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0F2942;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #111827;
+      --dark-2: #1F2937;
+      --dark-hover: #090D16;
+      --accent: #D9A043;
+      --accent-light: #FDE68A;
+      --accent-dark: #78350F;
+      --soft-bg: #F1F5F9;
+      --soft-border: #94A3B8;
+      --heading: #111827;
+    }
+
+    :root {
+      --bg-page: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-blue: #EFF6FF;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #475569;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-amber: #FCD34D;
+      --border-blue: #93C5FD;
+      --border-danger: #FDA4AF;
+
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+    }
+
+    /* =====================================================================
+       2. RESET & PERSIAN/ARABIC TYPOGRAPHY
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.9;
+      overflow-x: hidden;
+    }
+
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.22em;
+      line-height: 2.15;
+      font-weight: 700;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       3. STICKY HEADER & NAVIGATION
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: #E2E8F0;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.15s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      border: 2px solid var(--accent);
+    }
+
+    .brand-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.4;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-top: 2px;
+    }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-body);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .mode-btn:hover {
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+    }
+
+    .mode-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 7px;
+    }
+
+    .theme-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease;
+    }
+
+    .theme-dot:hover { transform: scale(1.15); }
+
+    .font-btn {
+      padding: 3px 8px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid #E2E8F0;
+      scrollbar-width: none;
+    }
+
+    .sub-nav::-webkit-scrollbar { display: none; }
+
+    .sub-nav a {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background-color: var(--bg-slate);
+      color: var(--text-primary);
+      border: 1px solid #E2E8F0;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .sub-nav a:hover {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+    }
+
+    /* =====================================================================
+       4. MAIN LAYOUT & HERO SECTION
+       ===================================================================== */
+    main {
+      padding: 24px 0 50px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--accent);
+    }
+
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: #E2E8F0;
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb .sep { color: var(--accent-light); font-weight: 900; }
+    .breadcrumb .cur { color: var(--accent-light); font-weight: 800; }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hero-pill {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .hero-pill.gold {
+      background-color: var(--accent-light);
+      color: #0F172A;
+      border-color: var(--accent-light);
+    }
+
+    .hero-h1 {
+      font-size: 1.48rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.55;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 768px) { .hero-h1 { font-size: 2rem; } }
+    .hero-h1 span { color: var(--accent-light); }
+
+    .hero-lead {
+      font-size: 0.92rem;
+      color: #F1F5F9;
+      max-width: 920px;
+      margin-bottom: 22px;
+      line-height: 1.9;
+    }
+
+    /* 3 Crisp White Summary Cards inside Hero (EXPLICIT DARK TEXT) */
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+
+    .hero-axis-card {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border-radius: 16px;
+      padding: 16px;
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+
+    .hero-axis-card:hover { transform: translateY(-2px); }
+
+    .hero-axis-card h3 {
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: var(--heading);
+      margin-bottom: 6px;
+    }
+
+    .hero-axis-card p {
+      font-size: 0.82rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+
+    /* =====================================================================
+       5. CONTENT SECTIONS & LIGHT CARDS (EXPLICIT DARK TEXT EVERYWHERE)
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card);
+      color: var(--text-body);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+      scroll-margin-top: 138px;
+    }
+
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 2px solid #E2E8F0;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border: 1px solid var(--soft-border);
+      margin-bottom: 8px;
+    }
+
+    .sec-badge.amber {
+      background-color: var(--bg-amber);
+      color: var(--accent-dark);
+      border-color: var(--border-amber);
+    }
+
+    .sec-badge.blue {
+      background-color: var(--bg-blue);
+      color: #1E3A8A;
+      border-color: var(--border-blue);
+    }
+
+    .sec-badge.danger {
+      background-color: var(--bg-danger);
+      color: var(--text-danger);
+      border-color: var(--border-danger);
+    }
+
+    .sec-title {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--heading);
+      line-height: 1.48;
+    }
+
+    .sec-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white {
+      background-color: #FFFFFF;
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-soft {
+      background-color: var(--bg-soft);
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-theme {
+      background-color: var(--soft-bg);
+      color: #0F172A;
+      border: 2px solid var(--dark-2);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-amber {
+      background-color: var(--bg-amber);
+      color: #0F172A;
+      border: 2px solid var(--border-amber);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-blue {
+      background-color: var(--bg-blue);
+      color: #0F172A;
+      border: 2px solid var(--border-blue);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-danger {
+      background-color: var(--bg-danger);
+      color: #0F172A;
+      border: 2px solid #E11D48;
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .quote-box {
+      background-color: #FFFFFF;
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-top: 10px;
+      font-weight: 700;
+    }
+
+    .ref-pill {
+      display: inline-block;
+      margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #475569; }
+
+    /* Tabs & Step Buttons */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+
+    .tab-btn {
+      padding: 9px 15px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 800;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border-color: var(--dark-2);
+    }
+
+    .tab-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+    }
+
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .step-btn {
+      padding: 11px 13px;
+      border-radius: 14px;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      text-align: right;
+      font-size: 0.8rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      transition: all 0.2s ease;
+    }
+
+    .step-btn:hover {
+      border-color: var(--dark-2);
+      background-color: var(--soft-bg);
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: #FFFFFF;
+      color: var(--heading);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .step-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+      transform: translateY(-2px);
+    }
+
+    .step-btn.active .step-num {
+      background-color: var(--accent-light);
+      color: #0F172A;
+      border-color: var(--accent-light);
+    }
+
+    /* Flow Row */
+    .flow-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      align-items: stretch;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; }
+    }
+
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--accent-dark);
+    }
+
+    /* Action Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      transition: all 0.18s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #C5A059; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+
+    /* Quiz */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--dark-2);
+      background-color: var(--soft-bg);
+      color: var(--heading);
+    }
+
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* Studio */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 320px 1fr; } }
+
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .canvas-stage {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .caption-area {
+      width: 100%;
+      min-height: 155px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: inherit;
+      font-size: 0.84rem;
+      line-height: 1.8;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 380px;
+      z-index: 999;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-top: 3px solid var(--accent);
+      padding: 22px 16px;
+      text-align: center;
+      font-size: 0.86rem;
+    }
+
+    footer strong { color: var(--accent-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای ثابت ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۴۰</div>
+          <div>
+            <div class="brand-title">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۰</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active" onclick="switchView('info')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn" onclick="switchView('studio')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <div class="tool-group" title="تغییر تم رنگی">
+            <button type="button" class="theme-dot" onclick="setTheme('emerald')" style="background:linear-gradient(135deg,#053A30 50%,#C5A059 50%)" aria-label="زمردی و طلایی"></button>
+            <button type="button" class="theme-dot" onclick="setTheme('azure')" style="background:linear-gradient(135deg,#0F2942 50%,#D4A03A 50%)" aria-label="لاجوردی و طلایی"></button>
+            <button type="button" class="theme-dot" onclick="setTheme('navy')" style="background:linear-gradient(135deg,#111827 50%,#D9A043 50%)" aria-label="سرمه‌ای شب"></button>
+          </div>
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" class="font-btn" onclick="adjustFont(-1)">-A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(0)">A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(1)">+A</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec-1">۱. دعا و سه عنصر تهیؤ قلب</a>
+        <a href="#sec-2">۲. خلافت، ولایت و وجود جمعی امام</a>
+        <a href="#sec-3">۳. ایراد اول بر آیۀ تعذیب</a>
+        <a href="#sec-4">۴. محوریت جمع، سؤال قیامت و اعراف</a>
+        <a href="#sec-5">۵. آزمونک مرور (۶ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- بخش آغازین (Hero) -->
+    <section class="hero-card">
+      <div class="breadcrumb">
+        <span>اصول عملیه</span><span class="sep">◂</span>
+        <span>اصل برائت</span><span class="sep">◂</span>
+        <span>برائت شرعی</span><span class="sep">◂</span>
+        <span>بررسی ادلۀ برائت شرعیه</span><span class="sep">◂</span>
+        <span>نوع اول از ادله: آیات قرآن کریم</span><span class="sep">◂</span>
+        <span class="cur">استدلال به آیۀ شریفۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۴۰ | ۲۱/۰۹/۱۴۰۵ (سال تحصیلی ۱۴۰۵–۱۴۰۶)</span>
+      </div>
+
+      <h1 class="hero-h1">مقدمۀ ولایی-اجتماعی و <span>ایراد اول بر استدلال به آیۀ نفی تعذیب</span></h1>
+      <p class="hero-lead">
+        بخش نخست: روش تربیتی دعا، سه عنصر تهیؤ قلب، سلسله‌مراتب خلافت، مِنیّت و وجود جمعی امام؛ بخش دوم: ایراد اول بر آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» (سوره اسراء: ۱۵)، محوریت جمع در قیامت، حل تعارض آیات سؤال و نقش اصحاب اعراف.
+      </p>
+
+      <!-- ۳ کارت چکیدۀ روشن با متن تیره -->
+      <div class="hero-axes">
+        <a href="#sec-1" class="hero-axis-card">
+          <h3>۱. سه عنصر تهیؤ قلب و اثر جمع</h3>
+          <p>روش تربیتی دعا در رجب، شعبان، رمضان و حج؛ اختلاف مرتبۀ زمان، مکان و جمع، و محاسبۀ ثواب همۀ اعضای جمع به میزان بهترین فرد آن.</p>
+        </a>
+        <a href="#sec-2" class="hero-axis-card">
+          <h3>۲. ولایت، مِنیّت و وجود جمعی امام</h3>
+          <p>خلافت اوحد پیامبر(ص)، امارت امیرالمؤمنین(ع) بر انبیا و ائمه، پیوند «مِنیّت» و «معیّت»، جلوۀ حضرت زهرا(س) و تقویت وجود جمعی امام با تقوا.</p>
+        </a>
+        <a href="#sec-3" class="hero-axis-card">
+          <h3>۳. ایراد اول برائت و محوریت جمع در قیامت</h3>
+          <p>اختصاص موضوع آیۀ تعذیب به عذاب دنیوی امت‌ها، حل تعارض آیات سؤال قیامت با محوریت امامت، و شرط اذن اصحاب اعراف برای ورود به بهشت.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- بخش ۱: روش تربیتی دعا و سه عنصر تهیؤ قلب -->
+    <section id="sec-1" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge amber">بخش اول — مقدمۀ تربیتی حلول ماه رجب</span>
+        <h2 class="sec-title">۱. روش تربیتی دعا و سه عنصر تهیؤ قلب</h2>
+        <p class="sec-desc">تبریک حلول ماه رجب و آمادگی در رجب و شعبان برای ضیافت الهی در ماه رمضان</p>
+      </div>
+
+      <div class="box-soft" style="margin-bottom: 16px;">
+        <h3>دعا؛ عجیب‌ترین و مؤثرترین روش تربیتی ائمۀ هدی (ع)</h3>
+        <p>
+          یکی از عجیب‌ترین و مؤثرترین روش‌هایی که ائمۀ هدی (ع) در تزکیۀ مردم و شیعیان و تعلیم معارف بلند الهی در پیش گرفتند، <strong>روش دعاست</strong>. بیشترین ادعیۀ صادره از ائمۀ هدی (ع) در مناسبت‌های خاص یعنی <strong>ایام رجب، شعبان، ماه رمضان و ایام و مناسک حج</strong> است؛ که نشان می‌دهد باید از زمان و مکان خاص بهرۀ ویژه گرفت.
+        </p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 16px;">
+        <div class="box-white">
+          <span class="sec-badge">عنصر ۱</span>
+          <h3>زمان مخصوص</h3>
+          <p class="muted">ازمنه از ناحیۀ ظرفیت برای ذکر خدا و تزکیۀ نفس دارای رتبه‌ها و مراتب مختلف هستند (مانند رجب، شعبان، رمضان و ایام حج).</p>
+        </div>
+        <div class="box-white">
+          <span class="sec-badge">عنصر ۲</span>
+          <h3>مکان مخصوص</h3>
+          <p class="muted">امکنه نیز در ظرفیت ذکر خدا و آمادگی قلب برای مناجات و عبادت الهی اختلاف مرتبه دارند.</p>
+        </div>
+        <div class="box-theme">
+          <span class="sec-badge amber">عنصر ۳ (اثر شگفت‌انگیز)</span>
+          <h3>جمع مخصوص</h3>
+          <p>انسان در چه جمع و مجموعه‌ای از مردم دعا کند یا عبادت انجام دهد، در تهیؤ قلب و پذیرش دعا تأثیر عجیبی دارد.</p>
+        </div>
+      </div>
+
+      <div class="box-amber">
+        <strong style="color: var(--accent-dark);">اثر شگفت‌انگیز حضور در جمع:</strong>
+        <p style="margin-top: 4px;">
+          از روایات استفاده می‌شود هنگامی که عمل عبادی به‌طور جمعی انجام می‌گیرد، با وجود تفاوت افراد در حضور قلب و استعداد، خداوند به هر یک از اعضای جمع (حتی کمترین فرد) <strong>ثوابی کمتر از ثواب بهترین فرد آن جمع</strong> عطا نمی‌فرماید. ازاین‌رو بسیار به‌جاست که انسان در جمع‌هایی حاضر شود که مظانّ حضور بهترین‌هاست.
+        </p>
+      </div>
+    </section>
+
+    <!-- بخش ۲: منظومۀ خلافت، ولایت، مِنیّت و وجود جمعی امام -->
+    <section id="sec-2" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش دوم — معارف ولایی و علم‌الاجتماع اسلامی</span>
+        <h2 class="sec-title">۲. منظومۀ خلافت، ولایت، مِنیّت و وجود جمعی امام</h2>
+        <p class="sec-desc">اوج پیوند جمعی در پیوستن به ولایت ائمۀ هدی (ع) و امیرالمؤمنین (ع) تجلی می‌یابد</p>
+      </div>
+
+      <!-- تب‌های سلسله‌مراتب خلافت -->
+      <h3 style="color: var(--heading); margin-bottom: 10px;">سلسله‌مراتب خلافت الهی (هر مرتبه را انتخاب کنید):</h3>
+      <div id="khilafahTabs" class="tabs-bar"></div>
+      <div id="khilafahPanel" class="box-soft" style="margin-bottom: 20px;"></div>
+
+      <!-- چهار کارت جامع بخش دوم -->
+      <div class="grid-2" style="margin-bottom: 16px;">
+        <div class="box-white">
+          <span class="sec-badge amber">اختصاص لقب «امیرالمؤمنین»</span>
+          <h3>امارت امیرالمؤمنین (ع) بر همۀ مؤمنین (انبیا و ائمه)</h3>
+          <p style="margin-bottom: 8px;">
+            دلیل نهی روایات از اطلاق «امیرالمؤمنین» بر سایر ائمه آن است که واژۀ «امیر» بر جمع محلای به الف و لام (<strong>المؤمنون</strong>) اضافه شده که همۀ مؤمنین را شامل می‌شود:
+          </p>
+          <div class="quote-box arabic">
+            «وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ النَّبِيِّينَ... لَتُؤْمِنُنَّ بِهِ»
+            <div><span class="ref-pill">سوره آل عمران: ۸۱ — انبیا جزء مؤمنین به رسول اکرم(ص)</span></div>
+          </div>
+          <div class="quote-box arabic">
+            «آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ»
+            <div><span class="ref-pill">سوره بقره: ۲۸۵ — ائمۀ هدی جزء مؤمنین</span></div>
+          </div>
+          <p class="muted" style="margin-top: 8px;">پس حضرت علی (ع) بر همۀ ائمۀ هدی و بر همۀ رسل و نبیّین الهی امارت دارد.</p>
+        </div>
+
+        <div class="box-white">
+          <span class="sec-badge">علم‌الاجتماع اسلامی</span>
+          <h3>اشتراک در اعمال، «مِنیّت» و «معیّت»</h3>
+          <p>
+            اولیای امیرالمؤمنین (ع) در اجر و اعمال آن حضرت (حتی نمازهای ایشان) شریک‌اند؛ نوعی پیوستگی و اتحاد (نه اتحاد حلولی صوفیه و دراویش).
+          </p>
+          <ul style="padding-right: 18px; margin-top: 8px; display: flex; flex-direction: column; gap: 6px;">
+            <li><strong>مِنیّت:</strong> «سلمانُ منّا»، «شیعتنا منّا» و آیۀ حضرت ابراهیم(ع): <span class="arabic">«فَمَنْ تَبِعَنِي فَإِنَّهُ مِنِّي»</span> <span class="ref-pill">سوره ابراهیم: ۳۶</span>.</li>
+            <li><strong>معیّت (فرع مِنیّت):</strong> تفکیک مَثَل در تورات (<span class="arabic">«ذَٰلِكَ مَثَلُهُمْ فِي التَّوْرَاةِ»</span>) و مَثَل در انجیل (<span class="arabic">«وَمَثَلُهُمْ فِي الْإِنْجِيلِ كَزَرْعٍ أَخْرَجَ شَطْأَهُ...»</span>) در <span class="arabic">«مُحَمَّدٌ رَسُولُ اللَّهِ وَالَّذِينَ مَعَهُ...»</span> <span class="ref-pill">سوره فتح: ۲۹</span>.</li>
+            <li><strong>نقطۀ مقابل:</strong> تولّی طاغوت یا یهود و نصاری موجب «منهم» شدن است: <span class="arabic">«وَمَنْ يَتَوَلَّهُمْ فَإِنَّهُ مِنْهُمْ»</span> <span class="ref-pill">سوره مائده: ۵۱</span>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-amber">
+          <span class="sec-badge amber">پدیدۀ شایستۀ تحقیق علمی</span>
+          <h3>جلوۀ شگفت‌انگیز حضرت زهرا (س) در وجدان شیعی و بغض دشمنان</h3>
+          <p>
+            حضور صدیقۀ طاهره حضرت زهرا (س) در وجدان شیعی پس از ۱۴۰۰ سال با معیارهای عادی غیرقابل تفسیر است و حتی <strong>اقوای از حضور ائمۀ هدی (ع)</strong> است. در نقطۀ مقابل، بغض دشمنان نیز نسبت به ایشان خاص است؛ مانند خاطرۀ نقل‌شده از <strong>دکتر جعفری</strong> (نخست‌وزیر اسبق عراق، یا دکتر بلال) در دوران دانشجویی که دانشجوی غیرشیعه با دیدن تابلوی دبیرستان <strong>«ثانویة الزهراء»</strong> گفت: نمی‌دانم چرا نسبت به این اسم حِقد و کینه احساس می‌کنم! امروز نیز فرزندان حضرت زهرا (س) — <strong>امام خمینی (ره)، رهبر شهید، امام حاضر، سید حسن نصرالله، سید محمدباقر صدر و سید محمد صدر</strong> — جهان را دگرگون کرده‌اند.
+          </p>
+        </div>
+
+        <div class="box-theme">
+          <span class="sec-badge">ولایت = اتصال</span>
+          <h3>وجود جمعی امیرالمؤمنین (ع) و یاری ایشان پس از ۱۴۰۰ سال</h3>
+          <div class="quote-box arabic" style="margin-top: 6px;">
+            «أَلَا وَإِنَّ لِكُلِّ مَأْمُومٍ إِمَاماً يَقْتَدِي بِهِ... وَلَكِنْ أَعِينُونِي بِوَرَعٍ وَاجْتِهَادٍ وَعِفَّةٍ وَسَدَادٍ»
+            <div><span class="ref-pill">نهج‌البلاغه؛ نامه ۴۵</span></div>
+          </div>
+          <p style="margin-top: 8px;">
+            یاری حضرت پس از ۱۴۰۰ سال از آن روست که ایشان یک <strong>«وجود جمعی»</strong> دارند؛ بی‌تقوایی پیروان، وجود جمعی حضرت را تضعیف و تقوا و پاکی آن را تقویت می‌کند. لذا امام صادق (ع) فرمودند: <span class="arabic">«كُونُوا لَنَا زَيْناً وَلَا تَكُونُوا عَلَيْنَا شَيْناً»</span> <span class="ref-pill">امالی صدوق؛ ص ۴۰۰</span>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۳: ایراد اول بر استدلال به آیۀ تعذیب -->
+    <section id="sec-3" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">بخش سوم — بازگشت به بحث اصولی برائت شرعیه</span>
+        <h2 class="sec-title">۳. ایراد اول بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</h2>
+        <p class="sec-desc">مرور ۵ مطلب پیشین و طرح نخستین ایراد (از سه ایراد) بر استدلال به آیۀ نفی تعذیب</p>
+      </div>
+
+      <div class="box-soft" style="margin-bottom: 16px;">
+        <strong>مرور ۵ مطلب پیشین:</strong> آیۀ شریفۀ <span class="arabic">«وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»</span> <span class="ref-pill">سوره اسراء: ۱۵</span> در سیاق بیان سنت‌های اجتماعی قرآن در هلاک و استبدال امت‌ها در مسیر تحقق جامعۀ عدل الهی است و از دایرۀ برائت شرعیه خارج است.
+      </div>
+
+      <div class="box-danger" style="margin-bottom: 18px;">
+        <h3 style="color: var(--text-danger);">ایراد اول (از سه ایراد): اختصاص عذاب به عذاب دنیوی امت‌ها و جوامع</h3>
+        <p>
+          مراد از عذاب در این آیه، <strong>عذاب دنیوی نازل‌شده بر امت‌ها و جوامع</strong> است (نه عقاب اخروی تک‌تک مکلفین در موارد نبود بیان). در همۀ آیات هم‌سیاق، سخن از «أهل القری» و قوانین حاکم بر جوامع است:
+        </p>
+      </div>
+
+      <!-- شبکۀ ۵ شاهد قرآنی أهل القری -->
+      <div class="grid-3" style="margin-bottom: 18px;">
+        <div class="box-white">
+          <div class="arabic" style="color: var(--heading);">«وَإِذَا أَرَدْنَا أَنْ نُهْلِكَ قَرْيَةً أَمَرْنَا مُتْرَفِيهَا فَفَسَقُوا فِيهَا... فَدَمَّرْنَاهَا تَدْمِيرًا»</div>
+          <span class="ref-pill">سوره اسراء: ۱۶</span>
+        </div>
+        <div class="box-white">
+          <div class="arabic" style="color: var(--heading);">«وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ»</div>
+          <span class="ref-pill">سوره هود: ۱۱۷</span>
+        </div>
+        <div class="box-white">
+          <div class="arabic" style="color: var(--heading);">«وَلَوْ أَنَّ أَهْلَ الْقُرَىٰ آمَنُوا وَاتَّقَوْا لَفَتَحْنَا عَلَيْهِمْ بَرَكَاتٍ...»</div>
+          <span class="ref-pill">سوره اعراف: ۹۶</span>
+        </div>
+        <div class="box-white">
+          <div class="arabic" style="color: var(--heading);">«وَإِنْ مِنْ قَرْيَةٍ إِلَّا نَحْنُ مُهْلِكُوهَا قَبْلَ يَوْمِ الْقِيَامَةِ»</div>
+          <span class="ref-pill">سوره اسراء: ۵۸</span>
+        </div>
+        <div class="box-white">
+          <div class="arabic" style="color: var(--heading);">«وَمَا أَهْلَكْنَا مِنْ قَرْيَةٍ...»</div>
+          <span class="ref-pill">سوره حجر: ۴</span>
+        </div>
+        <div class="box-amber">
+          <h3>نبود فردِ جدا از جمع در قرآن</h3>
+          <p>از نگاه قرآن، هیچ فردی خارج از مجموعه و بی‌تفاوت به نظامات وجود ندارد؛ فردی که خود را در برابر امام بی‌تفاوت می‌پندارد، ملحق به جبهۀ مقابل امام است.</p>
+        </div>
+      </div>
+
+      <!-- پاسخ به اشکال مورد و موضوع -->
+      <div class="box-theme">
+        <span class="sec-badge">پرسش و پاسخ کلاسی — تفاوت «موضوع» با «مورد»</span>
+        <h3>تفاوت آیۀ تعذیب با قاعدۀ «لَا تَنْقُضِ الْيَقِينَ بِالشَّكِّ»</h3>
+        <div class="grid-2" style="margin-top: 10px;">
+          <div class="box-white">
+            <strong>در «لَا تَنْقُضِ الْيَقِينَ بِالشَّكِّ»:</strong>
+            <p class="muted" style="margin-top: 4px;">«الیقین» مطلق و «الشک» نیز مطلق است؛ لذا قضیۀ خاص در روایت صرفاً <strong>مورد</strong> است و مانع اطلاق کبری نمی‌شود.</p>
+          </div>
+          <div class="box-white">
+            <strong>در «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا»:</strong>
+            <p class="muted" style="margin-top: 4px;">با قرائن سیاقی سورۀ اسراء (سورۀ سنت‌های اجتماعی)، «امت‌ها و جوامع» خودِ <strong>موضوع</strong> سنت الهی‌اند نه صرفِ مورد؛ پس آیه ناظر به عقاب اخروی افراد نیست.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۴: محوریت جمع در قیامت، حل تعارض آیات سؤال و اصحاب اعراف -->
+    <section id="sec-4" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge blue">بخش چهارم — معارف قیامت و تبیین قرآنی قسیم الجنة والنار</span>
+        <h2 class="sec-title">۴. محوریت جمع در قیامت، حل تعارض آیات سؤال و اصحاب اعراف</h2>
+        <p class="sec-desc">در قیامت نیز ثواب و عذاب متوجه جمع‌هاست: <span class="arabic">«يَوْمَ نَدْعُو كُلَّ أُنَاسٍ بِإِمَامِهِمْ...»</span> <span class="ref-pill">سوره اسراء: ۷۱</span></p>
+      </div>
+
+      <!-- حل تعارض ظاهری آیات سؤال -->
+      <h3 style="color: var(--heading); margin-bottom: 10px;">حل تعارض ظاهری آیات نفی و اثبات سؤال در روز قیامت:</h3>
+      <div class="flow-row">
+        <div class="box-danger">
+          <span class="sec-badge danger">دستۀ نفی سؤال از گناهان</span>
+          <div class="quote-box arabic">«لَا يُسْأَلُ عَنْ ذُنُوبِهِمُ الْمُجْرِمُونَ» <div><span class="ref-pill">سوره قصص: ۷۸</span></div></div>
+          <div class="quote-box arabic">«فَيَوْمَئِذٍ لَا يُسْأَلُ عَنْ ذَنْبِهِ إِنْسٌ وَلَا جَانٌّ» <div><span class="ref-pill">سوره رحمن: ۳۹</span></div></div>
+        </div>
+
+        <div class="flow-arrow">⚡</div>
+
+        <div class="box-theme">
+          <span class="sec-badge">وجه جمع قرآنی و روایی</span>
+          <h3>یک سؤال اصلی: «امام تو که بود؟»</h3>
+          <p style="margin-top: 6px;">
+            پرسش الهی در قیامت از امامت و پیوستگی به جمع است؛ با همین سؤال صف‌ها جدا می‌شوند: <span class="arabic">«وَامْتَازُوا الْيَوْمَ أَيُّهَا الْمُجْرِمُونَ»</span> <span class="ref-pill">سوره یس: ۵۹</span>؛ و حسابرسی تفصیلی اعمال به خود امام واگذار می‌شود.
+          </p>
+        </div>
+
+        <div class="flow-arrow">⚡</div>
+
+        <div class="box-amber">
+          <span class="sec-badge amber">دستۀ اثبات و تأکید بر سؤال</span>
+          <div class="quote-box arabic">«فَلَنَسْأَلَنَّ الَّذِينَ أُرْسِلَ إِلَيْهِمْ وَلَنَسْأَلَنَّ الْمُرْسَلِينَ» <div><span class="ref-pill">سوره اعراف: ۶</span></div></div>
+          <div class="quote-box arabic">«وَقِفُوهُمْ إِنَّهُمْ مَسْئُولُونَ» <div><span class="ref-pill">سوره صافات: ۲۴</span></div></div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 22px;">
+        <div class="box-soft">
+          <h3>سؤال از مُرسَلین و گفت‌وگوی حضرت عیسی (ع)</h3>
+          <p class="muted">
+            از پیامبران پرسیده می‌شود مردم چه پاسخی به شما دادند: <span class="arabic">«يَوْمَ يَجْمَعُ اللَّهُ الرُّسُلَ فَيَقُولُ مَاذَا أُجِبْتُمْ»</span> <span class="ref-pill">سوره مائده: ۱۰۹</span>. در گفت‌وگوی خداوند با حضرت عیسی (ع) دربارۀ رواج تثلیث (<span class="ref-pill">سوره مائده: ۱۱۶ و ۱۱۷</span>)، حضرت با دلسوزی عرض می‌کند:
+          </p>
+          <div class="quote-box arabic">«إِنْ تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ وَإِنْ تَغْفِرْ لَهُمْ فَإِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ» <div><span class="ref-pill">سوره مائده: ۱۱۸</span></div></div>
+        </div>
+
+        <div class="box-soft">
+          <h3>واگذاری حساب تفصیلی اعمال به خود امام</h3>
+          <p class="muted">
+            طبق روایت <strong>اصول کافی</strong>، اگر خط عمومی فرد با روح علی‌بن‌ابی‌طالب(ع) باشد، خداوند کاری به این ندارد که «أُخِذَ مِنْ هَاهُنَا وَهَاهُنَا»؛ بلکه پس از جدا شدن صف‌ها، حساب تفصیلی به امام واگذار می‌شود، چنان‌که در <strong>زیارت جامعه</strong> آمده است:
+          </p>
+          <div class="quote-box arabic">«وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ وَفَصْلُ الْخِطَابِ عِنْدَكُمْ»</div>
+        </div>
+      </div>
+
+      <!-- خط زمانی تعاملی ۶ گام سورۀ اعراف -->
+      <h3 style="color: var(--heading); margin-bottom: 10px;">خط زمانی ۶ گام آیات سورۀ اعراف (تبیین قرآنی قسیم الجنة والنار — روی هر گام کلیک کنید):</h3>
+      <div id="arafSteps" class="step-grid"></div>
+      <div id="arafPanel" class="box-soft" style="margin-bottom: 18px;"></div>
+
+      <!-- جمع‌بندی پایانی سلوکی -->
+      <div class="box-theme">
+        <strong>جمع‌بندی پایانی جلسه (سیر رجب، شعبان و رمضان):</strong>
+        <p style="margin-top: 4px;">
+          زیارت‌ها، توسلات، گریه‌ها و ارتباط با ائمۀ هدی (ع) بسیار سازنده و لازم است؛ <strong>ماه رجب ماه امامت</strong> است و <strong>ماه شعبان ماه نبوت</strong> است؛ انسان از امام به رسول می‌رسد و از رسول به خدا می‌رسد.
+        </p>
+      </div>
+    </section>
+
+    <!-- بخش ۵: آزمونک مرور جلسه (۶ پرسش تعاملی) -->
+    <section id="sec-5" class="card-section">
+      <div class="sec-header" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge">بخش پنجم</span>
+          <h2 class="sec-title">۵. آزمونک مرور جلسه (۶ پرسش تعاملی)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge" style="margin:0; font-size:0.84rem;">امتیاز: ۰ از ۶</span>
+          <button type="button" class="btn btn-outline" onclick="initQuiz()">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 50px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge amber">استودیوی کاملاً آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۷ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">اسلاید دلخواه و ابعاد مورد نظر را انتخاب و با کیفیت بالا (PNG) دانلود کنید یا کپشن کامل کانال را کپی نمایید.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:14px;">
+            <button type="button" id="ratio-4-5" class="btn btn-primary" style="flex:1;" onclick="setCanvasRatio('4:5')">پست ۴:۵</button>
+            <button type="button" id="ratio-9-16" class="btn btn-outline" style="flex:1;" onclick="setCanvasRatio('9:16')">استوری ۹:۱۶</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <button type="button" class="btn btn-primary" style="width:100%; margin-top:10px;" onclick="downloadCurrentSlide()">دانلود تصویر اسلاید فعلی (PNG)</button>
+          <button type="button" class="btn btn-gold" style="width:100%; margin-top:8px;" onclick="downloadAllSlides()">دانلود همۀ ۷ اسلاید (یکی‌یکی)</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color: var(--heading);">کپشن کامل کانال (آمادۀ انتشار):</strong>
+              <button type="button" class="btn btn-outline" onclick="copyCaption()">کپی کپشن کامل کانال</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== پاورقی صفحه ==================== -->
+  <footer>
+    <strong>درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۰</strong> | تهیه و تنظیم: حجت‌الاسلام قادر بریسم
+  </footer>
+
+  <!-- ==================== جاوااسکریپت تعاملی و آفلاین ==================== -->
+  <script>
+    function toFa(n) {
+      return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progressBar').style.width = `${dh > 0 ? (st / dh) * 100 : 0}%`;
+    });
+
+    let baseFontSize = 16;
+    function adjustFont(delta) {
+      if (delta === 0) baseFontSize = 16;
+      else baseFontSize = Math.max(13, Math.min(20, baseFontSize + delta));
+      document.documentElement.style.fontSize = baseFontSize + 'px';
+    }
+
+    let currentView = 'info';
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (currentView === 'studio') drawCurrentSlide();
+      showToast('تم رنگی با موفقیت تغییر یافت.');
+    }
+
+    function switchView(view) {
+      currentView = view;
+      const info = document.getElementById('viewInfo');
+      const studio = document.getElementById('viewStudio');
+      const subNav = document.getElementById('subNav');
+      document.getElementById('btnViewInfo').classList.toggle('active', view === 'info');
+      document.getElementById('btnViewStudio').classList.toggle('active', view === 'studio');
+
+      if (view === 'info') {
+        info.classList.remove('hidden');
+        studio.classList.add('hidden');
+        subNav.classList.remove('hidden');
+      } else {
+        info.classList.add('hidden');
+        studio.classList.remove('hidden');
+        subNav.classList.add('hidden');
+        renderSlideList();
+        drawCurrentSlide();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== بخش ۲: تب‌های سلسله‌مراتب خلافت ====================
+    const khilafahData = [
+      {
+        id: 1,
+        tab: '۱. رسول اکرم (ص): الخلیفة الأوحد',
+        html: `
+          <span class="sec-badge">خلیفۀ اصلی و اوحد الهی</span>
+          <h3>رسول اکرم (ص): «الخلیفة الکبری» و «الخلیفة الأوحد»</h3>
+          <p>خدای متعال بر روی کرۀ زمین دو خلیفه ندارد، بلکه یک خلیفۀ اصلی دارد و آن رسول اکرم (ص) است؛ مقصود از «خلیفه» در آیۀ زیر «انسان بما هو انسان» نیست، بلکه رسول اکرم (ص) است:</p>
+          <div class="quote-box arabic">«وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً» <div><span class="ref-pill">سوره بقره: ۳۰</span></div></div>
+        `
+      },
+      {
+        id: 2,
+        tab: '۲. انبیای پیشین: خلفای تمهیدی',
+        html: `
+          <span class="sec-badge amber">خلفای آن خلیفۀ اوحد</span>
+          <h3>انبیای پیشین (ع): «خلفای تمهیدی»</h3>
+          <p>انبیای الهی پیش از پیامبر اکرم (ص) همگی خلفای آن خلیفۀ اوحد و زمینه‌ساز ظهور او بوده‌اند که از آن‌ها به «خلفای تمهیدی» تعبیر می‌شود:</p>
+          <div class="quote-box arabic">«يَا دَاوُودُ إِنَّا جَعَلْنَاكَ خَلِيفَةً فِي الْأَرْضِ فَاحْكُمْ...» <div><span class="ref-pill">سوره ص: ۲۶</span></div></div>
+        `
+      },
+      {
+        id: 3,
+        tab: '۳. ائمۀ هدی (ع): خلافت امتدادی',
+        html: `
+          <span class="sec-badge blue">امتداد خلافت نبوی</span>
+          <h3>ائمۀ هدی (ع): «خلافت امتدادی» تا ولیّ عصر (عج)</h3>
+          <p>خلافت ائمۀ هدی (ع) همان خلافت رسول خدا (ص) است که در وجود امیرالمؤمنین (ع)، امام مجتبی (ع) و سایر ائمه تا ولیّ عصر (عج) تجلی می‌کند؛ ازاین‌رو <strong>ظهور ولیّ عصر (عج) خود ظهور محمد (ص) است</strong>.</p>
+        `
+      }
+    ];
+
+    function renderKhilafah(id) {
+      document.getElementById('khilafahTabs').innerHTML = khilafahData.map(k => `
+        <button type="button" class="tab-btn ${k.id === id ? 'active' : ''}" onclick="renderKhilafah(${k.id})">${k.tab}</button>
+      `).join('');
+      document.getElementById('khilafahPanel').innerHTML = khilafahData.find(k => k.id === id).html;
+    }
+    renderKhilafah(1);
+
+    // ==================== بخش ۴: خط زمانی ۶ گام سورۀ اعراف ====================
+    const arafData = [
+      {
+        n: 1,
+        short: 'پیش‌درآمد بهشتیان',
+        badge: 'گام ۱ — سوره اعراف: ۴۲ و ۴۳',
+        title: 'آیات پیش‌درآمد ورود به صحنۀ اصحاب اعراف',
+        html: `
+          <p>پیش از صحنۀ گفت‌وگوی اهل بهشت و دوزخ، آیاتی در توصیف مؤمنان و پاک‌شدن سینه‌هایشان از کینه آمده است:</p>
+          <div class="quote-box arabic">«وَالَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَا نُكَلِّفُ...» <span class="ref-pill">سوره اعراف: ۴۲</span></div>
+          <div class="quote-box arabic">«وَنَزَعْنَا مَا فِي صُدُورِهِمْ...» <span class="ref-pill">سوره اعراف: ۴۳</span></div>
+        `
+      },
+      {
+        n: 2,
+        short: 'مؤذن یوم القیامة',
+        badge: 'گام ۲ — سوره اعراف: ۴۴',
+        title: 'ندای «مؤذن قیامت» (امیرالمؤمنین ع) و تجسم آن در جنگ جمل',
+        html: `
+          <div class="quote-box arabic">«وَنَادَىٰ أَصْحَابُ الْجَنَّةِ أَصْحَابَ النَّارِ أَنْ قَدْ وَجَدْنَا مَا وَعَدَنَا رَبُّنَا حَقًّا... فَأَذَّنَ مُؤَذِّنٌ بَيْنَهُمْ أَنْ لَعْنَةُ اللَّهِ عَلَى الظَّالِمِينَ» <div><span class="ref-pill">سوره اعراف: ۴۴</span></div></div>
+          <p style="margin-top:8px;">مؤذن یوم القیامة، <strong>علی‌بن‌ابی‌طالب (ع)</strong> است. در پایان جنگ جمل، حضرت فرمودند جسد طلحه را بنشانند؛ مقابل او نشستند و فرمودند: «هَلْ وَجَدْتُمْ مَا وَعَدَ رَبُّكُمْ حَقًّا؟» و خود از زبان او پاسخ دادند «نعم» و فرمودند: «أَلَا لَعْنَةُ اللَّهِ عَلَى الظَّالِمِينَ»؛ یعنی این صحنه را در دنیا مجسم فرمودند.</p>
+        `
+      },
+      {
+        n: 3,
+        short: 'تفسیر قرآنی سبیل الله',
+        badge: 'گام ۳ — اعراف: ۴۵ با شوری: ۲۳ و فرقان: ۵۷',
+        title: 'تفسیر قرآنی «سبیل الله» به ولایت امیرالمؤمنین (ع)',
+        html: `
+          <p>ظالمین کسانی‌اند که <span class="arabic">«يَصُدُّونَ عَنْ سَبِيلِ اللَّهِ»</span> <span class="ref-pill">سوره اعراف: ۴۵</span> (راه امامت را سدّ کردند). تفسیر «سبیل» به ولایت، حتی بدون مراجعه به روایات، از جمع دو آیۀ قرآن ثابت است:</p>
+          <div class="quote-box arabic">«قُلْ لَا أَسْأَلُكُمْ عَلَيْهِ أَجْرًا إِلَّا الْمَوَدَّةَ فِي الْقُرْبَىٰ» <span class="ref-pill">سوره شوری: ۲۳</span></div>
+          <div class="quote-box arabic">«قُلْ مَا أَسْأَلُكُمْ عَلَيْهِ مِنْ أَجْرٍ إِلَّا مَنْ شَاءَ أَنْ يَتَّخِذَ إِلَىٰ رَبِّهِ سَبِيلًا» <span class="ref-pill">سوره فرقان: ۵۷</span></div>
+        `
+      },
+      {
+        n: 4,
+        short: 'انتظار بهشتیان برای اذن',
+        badge: 'گام ۴ — سوره اعراف: ۴۶',
+        title: 'شناخت به سیما و راز «لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ»',
+        html: `
+          <div class="quote-box arabic">«وَعَلَى الْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّا بِسِيمَاهُمْ وَنَادَوْا أَصْحَابَ الْجَنَّةِ أَنْ سَلَامٌ عَلَيْكُمْ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ» <div><span class="ref-pill">سوره اعراف: ۴۶</span></div></div>
+          <p style="margin-top:8px;">در روایات تفسیری آمده: <strong>«لَا يَدْخُلُ الْجَنَّةَ إِلَّا مَنْ عَرَفَنَا وَعَرَفْنَاهُ»</strong>. راز «لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ» آن است که بهشتیان پس از جدا شدن صف‌ها، گرچه اهل بهشت و مشتاق ورودند، اما هنوز وارد نشده‌اند تا اذن اصحاب اعراف صادر شود.</p>
+        `
+      },
+      {
+        n: 5,
+        short: 'اتمام حجت بر دوزخیان',
+        badge: 'گام ۵ — سوره اعراف: ۴۷، ۴۸ و ۴۹',
+        title: 'گفت‌وگو و اتمام حجت اصحاب اعراف با مستکبران',
+        html: `
+          <div class="quote-box arabic">«وَإِذَا صُرِفَتْ أَبْصَارُهُمْ تِلْقَاءَ أَصْحَابِ النَّارِ قَالُوا رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِمِينَ» <span class="ref-pill">سوره اعراف: ۴۷</span></div>
+          <div class="quote-box arabic">«قَالُوا مَا أَغْنَىٰ عَنْكُمْ جَمْعُكُمْ وَمَا كُنْتُمْ تَسْتَكْبِرُونَ * أَهَٰؤُلَاءِ الَّذِينَ أَقْسَمْتُمْ لَا يَنَالُهُمُ اللَّهُ بِرَحْمَةٍ» <span class="ref-pill">سوره اعراف: ۴۸ و ۴۹</span></div>
+          <p style="margin-top:8px;">تعبیر <strong>«مَا أَغْنَىٰ عَنْكُمْ جَمْعُكُمْ»</strong> دوباره‌گویی محوریت «جمع» در قیامت است؛ اصحاب اعراف بر مستکبران اتمام حجت می‌کنند که چه کسانی اهل رحمت و بهشت‌اند.</p>
+        `
+      },
+      {
+        n: 6,
+        short: 'فرمان «ادْخُلُوا الْجَنَّةَ»',
+        badge: 'گام ۶ — سوره اعراف: ۴۹',
+        title: 'صدور فرمان ورود به بهشت از زبان اصحاب اعراف',
+        html: `
+          <div class="quote-box arabic">«ادْخُلُوا الْجَنَّةَ لَا خَوْفٌ عَلَيْكُمْ وَلَا أَنْتُمْ تَحْزَنُونَ» <div><span class="ref-pill">سوره اعراف: ۴۹</span></div></div>
+          <p style="margin-top:8px;">به نصّ قرآن کریم، گویندۀ فرمان «ادْخُلُوا الْجَنَّةَ» اصحاب اعراف هستند و تا این فرمان صادر نشود، بهشتیان وارد نمی‌شوند. این همان معنای قرآنی «قسیم الجنة والنار» بودن و اعطای برات بهشت توسط امیرالمؤمنین (ع) است.</p>
+        `
+      }
+    ];
+
+    function renderAraf(activeN) {
+      document.getElementById('arafSteps').innerHTML = arafData.map(a => `
+        <button type="button" class="step-btn ${a.n === activeN ? 'active' : ''}" onclick="renderAraf(${a.n})">
+          <span class="step-num">${toFa(a.n)}</span>
+          <span>گام ${toFa(a.n)}: ${a.short}</span>
+        </button>
+      `).join('');
+      const cur = arafData.find(a => a.n === activeN);
+      document.getElementById('arafPanel').innerHTML = `
+        <span class="sec-badge amber">${cur.badge}</span>
+        <h3>${cur.title}</h3>
+        ${cur.html}
+      `;
+    }
+    renderAraf(1);
+
+    // ==================== بخش ۵: آزمونک مرور (۶ پرسش) ====================
+    const quizData = [
+      {
+        q: '۱. سه عنصر کلیدی تهیؤ قلب و اثر ویژۀ عنصر سوم در مقدمۀ جلسۀ ۴۰ چیست؟',
+        opts: [
+          'زمان مخصوص، مکان مخصوص و جمع مخصوص؛ در جمع، ثواب همۀ اعضا کمتر از ثواب بهترین فرد آن جمع نیست',
+          'روزه، سکوت و خلوت؛ ثواب هر فرد صرفاً بر اساس حضور قلب خودش است',
+          'زمان مخصوص، سفر و تحصیل علم',
+          'مکان مخصوص، انفاق و تلاوت قرآن'
+        ],
+        c: 0,
+        exp: 'زمان، مکان و جمع دارای اختلاف مرتبه‌اند و در عبادت جمعی، خداوند به کمترین فرد همان اجر بهترین فرد جمع را عطا می‌کند.'
+      },
+      {
+        q: '۲. سلسله‌مراتب خلافت الهی در تبیین قرآنی استاد چگونه است؟',
+        opts: [
+          'رسول اکرم(ص) خلیفۀ اوحد (بقره: ۳۰)، انبیای پیشین خلفای تمهیدی (ص: ۲۶) و ائمۀ هدی(ع) خلافت امتدادی',
+          'هر انسان بما هو انسان خلیفۀ مستقل الهی است',
+          'انبیای پیشین خلیفۀ اوحد و ائمه خلفای تمهیدی‌اند',
+          'خلافت تنها به زمان حیات دنیوی محدود است'
+        ],
+        c: 0,
+        exp: 'خلیفۀ اوحد رسول اکرم(ص) است، انبیای پیشین خلفای تمهیدی و ائمۀ اطهار(ع) امتداد خلافت نبوی‌اند.'
+      },
+      {
+        q: '۳. نسبت میان «مِنیّت» و «معیّت» در بحث پیوند ولایی چیست؟',
+        opts: [
+          'معیّت مقدم بر مِنیّت است',
+          'معیّت (فتح: ۲۹) فرع «مِنیّت» (ابراهیم: ۳۶؛ سلمان منّا) است و نوعی پیوستگی غیرحلولی است',
+          'هر دو به معنای اتحاد حلولی صوفیه هستند',
+          'هیچ ارتباطی میان مِنیّت و معیّت وجود ندارد'
+        ],
+        c: 1,
+        exp: 'معیّت با رسول خدا(ص) فرع «مِنیّت» است و این پیوستگی غیرحلولی موجب اشتراک در اعمال و تحقق وجود جمعی امام می‌شود.'
+      },
+      {
+        q: '۴. ایراد اول بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» (اسراء: ۱۵) و فرق آن با «لا تنقض الیقین بالشک» چیست؟',
+        opts: [
+          'آیه نسخ شده است و دلالتی ندارد',
+          'در آیۀ تعذیب، امت‌ها و عذاب دنیوی جوامع خودِ «موضوع» حکم‌اند (نه صرفِ مورد)، برخلاف «لا تنقض الیقین بالشک» که یقین و شک مطلق‌اند',
+          'در آیۀ تعذیب، امت‌ها صرفاً «مورد» هستند',
+          'آیه ناظر به عقاب اخروی افراد در شبهات تحریمیه است'
+        ],
+        c: 1,
+        exp: 'با قرائن سیاقی سورۀ اسراء (آیات ۱۵، ۱۶، ۵۸ و هود: ۱۱۷، اعراف: ۹۶، حجر: ۴)، جامعه و امت‌ها موضوع حکم‌اند نه مورد.'
+      },
+      {
+        q: '۵. وجه جمع میان آیات نفی سؤال (قصص: ۷۸ و رحمن: ۳۹) و آیات اثبات سؤال (اعراف: ۶ و صافات: ۲۴) در قیامت چیست؟',
+        opts: [
+          'آیات نفی مربوط به برزخ و آیات اثبات مربوط به دنیاست',
+          'پرسش اصلی الهی از امامت و جمع است («امام تو که بود؟») و پس از جدایی صف‌ها (یس: ۵۹)، حساب تفصیلی به خود امام واگذار می‌شود',
+          'میان این دو دسته آیه تعارض مستقر وجود دارد',
+          'در قیامت فقط از پیامبران سؤال می‌شود'
+        ],
+        c: 1,
+        exp: 'پرسش اصلی از امامت است و حسابرسی تفصیلی اعمال بر عهدۀ خود امام است («وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ»).'
+      },
+      {
+        q: '۶. تفسیر دقیق جملۀ «لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ» در آیات سورۀ اعراف (آیات ۴۶ تا ۴۹) چیست؟',
+        opts: [
+          'گروهی هستند که نه اهل بهشت‌اند و نه اهل دوزخ',
+          'بهشتیان پس از جدایی صف‌ها، با وجود اشتیاق به بهشت، منتظر صدور فرمان «ادْخُلُوا الْجَنَّةَ» (اعراف: ۴۹) از زبان اصحاب اعراف می‌مانند',
+          'ناظر به دوزخیانی است که طمع بهشت دارند',
+          'ناظر به فرشتگان نگهبان بهشت است'
+        ],
+        c: 1,
+        exp: 'به نصّ قرآن، گویندۀ «ادْخُلُوا الْجَنَّةَ لَا خَوْفٌ عَلَيْكُمْ وَلَا أَنْتُمْ تَحْزَنُونَ» اصحاب اعراف‌اند و ورود بهشتیان منوط به اذن آنان است.'
+      }
+    ];
+
+    let qScore = 0;
+    let qAnswered = new Set();
+    function initQuiz() {
+      qScore = 0;
+      qAnswered = new Set();
+      document.getElementById('quizScore').textContent = 'امتیاز: ۰ از ۶';
+      const box = document.getElementById('quizContainer');
+      box.innerHTML = '';
+
+      quizData.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'box-soft';
+        div.innerHTML = `
+          <div style="font-weight:800; color:#0F172A; margin-bottom:10px;">${item.q}</div>
+          <div id="q-opts-${idx}" style="display:flex; flex-direction:column; gap:8px;"></div>
+          <div id="q-exp-${idx}" class="hidden" style="margin-top:10px; font-size:0.83rem; font-weight:700; padding:10px 12px; border-radius:10px;"></div>
+        `;
+        box.appendChild(div);
+
+        const oWrap = document.getElementById(`q-opts-${idx}`);
+        item.opts.forEach((txt, oIdx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-opt';
+          b.textContent = txt;
+          b.onclick = () => {
+            if (qAnswered.has(idx)) return;
+            qAnswered.add(idx);
+            const expEl = document.getElementById(`q-exp-${idx}`);
+            expEl.classList.remove('hidden');
+
+            Array.from(oWrap.children).forEach((btn, bi) => {
+              btn.disabled = true;
+              if (bi === item.c) btn.classList.add('correct');
+              else if (bi === oIdx) btn.classList.add('wrong');
+            });
+
+            if (oIdx === item.c) {
+              qScore++;
+              document.getElementById('quizScore').textContent = `امتیاز: ${toFa(qScore)} از ۶`;
+              expEl.style.backgroundColor = '#ECFDF5';
+              expEl.style.color = '#064E3B';
+              expEl.style.border = '1px solid #6EE7B7';
+              expEl.innerHTML = `<strong>صحیح!</strong> ${item.exp}`;
+            } else {
+              expEl.style.backgroundColor = '#FFF1F2';
+              expEl.style.color = '#9F1239';
+              expEl.style.border = '1px solid #FDA4AF';
+              expEl.innerHTML = `<strong>نادرست.</strong> ${item.exp}`;
+            }
+          };
+          oWrap.appendChild(b);
+        });
+      });
+    }
+    initQuiz();
+
+    // ==================== استودیوی خروجی تصویر (۷ اسلاید آفلاین با کنتراست بالا) ====================
+    let canvasRatio = '4:5';
+    let currentSlideIdx = 0;
+
+    const slidesData = [
+      {
+        num: 1,
+        badge: 'جلسه ۴۰ — ۲۱/۰۹/۱۴۰۵',
+        title: 'مقدمۀ ولایی-اجتماعی و ایراد اول بر آیۀ نفی تعذیب',
+        points: [
+          'مبحث: اصول عملیه ◂ اصل برائت ◂ برائت شرعی ◂ آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» (اسراء: ۱۵).',
+          'بخش اول: روش تربیتی دعا، سه عنصر تهیؤ قلب، سلسله‌مراتب خلافت، مِنیّت و وجود جمعی امام.',
+          'بخش دوم: ایراد اول بر آیۀ تعذیب، محوریت جمع در قیامت، حل تعارض آیات سؤال و اصحاب اعراف.'
+        ],
+        quote: '«وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» (سوره اسراء: ۱۵)'
+      },
+      {
+        num: 2,
+        badge: 'بخش ۱ — دعا و سه عنصر تهیؤ قلب',
+        title: 'روش تربیتی دعا و اثر شگفت‌انگیز حضور در جمع',
+        points: [
+          'دعا از مؤثرترین روش‌های تربیتی ائمۀ هدی(ع) است؛ بیشترین ادعیه در رجب، شعبان، رمضان و مناسک حج وارد شده است.',
+          'سه عنصر کلیدی تهیؤ قلب: ۱. زمان مخصوص، ۲. مکان مخصوص، ۳. جمع مخصوص.',
+          'در عبادت جمعی، خداوند به کمترین فرد جمع ثوابی کمتر از بهترین فرد آن جمع عطا نمی‌فرماید.'
+        ],
+        quote: 'در جمع‌هایی حاضر شوید که مظانّ حضور بهترین‌هاست'
+      },
+      {
+        num: 3,
+        badge: 'بخش ۲ — خلافت و امارت امیرالمؤمنین(ع)',
+        title: 'سلسله‌مراتب خلافت و شمول «المؤمنون» بر انبیا و ائمه',
+        points: [
+          'رسول اکرم(ص) خلیفۀ اوحد (بقره: ۳۰)، انبیا خلفای تمهیدی (ص: ۲۶) و ائمۀ هدی(ع) خلافت امتدادی‌اند.',
+          'ظهور ولیّ عصر(عج) خود ظهور رسول اکرم(ص) است.',
+          'امیرالمؤمنین(ع) بر همۀ «المؤمنون» اعم از انبیا (آل عمران: ۸۱) و ائمۀ هدی (بقره: ۲۸۵) امارت دارد.'
+        ],
+        quote: '«آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ» (سوره بقره: ۲۸۵)'
+      },
+      {
+        num: 4,
+        badge: 'بخش ۲ — مِنیّت، معیّت و وجود جمعی',
+        title: 'پیوند ولایی، جلوۀ حضرت زهرا(س) و یاری امام پس از ۱۴۰۰ سال',
+        points: [
+          'مِنیّت (ابراهیم: ۳۶) مقدمۀ معیّت (فتح: ۲۹) و در نقطۀ مقابل «فَإِنَّهُ مِنْهُمْ» (مائده: ۵۱) است.',
+          'حضور حضرت زهرا(س) در وجدان شیعی اقوای از ائمه و بغض دشمنان نسبت به ایشان خاص است (ماجرای «ثانویة الزهراء»).',
+          'تقوا وجود جمعی امیرالمؤمنین(ع) را تقویت می‌کند (نهج‌البلاغه: نامه ۴۵؛ امالی صدوق: ص ۴۰۰).'
+        ],
+        quote: '«وَلَكِنْ أَعِينُونِي بِوَرَعٍ وَاجْتِهَادٍ وَعِفَّةٍ وَسَدَادٍ» (نهج‌البلاغه، نامه ۴۵)'
+      },
+      {
+        num: 5,
+        badge: 'بخش ۳ — ایراد اول اصولی',
+        title: 'اختصاص موضوع آیۀ تعذیب به عذاب دنیوی امت‌ها',
+        points: [
+          'موضوع آیۀ تعذیب (اسراء: ۱۵) و آیات هم‌سیاق (اسراء: ۱۶ و ۵۸، هود: ۱۱۷، اعراف: ۹۶، حجر: ۴) امت‌ها و جوامع است.',
+          'فرق موضوع با مورد: برخلاف «لا تنقض الیقین بالشک»، اینجا جامعه خودِ «موضوع» است نه صرفِ مورد.',
+          'در نگاه قرآن فردِ جدا از جمع و بی‌تفاوت نسبت به امام وجود ندارد.'
+        ],
+        quote: '«وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ» (سوره هود: ۱۱۷)'
+      },
+      {
+        num: 6,
+        badge: 'بخش ۴ — حل تعارض آیات سؤال قیامت',
+        title: 'پرسش اصلی از امامت و واگذاری حساب تفصیلی به امام',
+        points: [
+          'جمع میان نفی سؤال (قصص: ۷۸، رحمن: ۳۹) و اثبات سؤال (اعراف: ۶، صافات: ۲۴): پرسش اصلی از امامت است (اسراء: ۷۱، یس: ۵۹).',
+          'سؤال از مُرسَلین (مائده: ۱۰۹) و گفت‌وگوی تکان‌دهندۀ حضرت عیسی(ع) (مائده: ۱۱۶–۱۱۸).',
+          'حساب تفصیلی اعمال به خود امام واگذار می‌شود (اصول کافی و زیارت جامعه).'
+        ],
+        quote: '«يَوْمَ نَدْعُو كُلَّ أُنَاسٍ بِإِمَامِهِمْ» (سوره اسراء: ۷۱)'
+      },
+      {
+        num: 7,
+        badge: 'بخش ۴ — اصحاب اعراف و سیر سلوکی',
+        title: 'اذن اصحاب اعراف برای ورود به بهشت و سیر رجب تا رمضان',
+        points: [
+          'مؤذن قیامت (اعراف: ۴۴) علی(ع) است؛ و «سبیل الله» (اعراف: ۴۵) به جمع شوری: ۲۳ و فرقان: ۵۷ همان ولایت است.',
+          'بهشتیان منتظر اذن اصحاب اعراف‌اند (اعراف: ۴۶–۴۹) تا فرمان «ادْخُلُوا الْجَنَّةَ» صادر شود.',
+          'ماه رجب ماه امامت و ماه شعبان ماه نبوت است؛ انسان از امام به رسول و از رسول به خدا می‌رسد.'
+        ],
+        quote: '«ادْخُلُوا الْجَنَّةَ لَا خَوْفٌ عَلَيْكُمْ وَلَا أَنْتُمْ تَحْزَنُونَ» (سوره اعراف: ۴۹)'
+      }
+    ];
+
+    function setCanvasRatio(r) {
+      canvasRatio = r;
+      document.getElementById('ratio-4-5').className = r === '4:5' ? 'btn btn-primary' : 'btn btn-outline';
+      document.getElementById('ratio-9-16').className = r === '9:16' ? 'btn btn-primary' : 'btn btn-outline';
+      drawCurrentSlide();
+    }
+
+    function renderSlideList() {
+      document.getElementById('slideList').innerHTML = slidesData.map((s, i) => `
+        <button type="button" class="slide-list-btn ${i === currentSlideIdx ? 'active' : ''}" onclick="selectSlide(${i})">
+          اسلاید ${toFa(s.num)}: ${s.badge}
+        </button>
+      `).join('');
+    }
+
+    function selectSlide(idx) {
+      currentSlideIdx = idx;
+      renderSlideList();
+      drawCurrentSlide();
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawWrapped(ctx, text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '', curY = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, curY);
+          line = words[i];
+          curY += lineH;
+        } else {
+          line = test;
+        }
+      }
+      if (line) {
+        ctx.fillText(line, x, curY);
+        curY += lineH;
+      }
+      return curY;
+    }
+
+    function drawSlide(idx) {
+      const canvas = document.getElementById('slideCanvas');
+      const W = 1080;
+      const H = canvasRatio === '4:5' ? 1350 : 1920;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const st = getComputedStyle(document.documentElement);
+      const darkBg = st.getPropertyValue('--dark-1').trim() || '#053A30';
+      const accent = st.getPropertyValue('--accent').trim() || '#C5A059';
+      const accentLight = st.getPropertyValue('--accent-light').trim() || '#FDE68A';
+      const softBg = st.getPropertyValue('--soft-bg').trim() || '#ECFDF5';
+      const heading = st.getPropertyValue('--heading').trim() || '#064E3B';
+
+      const uiFont = '"Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif';
+      const arFont = '"Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif';
+      const sl = slidesData[idx];
+
+      ctx.direction = 'rtl';
+      ctx.fillStyle = darkBg;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 6;
+      drawRoundRect(ctx, 28, 28, W - 56, H - 56, 30);
+      ctx.stroke();
+
+      const pad = 74;
+
+      ctx.fillStyle = accentLight;
+      ctx.font = `800 26px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(sl.badge, W - pad, 102);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillText(`${toFa(sl.num)} / ۷`, pad, 102);
+
+      // نوار تهیه و تنظیم (روشن با متن تیره)
+      ctx.fillStyle = '#FFFBEB';
+      drawRoundRect(ctx, pad, 126, W - pad * 2, 50, 12);
+      ctx.fill();
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = '#0F172A';
+      ctx.font = `800 22px ${uiFont}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 159);
+
+      // عنوان اسلاید (سفید روی پس‌زمینۀ تیره)
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `900 ${canvasRatio === '4:5' ? 40 : 46}px ${uiFont}`;
+      let curY = drawWrapped(ctx, sl.title, W - pad, 238, W - pad * 2, canvasRatio === '4:5' ? 60 : 70);
+      curY += 16;
+
+      // کارت‌های سفید با متن تیره (#0F172A)
+      const ptSize = canvasRatio === '4:5' ? 28 : 33;
+      const ptLH = canvasRatio === '4:5' ? 46 : 54;
+      const gap = canvasRatio === '4:5' ? 22 : 30;
+
+      sl.points.forEach(pt => {
+        ctx.font = `700 ${ptSize}px ${uiFont}`;
+        const words = pt.split(' ');
+        let line = '', lines = 1;
+        for (const w of words) {
+          const test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > W - pad * 2 - 70 && line) {
+            lines++;
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        const boxH = lines * ptLH + 34;
+
+        ctx.fillStyle = '#FFFFFF';
+        drawRoundRect(ctx, pad, curY, W - pad * 2, boxH, 16);
+        ctx.fill();
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = darkBg;
+        ctx.beginPath();
+        ctx.arc(W - pad - 24, curY + 34, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#0F172A';
+        drawWrapped(ctx, pt, W - pad - 46, curY + 46, W - pad * 2 - 70, ptLH);
+        curY += boxH + gap;
+      });
+
+      // کادر نقل‌قول روشن با متن تیره
+      const qY = H - 285;
+      ctx.fillStyle = softBg;
+      drawRoundRect(ctx, pad, qY, W - pad * 2, 122, 16);
+      ctx.fill();
+      ctx.strokeStyle = accent;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = heading;
+      ctx.font = `700 29px ${arFont}`;
+      ctx.textAlign = 'center';
+      drawWrapped(ctx, sl.quote, W / 2, qY + 54, W - pad * 2 - 50, 46);
+
+      // پاورقی اسلاید
+      ctx.strokeStyle = 'rgba(197, 160, 89, 0.55)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(pad, H - 126);
+      ctx.lineTo(W - pad, H - 126);
+      ctx.stroke();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `700 20px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText('درس خارج اصول فقه آیت‌الله اراکی — جلسه ۴۰ | @doros_araki', W - pad, H - 82);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = accentLight;
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', pad, H - 82);
+    }
+
+    function drawCurrentSlide() {
+      drawSlide(currentSlideIdx);
+    }
+
+    function downloadCurrentSlide() {
+      drawSlide(currentSlideIdx);
+      const canvas = document.getElementById('slideCanvas');
+      const a = document.createElement('a');
+      a.download = `usul-fiqh-s40-slide-0${currentSlideIdx + 1}-${canvasRatio.replace(':', 'x')}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+      showToast(`اسلاید ${toFa(currentSlideIdx + 1)} ذخیره شد.`);
+    }
+
+    function downloadAllSlides() {
+      slidesData.forEach((s, i) => {
+        setTimeout(() => {
+          drawSlide(i);
+          const canvas = document.getElementById('slideCanvas');
+          const a = document.createElement('a');
+          a.download = `usul-fiqh-s40-slide-0${s.num}-${canvasRatio.replace(':', 'x')}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+          if (i === slidesData.length - 1) setTimeout(drawCurrentSlide, 300);
+        }, i * 380);
+      });
+      showToast('در حال دانلود یک‌به‌یک هر ۷ اسلاید...');
+    }
+
+    const captionText = [
+      'درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۰',
+      'تاریخ: ۲۱/۰۹/۱۴۰۵ (سال تحصیلی ۱۴۰۵–۱۴۰۶)',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '',
+      'موضوع: مقدمۀ ولایی-اجتماعی و ایراد اول بر استدلال به آیۀ «وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا» (سوره اسراء: ۱۵)',
+      '',
+      'محورهای کلیدی جلسه:',
+      '۱. روش تربیتی دعا و سه عنصر تهیؤ قلب (زمان مخصوص، مکان مخصوص، جمع مخصوص) و محاسبۀ ثواب اعضای جمع به میزان بهترین فرد آن.',
+      '۲. سلسله‌مراتب خلافت (بقره: ۳۰، ص: ۲۶)، امارت امیرالمؤمنین(ع) بر انبیا و ائمه (آل عمران: ۸۱، بقره: ۲۸۵)، مِنیّت و معیّت (ابراهیم: ۳۶، فتح: ۲۹، مائده: ۵۱)، جلوۀ حضرت زهرا(س) و تقویت وجود جمعی امام با تقوا (نهج‌البلاغه: نامه ۴۵؛ امالی صدوق: ص ۴۰۰).',
+      '۳. ایراد اول بر آیۀ تعذیب (اسراء: ۱۵): اختصاص موضوع آیه به عذاب دنیوی امت‌ها (اسراء: ۱۶ و ۵۸، هود: ۱۱۷، اعراف: ۹۶، حجر: ۴) و فرق موضوع با مورد.',
+      '۴. محوریت جمع در قیامت (اسراء: ۷۱)، حل تعارض آیات سؤال (قصص: ۷۸ و رحمن: ۳۹ در برابر اعراف: ۶ و صافات: ۲۴، یس: ۵۹، مائده: ۱۰۹ و ۱۱۶–۱۱۸) و تبیین قرآنی اصحاب اعراف (اعراف: ۴۲–۴۹، شوری: ۲۳ و فرقان: ۵۷).',
+      '',
+      '🔻 کانال دروس خارج آیت‌الله اراکی: @doros_araki',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '#اصول_فقه #آیت_الله_اراکی #اصل_برائت #اصحاب_اعراف #وجود_جمعی_امام #جلسه_۴۰'
+    ].join('\n');
+
+    document.getElementById('captionArea').value = captionText;
+
+    function copyCaption() {
+      const ta = document.getElementById('captionArea');
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('کپشن کامل کانال کپی شد.');
+      } catch (e) {
+        showToast('امکان کپی خودکار وجود نداشت.');
+      }
+    }
+  </script>
+</body>
+</html>
