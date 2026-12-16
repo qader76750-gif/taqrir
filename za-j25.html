@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جلسه ۲۵ درس خارج فقه الزکاة آیت‌الله اراکی | نصاب دوازدهم شتر (۱۲۱ به بالا)</title>
+  <style>
+    /* =====================================================================
+       1. THEME VARIABLES (ZERO EXTERNAL DEPENDENCIES / 100% OFFLINE)
+       ===================================================================== */
+    :root,
+    [data-theme="emerald"] {
+      --bg-page: #f4f7f5;
+      --bg-surface: #ffffff;
+      --bg-subtle: #edf3ef;
+      --bg-hero-1: #0c4a38;
+      --bg-hero-2: #062b20;
+      --text-main: #18231f;
+      --text-muted: #4b5d56;
+      --primary: #0f513e;
+      --primary-light: #e4f1ec;
+      --accent: #b8862d;
+      --accent-light: #fbf4e4;
+      --danger: #9f1239;
+      --danger-light: #fff1f3;
+      --border: #d5e2db;
+      --shadow: 0 8px 24px rgba(12, 74, 56, 0.08);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #f2f7f4;
+      --canvas-primary: #0f513e;
+      --canvas-accent: #b8862d;
+      --canvas-text: #18231f;
+      --canvas-muted: #4b5d56;
+    }
+
+    [data-theme="azure"] {
+      --bg-page: #f2f6fb;
+      --bg-surface: #ffffff;
+      --bg-subtle: #e7f0fa;
+      --bg-hero-1: #124378;
+      --bg-hero-2: #082342;
+      --text-main: #132238;
+      --text-muted: #485d78;
+      --primary: #144d8a;
+      --primary-light: #e2eefb;
+      --accent: #c77d14;
+      --accent-light: #fef6e7;
+      --danger: #b42336;
+      --danger-light: #fff1f2;
+      --border: #cddceb;
+      --shadow: 0 8px 24px rgba(18, 67, 120, 0.09);
+      --canvas-bg: #ffffff;
+      --canvas-surface: #eef4fb;
+      --canvas-primary: #144d8a;
+      --canvas-accent: #c77d14;
+      --canvas-text: #132238;
+      --canvas-muted: #485d78;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0c1220;
+      --bg-surface: #141d30;
+      --bg-subtle: #1c2842;
+      --bg-hero-1: #182947;
+      --bg-hero-2: #0a101d;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-light: #162a45;
+      --accent: #f59e0b;
+      --accent-light: #2b2316;
+      --danger: #fb7185;
+      --danger-light: #2d1722;
+      --border: #273756;
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+      --canvas-bg: #11192b;
+      --canvas-surface: #1a2640;
+      --canvas-primary: #38bdf8;
+      --canvas-accent: #f59e0b;
+      --canvas-text: #f8fafc;
+      --canvas-muted: #cbd5e1;
+    }
+
+    /* =====================================================================
+       2. RESET & TYPOGRAPHY
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.85;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", serif;
+      font-size: 1.18em;
+      line-height: 2.15;
+    }
+
+    /* Strictly Left-to-Right isolated math expressions */
+    .math-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      padding: 0 4px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       3. STICKY HEADER & NAVIGATION
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: var(--border);
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent);
+      transition: width 0.15s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--primary); line-height: 1.35; }
+    .brand-sub { font-size: 0.72rem; color: var(--text-muted); line-height: 1.4; }
+    .brand-sub strong { color: var(--accent); }
+
+    .mode-switcher {
+      display: flex;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 6px;
+    }
+
+    .theme-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease;
+    }
+    .theme-btn:hover { transform: scale(1.15); }
+
+    .font-btn {
+      padding: 2px 7px;
+      border-radius: 7px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .font-btn:hover { background-color: var(--bg-surface); }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 10px;
+      background-color: var(--bg-subtle);
+      color: var(--text-main);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .sub-nav a:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* =====================================================================
+       4. LAYOUT, CARDS & COMPONENTS
+       ===================================================================== */
+    main { padding: 24px 0 48px; display: flex; flex-direction: column; gap: 26px; }
+
+    .card-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 130px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--primary-light);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .sec-badge.accent { background-color: var(--accent-light); color: var(--accent); }
+    .sec-badge.danger { background-color: var(--danger-light); color: var(--danger); }
+
+    .sec-title { font-size: 1.3rem; font-weight: 900; color: var(--primary); line-height: 1.45; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    /* Hero */
+    .hero-card {
+      background: linear-gradient(135deg, var(--bg-hero-1), var(--bg-hero-2));
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.84);
+      margin-bottom: 14px;
+    }
+    .breadcrumb span.sep { color: #fcd34d; font-weight: 900; }
+    .breadcrumb span.cur { color: #fde68a; font-weight: 800; }
+
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .hero-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .hero-tag.gold {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+    }
+
+    .hero-h1 { font-size: 1.45rem; font-weight: 900; line-height: 1.5; margin-bottom: 10px; }
+    @media (min-width: 768px) { .hero-h1 { font-size: 2rem; } }
+    .hero-h1 span { color: #fcd34d; }
+    .hero-p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.9); max-width: 880px; margin-bottom: 20px; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .meta-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+    .meta-label { font-size: 0.7rem; color: rgba(255, 255, 255, 0.75); }
+    .meta-val { font-size: 0.9rem; font-weight: 800; margin-top: 2px; }
+
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: #18231f;
+      border-radius: 16px;
+      padding: 14px 16px;
+      border-top: 4px solid #d97706;
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.92rem; color: #0f513e; margin-bottom: 4px; }
+    .hero-axis-card p { font-size: 0.78rem; color: #475569; line-height: 1.65; }
+
+    /* Grids & Boxes */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .box-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-primary {
+      background-color: var(--primary-light);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .box-accent {
+      background-color: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .box-danger {
+      background-color: var(--danger-light);
+      border: 1px solid var(--danger);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .quote-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-top: 10px;
+      color: var(--primary);
+    }
+    .ref-pill {
+      display: inline-block;
+      margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--accent);
+      background-color: var(--accent-light);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    h3 { font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    p, li { font-size: 0.88rem; }
+    .muted { color: var(--text-muted); }
+
+    /* Tabs */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Simulator Slider & Quick Buttons */
+    .sim-control-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .sim-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-count-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sim-num-circle {
+      min-width: 64px;
+      height: 52px;
+      padding: 0 14px;
+      border-radius: 14px;
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 1.4rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sim-step-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sim-input {
+      width: 82px;
+      height: 40px;
+      text-align: center;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      color: var(--primary);
+    }
+    .camel-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(to left, var(--primary), var(--accent));
+      outline: none;
+      margin: 10px 0 14px;
+    }
+    .camel-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 4px solid var(--primary);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+      cursor: pointer;
+    }
+    .quick-jumps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .jump-btn {
+      padding: 6px 11px;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      transition: all 0.15s ease;
+    }
+    .jump-btn.special {
+      border-color: var(--accent);
+      color: var(--accent);
+      background-color: var(--accent-light);
+    }
+    .jump-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      font-size: 0.83rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+    }
+    tr:nth-child(even) td {
+      background-color: var(--bg-subtle);
+    }
+    tr.highlight-row td {
+      background-color: var(--accent-light);
+      font-weight: 700;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--primary); color: #ffffff; }
+    .btn-accent { background-color: var(--accent); color: #ffffff; }
+    .btn-subtle { background-color: var(--bg-subtle); border: 1px solid var(--border); color: var(--text-main); }
+
+    /* Quiz */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--primary); }
+    .quiz-opt.correct { background-color: var(--primary); color: #ffffff; border-color: var(--primary); }
+    .quiz-opt.wrong { background-color: var(--danger-light); color: var(--danger); border-color: var(--danger); }
+
+    /* Studio */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (min-width: 860px) {
+      .studio-layout { grid-template-columns: 310px 1fr; }
+    }
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+    .slide-list-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .canvas-stage {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+    }
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .caption-area {
+      width: 100%;
+      min-height: 120px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.82rem;
+      line-height: 1.75;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 380px;
+      z-index: 999;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--bg-surface);
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    footer strong { color: var(--primary); }
+  </style>
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== STICKY HEADER (ONLY تهیه و تنظیم) ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۲۵</div>
+          <div>
+            <div class="brand-title">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۵</div>
+            <div class="brand-sub"><strong>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</strong></div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active" onclick="switchView('info')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn" onclick="switchView('studio')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <div class="tool-group" title="تغییر تم رنگی">
+            <button type="button" class="theme-btn" onclick="setTheme('emerald')" style="background:linear-gradient(135deg,#0f513e 50%,#b8862d 50%)" aria-label="تم زمردی"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('azure')" style="background:linear-gradient(135deg,#144d8a 50%,#c77d14 50%)" aria-label="تم لاجوردی"></button>
+            <button type="button" class="theme-btn" onclick="setTheme('dark')" style="background:linear-gradient(135deg,#0c1220 50%,#38bdf8 50%)" aria-label="تم شب"></button>
+          </div>
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" class="font-btn" onclick="adjustFont(-1)">A-</button>
+            <button type="button" class="font-btn" onclick="adjustFont(0)">A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(1)">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec-1">۱. مرور اقوال و موضع عروه</a>
+        <a href="#sec-2">۲. پنج روایت در دو طایفه</a>
+        <a href="#sec-3">۳. شبیه‌ساز ۱۲۰ تا ۴۰۰ شتر</a>
+        <a href="#sec-4">۴. جدول ۱۲۱ تا ۲۰۰ و ضوابط</a>
+        <a href="#sec-5">۵. پرسش و پاسخ‌های دلالی</a>
+        <a href="#sec-6">۶. آزمونک مرور (۶ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MODE 1: GRAPHIC TEMPLATE ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero-card">
+      <div class="breadcrumb">
+        <span>فقه الزکاة الخاص</span><span class="sep">›</span>
+        <span>زکات الأموال</span><span class="sep">›</span>
+        <span>نصاب در زکات أنعام (نصاب إبل)</span><span class="sep">›</span>
+        <span class="cur">نصاب دوازدهم (۱۲۱ به بالا)، دو طایفۀ روایات و ضرب‌القاعدۀ پوشش ده‌گان‌ها</span>
+      </div>
+
+      <div class="hero-tags">
+        <span class="hero-tag">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-tag gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-tag">جلسه ۲۵ | ۲۱/۰۹/۱۴۰۵</span>
+      </div>
+
+      <h1 class="hero-h1">نصاب دوازدهم شتر (۱۲۱ به بالا): <span>ضرب‌القاعدۀ پوشش ده‌گان‌ها و عفو کسورات</span></h1>
+      <p class="hero-p">
+        بررسی دو قول اصلی فقها و موضع «العروة الوثقی»، تحلیل پنج روایت معتبر در دو طایفه همراه با نکتۀ اشتباه و اجتهاد مستنسخین، تبیین نظر مختار استاد (پوشش کامل ده‌گان‌ها از ۱۴۰ به بالا و انحصار تخییر در مضارب مشترک چون ۲۰۰) و پاسخ به پرسش‌های دلالی و اصولی.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">مشخصات جلسه</div>
+          <div class="meta-val">جلسه ۲۵ — ۲۱/۰۹/۱۴۰۵</div>
+        </div>
+      </div>
+
+      <!-- 3-Axis Executive Summary -->
+      <div class="hero-axes">
+        <a href="#sec-1" class="hero-axis-card">
+          <h3>محور نخست: اقوال و دو طایفۀ روایات</h3>
+          <p>مرور قول تخییر مطلق (فتوای صاحب عروه با احتیاط در استیفا) و استیفای عدد، و بررسی ۵ روایت معتبر در دو طایفه.</p>
+        </a>
+        <a href="#sec-3" class="hero-axis-card">
+          <h3>محور دوم: ضرب‌القاعدۀ پوشش ده‌گان‌ها</h3>
+          <p>از ۱۴۰ به بالا همۀ ده‌گان‌ها با ۴۰تایی، ۵۰تایی یا ترکیب هر دو پوشش کامل دارند و تخییر صرفاً در مضارب مشترک چون ۲۰۰ است.</p>
+        </a>
+        <a href="#sec-5" class="hero-axis-card">
+          <h3>محور سوم: پرسش‌های دلالی و جمع روایات</h3>
+          <p>فهم عرفی شترداران، بطلان دو زکات در یک سال، فلسفۀ «و» به جای «أو» و تقیید طایفۀ دومِ ساکت با طایفۀ اول.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 1: TWO OPINIONS & AL-URWAH AL-WUTHQA -->
+    <section id="sec-1" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش اول — مرور اقوال فقها</span>
+        <h2 class="sec-title">مرور دو قول در تفسیر قاعدۀ نصاب دوازدهم و موضع «العروة الوثقی»</h2>
+        <p class="sec-desc">قاعدۀ <span class="arabic">«فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ»</span> پس از ۱۲۱ شتر چگونه باید محاسبه شود؟</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 16px;">
+        <div class="box">
+          <span class="sec-badge danger">نظر اول (قول تخییر مطلق)</span>
+          <h3 style="color:var(--danger)">تخییر مطلق مالک میان ۴۰تایی و ۵۰تایی</h3>
+          <p class="muted" style="margin-top:6px;">
+            مالک مطلقاً مخیر است ۴۰ تا ۴۰ تا (بنت لبون) حساب کند یا ۵۰ تا ۵۰ تا (حقّه)، چه استیفای عدد بشود و چه عفوی بخورد:
+          </p>
+          <ul style="padding-right:18px; margin-top:8px;">
+            <li>در <strong>۱۶۰ شتر</strong>: می‌تواند به جای ۴ بنت لبون، ۳ حقّه (<span class="math-ltr" dir="ltr">3 × 50 = 150</span>) بدهد و ۱۰ شتر عفو شود.</li>
+            <li>در <strong>۱۹۰ شتر</strong>: می‌تواند ۳ حقّه (<span class="math-ltr" dir="ltr">3 × 50 = 150</span>) بدهد و حتی ۴۰ شتر عفو شود!</li>
+          </ul>
+        </div>
+
+        <div class="box-primary">
+          <span class="sec-badge">نظر دوم (قول استیفای عدد)</span>
+          <h3 style="color:var(--primary)">تعین حسابی که کل عدد را پوشش می‌دهد</h3>
+          <p style="margin-top:6px;">
+            مالک باید آن حسابی را برگزیند که تمام عدد را پوشش می‌دهد و نمی‌تواند با انتخاب شقّ ناقص، ده‌گان‌ها را از زکات خارج کند:
+          </p>
+          <ul style="padding-right:18px; margin-top:8px;">
+            <li>در <strong>۲۴۰ شتر</strong>: باید ۶ بنت لبون (<span class="math-ltr" dir="ltr">6 × 40 = 240</span>) بدهد و نمی‌تواند ۴ حقّه (<span class="math-ltr" dir="ltr">4 × 50 = 200</span>) بدهد.</li>
+            <li>در <strong>۱۵۰ شتر</strong>: باید ۳ حقّه (<span class="math-ltr" dir="ltr">3 × 50 = 150</span>) بدهد و نمی‌تواند ۳ بنت لبون (<span class="math-ltr" dir="ltr">3 × 40 = 120</span>) بدهد.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box-accent">
+        <strong style="color:var(--accent)">توضیح استاد دربارۀ موضع مرحوم سید یزدی در «العروة الوثقی»:</strong>
+        <p style="margin-top:4px;">
+          فتوای مرحوم سید همان <strong>رأی اول (تخییر مطلق)</strong> است، ولو تعدادی از حساب خارج شود؛ و سپس می‌فرماید <strong>احوط</strong> این است که در استیفا و أقلّ عفواً احتیاط شود. همچنین استاد تصریح کردند که نظر مختار خودشان (ترکیب تلفیقی ۴۰ و ۵۰ در اعدادی چون ۱۴۰ و ۱۹۰) همان صورت صحیح و کاملِ قول دوم است.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 5 NARRATIONS IN 2 GROUPS & SCRIBES' ERRORS -->
+    <section id="sec-2" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">بخش دوم — بررسی روایات باب</span>
+        <h2 class="sec-title">پنج روایت معتبر در دو طایفه و نکتۀ اشتباه و اجتهاد مستنسخین</h2>
+        <p class="sec-desc">برای مشاهدۀ نص، سند و آدرس دقیق هر روایت (مطابق متن و پاورقی‌های تقریر)، طایفه و روایت را انتخاب کنید:</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" id="grp-btn-1" class="tab-btn active" onclick="selectGroup(1)">طایفۀ اول: ذکر اربعین و خمسین با هم (۳ روایت)</button>
+        <button type="button" id="grp-btn-2" class="tab-btn" onclick="selectGroup(2)">طایفۀ دوم: ذکر خمسین به تنهایی (۲ روایت)</button>
+      </div>
+
+      <div id="hadithTabs" class="tabs-bar"></div>
+      <div id="hadithPanel" class="box"></div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE CAMEL SIMULATOR (120 TO 400 — SESSION 25 VIEW) -->
+    <section id="sec-3" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش سوم — شبیه‌ساز تعاملی نظر مختار جلسۀ ۲۵</span>
+        <h2 class="sec-title">محاسبه‌گر «ضرب‌القاعدۀ پوشش ده‌گان‌ها» از ۱۲۰ تا ۴۰۰ شتر</h2>
+        <p class="sec-desc">تعداد شتر را تغییر دهید تا تفکیک میان ضرب‌القاعدۀ مختار استاد (آغاز پوشش از ۱۴۰) و تخییر مطلق را مقایسه نمایید:</p>
+      </div>
+
+      <div class="sim-control-box">
+        <div class="sim-top-row">
+          <div class="sim-count-badge">
+            <div id="simDisplayNum" class="sim-num-circle">۱۴۰</div>
+            <div>
+              <strong style="display:block; color:var(--primary);">تعداد شتر (از ۱۲۰ تا ۴۰۰ نفر)</strong>
+              <span id="simSubLabel" class="muted" style="font-size:0.8rem;">نخستین عدد سرِ ده با پوشش کامل ترکیبی</span>
+            </div>
+          </div>
+
+          <div class="sim-step-btns">
+            <button type="button" class="btn btn-subtle" onclick="stepCamel(-10)">۱۰-</button>
+            <button type="button" class="btn btn-subtle" onclick="stepCamel(-1)">۱-</button>
+            <input type="number" id="camelInput" class="sim-input" min="120" max="400" value="140" oninput="updateSimulator(this.value)" />
+            <button type="button" class="btn btn-subtle" onclick="stepCamel(1)">۱+</button>
+            <button type="button" class="btn btn-subtle" onclick="stepCamel(10)">۱۰+</button>
+          </div>
+        </div>
+
+        <input type="range" id="camelSlider" class="camel-slider" min="120" max="400" value="140" oninput="updateSimulator(this.value)" />
+
+        <div style="font-size:0.76rem; font-weight:700; color:var(--text-muted); margin-bottom:6px;">میان‌بر اعداد کلیدی جلسۀ ۲۵:</div>
+        <div id="quickJumps" class="quick-jumps"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-primary">
+          <span class="sec-badge">نظر مختار استاد در جلسۀ ۲۵ (ضرب‌القاعده و پوشش ده‌گان‌ها)</span>
+          <h3 id="resArakiTitle" style="font-size:1.12rem; color:var(--primary); margin-top:4px;"></h3>
+          <div id="resArakiMath" class="quote-box" style="font-weight:800; margin-bottom:10px;"></div>
+          <p id="resArakiNote" class="muted"></p>
+        </div>
+
+        <div class="box">
+          <span class="sec-badge danger">مقایسه با تخییر مطلق (قول اول — نقدشده)</span>
+          <h3 id="resTakhyirTitle" style="font-size:1.05rem; color:var(--danger); margin-top:4px;"></h3>
+          <div id="resTakhyirBox" class="box-surface" style="margin:10px 0; font-size:0.86rem;"></div>
+          <p id="resTakhyirNote" class="muted"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TABLE 121 TO 200 & 3 KEY RULES -->
+    <section id="sec-4" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">بخش چهارم — جدول رسمی تقریر جلسۀ ۲۵</span>
+        <h2 class="sec-title">جدول تفکیک‌شدۀ محاسبۀ زکات شتر از نصاب ۱۲۱ تا ۲۰۰ و ضوابط کلیدی</h2>
+        <p class="sec-desc">بر اساس نظر مختار استاد در تطبیق قاعدۀ <span class="arabic">«فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ»</span></p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ردیف</th>
+              <th>تعداد شتر</th>
+              <th>دستۀ ۴۰تایی</th>
+              <th>دستۀ ۵۰تایی</th>
+              <th>بنت لبون</th>
+              <th>حقّه</th>
+              <th>نوع احتساب</th>
+              <th>تعداد عفو</th>
+              <th>توضیح حکم</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>۱</td>
+              <td><strong>۱۲۱</strong></td>
+              <td>۳</td>
+              <td>۰</td>
+              <td>۳</td>
+              <td>۰</td>
+              <td>انفرادی (۴۰تایی)</td>
+              <td>۱</td>
+              <td>نصاب ثابت تا پیش از ۱۴۰ (مازاد نیّف و معفو عنه است)</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>۲</td>
+              <td><strong>۱۴۰</strong></td>
+              <td>۱</td>
+              <td>۲</td>
+              <td>۱</td>
+              <td>۲</td>
+              <td>ترکیبی</td>
+              <td>۰</td>
+              <td>آغاز پوشش کامل ده‌گان‌ها (<span class="math-ltr" dir="ltr">40 + 100 = 140</span>)</td>
+            </tr>
+            <tr>
+              <td>۳</td>
+              <td><strong>۱۵۰</strong></td>
+              <td>۰</td>
+              <td>۳</td>
+              <td>۰</td>
+              <td>۳</td>
+              <td>انفرادی (۵۰تایی)</td>
+              <td>۰</td>
+              <td>پوشش کامل ۵۰تایی؛ احتساب ۴۰تایی جایز نیست</td>
+            </tr>
+            <tr>
+              <td>۴</td>
+              <td><strong>۱۶۰</strong></td>
+              <td>۴</td>
+              <td>۰</td>
+              <td>۴</td>
+              <td>۰</td>
+              <td>انفرادی (۴۰تایی)</td>
+              <td>۰</td>
+              <td>پوشش کامل ۴۰تایی؛ احتساب ۵۰تایی جایز نیست</td>
+            </tr>
+            <tr>
+              <td>۵</td>
+              <td><strong>۱۷۰</strong></td>
+              <td>۳</td>
+              <td>۱</td>
+              <td>۳</td>
+              <td>۱</td>
+              <td>ترکیبی</td>
+              <td>۰</td>
+              <td>پوشش کامل ترکیبی (<span class="math-ltr" dir="ltr">120 + 50 = 170</span>)</td>
+            </tr>
+            <tr>
+              <td>۶</td>
+              <td><strong>۱۸۰</strong></td>
+              <td>۲</td>
+              <td>۲</td>
+              <td>۲</td>
+              <td>۲</td>
+              <td>ترکیبی</td>
+              <td>۰</td>
+              <td>پوشش کامل ترکیبی (<span class="math-ltr" dir="ltr">80 + 100 = 180</span>)</td>
+            </tr>
+            <tr>
+              <td>۷</td>
+              <td><strong>۱۹۰</strong></td>
+              <td>۱</td>
+              <td>۳</td>
+              <td>۱</td>
+              <td>۳</td>
+              <td>ترکیبی</td>
+              <td>۰</td>
+              <td>پوشش کامل ترکیبی (<span class="math-ltr" dir="ltr">40 + 150 = 190</span>)</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>۸</td>
+              <td><strong>۲۰۰ (حالت اول)</strong></td>
+              <td>۵</td>
+              <td>۰</td>
+              <td>۵</td>
+              <td>۰</td>
+              <td>تخییر (۴۰تایی)</td>
+              <td>۰</td>
+              <td>انطباق کامل با ۴۰تایی (<span class="math-ltr" dir="ltr">5 × 40 = 200</span>)</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>۹</td>
+              <td><strong>۲۰۰ (حالت دوم)</strong></td>
+              <td>۰</td>
+              <td>۴</td>
+              <td>۰</td>
+              <td>۴</td>
+              <td>تخییر (۵۰تایی)</td>
+              <td>۰</td>
+              <td>انطباق کامل با ۵۰تایی (<span class="math-ltr" dir="ltr">4 × 50 = 200</span>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3">
+        <div class="box">
+          <strong style="color:var(--primary)">۱. نفی تخییر مطلق و اصل «ضرب‌القاعده»</strong>
+          <p class="muted" style="margin-top:4px;">واو عطف در «فِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ» برای بیان قاعدۀ کلی و جواز ترکیب دو نصاب است؛ در اعداد غیرمشترک (۱۴۰، ۱۵۰، ۱۶۰، ۱۹۰) عفو ده‌گان‌ها جایز نیست.</p>
+        </div>
+        <div class="box">
+          <strong style="color:var(--primary)">۲. مبدأ پوشش ده‌گان‌ها و حکم کسورات</strong>
+          <p class="muted" style="margin-top:4px;">تا ۱۲۰ دو حقّه، و از ۱۲۱ تا ۱۳۹ سه بنت لبون ثابت می‌ماند (۱۳۰ نصاب مستقلی نیست). از ۱۴۰ به بالا همۀ مضارب ۱۰ پوشش کامل دارند و تنها نیّفات میان ده‌گان‌ها (۱۴۱ تا ۱۴۹) معفوعنها هستند.</p>
+        </div>
+        <div class="box-accent">
+          <strong style="color:var(--accent)">۳. مورد انحصاری تخییر</strong>
+          <p style="margin-top:4px;">تخییر تنها در اعدادی چون ۲۰۰ (و مضارب مشترک ۴۰ و ۵۰ مانند ۴۰۰) جاری است که هر دو قاعدۀ ۴۰تایی و ۵۰تایی به‌تنهایی و بدون هیچ عفوی تمام عدد را پوشش می‌دهند.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CLASSROOM Q&A ON SEMANTICS & RECONCILIATION -->
+    <section id="sec-5" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش پنجم — پرسش و پاسخ‌های دلالی و اصولی</span>
+        <h2 class="sec-title">پنج نکتۀ کلیدی در فهم عرفی، عدم تکرار زکات، واو عطف و جمع روایات</h2>
+        <p class="sec-desc">روی هر پرسش کلیک کنید تا پاسخ دقیق آیت‌الله اراکی را مطالعه نمایید:</p>
+      </div>
+
+      <div id="qaTabs" class="tabs-bar"></div>
+      <div id="qaPanel" class="box"></div>
+    </section>
+
+    <!-- SECTION 6: 6-QUESTION QUIZ -->
+    <section id="sec-6" class="card-section">
+      <div class="sec-header" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge">بخش ششم</span>
+          <h2 class="sec-title">آزمونک مرور جلسۀ ۲۵ (۶ پرسش تعاملی)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge" style="margin:0; font-size:0.82rem;">امتیاز: ۰ از ۶</span>
+          <button type="button" class="btn btn-subtle" onclick="initQuiz()">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODE 2: OFFLINE CANVAS EXPORT STUDIO ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 48px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge accent">۱۰۰٪ بومی و آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر (۷ اسلاید آماده پست و استوری)</h2>
+        <p class="sec-desc">تولید مستقیم اسلایدهای گرافیکی با نسبت ۴:۵ و ۹:۱۶ هماهنگ با تم رنگی فعال، بدون نیاز به اینترنت.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio-4-5" class="btn btn-primary" style="flex:1;" onclick="setCanvasRatio('4:5')">پست ۴:۵</button>
+            <button type="button" id="ratio-9-16" class="btn btn-subtle" style="flex:1;" onclick="setCanvasRatio('9:16')">استوری ۹:۱۶</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <button type="button" class="btn btn-primary" style="width:100%; margin-top:10px;" onclick="downloadCurrentSlide()">دانلود تصویر اسلاید فعلی (PNG)</button>
+          <button type="button" class="btn btn-accent" style="width:100%; margin-top:8px;" onclick="downloadAllSlides()">دانلود همۀ ۷ اسلاید (یکی‌یکی)</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong>کپشن آماده انتشار:</strong>
+              <button type="button" class="btn btn-subtle" onclick="copyCaption()">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER (ONLY COURSE NAME + تهیه و تنظیم) ==================== -->
+  <footer>
+    <strong>درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۵</strong> | تهیه و تنظیم: حجت‌الاسلام قادر بریسم
+  </footer>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    function toFa(n) {
+      return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progressBar').style.width = `${dh > 0 ? (st / dh) * 100 : 0}%`;
+    });
+
+    let baseFontSize = 16;
+    function adjustFont(delta) {
+      if (delta === 0) baseFontSize = 16;
+      else baseFontSize = Math.max(13, Math.min(20, baseFontSize + delta));
+      document.documentElement.style.fontSize = baseFontSize + 'px';
+    }
+
+    let currentView = 'info';
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      if (currentView === 'studio') drawCurrentSlide();
+      showToast('تم رنگی با موفقیت تغییر یافت.');
+    }
+
+    function switchView(view) {
+      currentView = view;
+      const info = document.getElementById('viewInfo');
+      const studio = document.getElementById('viewStudio');
+      const subNav = document.getElementById('subNav');
+      document.getElementById('btnViewInfo').classList.toggle('active', view === 'info');
+      document.getElementById('btnViewStudio').classList.toggle('active', view === 'studio');
+
+      if (view === 'info') {
+        info.classList.remove('hidden');
+        studio.classList.add('hidden');
+        subNav.classList.remove('hidden');
+      } else {
+        info.classList.add('hidden');
+        studio.classList.remove('hidden');
+        subNav.classList.add('hidden');
+        renderSlideList();
+        drawCurrentSlide();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== SECTION 2: 5 NARRATIONS IN 2 GROUPS ====================
+    const hadithGroups = {
+      1: [
+        {
+          id: 'g1-1',
+          tab: '۱. صحیحۀ زراره (عن الباقر ع)',
+          title: 'صحیحۀ زراره عن أبی‌جعفر (علیه‌السلام)',
+          ref: 'وسائل الشیعة، کتاب الزکاة، ابواب زکاة الأنعام، باب ۲، حدیث ۱؛ چاپ ۳۰جلدی، جلد ۹، صفحۀ ۱۰۹',
+          arabic: '«فَإِنْ زَادَتْ وَاحِدَةً [أي على التسعين] فَحِقَّتَانِ إِلَى عِشْرِينَ وَ مِائَةٍ، فَإِنْ زَادَتْ عَلَى الْعِشْرِينَ وَ الْمِائَةِ وَاحِدَةً فَفِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ ابْنَةُ لَبُونٍ»',
+          note: 'یکی از روایات صریح «في كلّ، في كلّ» که هر دو قید پنجاه‌تایی و چهلتایی را با هم آورده است.'
+        },
+        {
+          id: 'g1-2',
+          tab: '۲. صحیحۀ زرارۀ دیگر (عن الصادقین ع)',
+          title: 'صحیحۀ زرارۀ دیگر عن أبی‌جعفر و أبی‌عبدالله (علیهما‌السلام)',
+          ref: 'وسائل الشیعة، کتاب الزکاة، ابواب زکاة الأنعام، باب ۲، ح ۳',
+          arabic: '«قَالَا: لَيْسَ فِي الْإِبِلِ شَيْءٌ حَتَّى تَبْلُغَ خَمْساً، فَإِذَا بَلَغَتْ خَمْساً فَفِيهَا شَاةٌ... فَإِنْ زَادَتْ فَحِقَّتَانِ إِلَى عِشْرِينَ وَ مِائَةٍ، فَإِنْ زَادَتْ فَفِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ ابْنَةُ لَبُونٍ»',
+          note: 'مضمون و حتی نص این صحیحه نیز شبیه همان روایت اول است و هر دو نصاب ۵۰تایی و ۴۰تایی را ذکر کرده است.'
+        },
+        {
+          id: 'g1-3',
+          tab: '۳. صحیحۀ فضلا (و اجتهاد مستنسخین)',
+          title: 'ذیل صحیحۀ فضلا و نکتۀ اجتهاد مستنسخین',
+          ref: 'وسائل الشیعة، کتاب الزکاة، ابواب زکاة الأنعام، باب ۲، ح ۶',
+          arabic: '«فَإِذَا زَادَتْ وَاحِدَةً عَلَى عِشْرِينَ وَ مِائَةٍ فَفِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ ابْنَةُ لَبُونٍ»',
+          note: 'اگرچه بخش‌های اول این روایت به سبب مخالفت با مشهور قابل عمل نیست، اما وجهی برای سقوط حجیت سند آن وجود ندارد و ذیل آن مطابق متفق‌علیه اصحاب است. صاحب وسائل از «معانی الأخبار» صدوق نقل می‌کند که در برخی نسخ صحیح، پس از ۲۵ و هر نصاب قید «فَإِنْ زَادَتْ وَاحِدَةً» آمده بوده، اما برخی مستنسخین به اجتهاد شخصی برای پرهیز از تکرار آن را حذف کرده‌اند!'
+        }
+      ],
+      2: [
+        {
+          id: 'g2-1',
+          tab: '۱. صحیحۀ ابی‌بصیر (عن الصادق ع)',
+          title: 'صحیحۀ ابی‌بصیر عن أبی‌عبدالله (علیه‌السلام)',
+          ref: 'وسائل الشیعة، کتاب الزکاة، ابواب زکاة الأنعام، باب ۲، حدیث ۲، صفحۀ ۱۰۹',
+          arabic: '«قَالَ: سَأَلْتُهُ عَنِ الزَّكَاةِ، فَقَالَ: لَيْسَ فِيمَا دُونَ الْخَمْسِ مِنَ الْإِبِلِ شَيْءٌ... فَإِذَا زَادَتْ [عن التسعين] فَفِيهَا حِقَّتَانِ إِلَى عِشْرِينَ وَ مِائَةٍ، فَإِذَا كَثُرَتِ الْإِبِلُ فَفِي كُلِّ خَمْسِينَ حِقَّةٌ»',
+          note: 'در این روایت فقط «فَفِي كُلِّ خَمْسِينَ حِقَّةٌ» آمده و اشاره‌ای به اربعین ندارد. استاد در حاشیه به اشتباه رایج مستنسخین (حتی در استنساخ خودشان به جای «شَيْءٌ» نوشتن «شَاةٌ») نیز اشاره کردند.'
+        },
+        {
+          id: 'g2-2',
+          tab: '۲. صحیحۀ عبدالرحمن بن حجاج',
+          title: 'ذیل صحیحۀ عبدالرحمن بن حجاج عن أبی‌عبدالله (علیه‌السلام) به نقل شیخ',
+          ref: 'دو نقل دارد: نقل کلینی و نقل شیخ (زیادۀ نقل شیخ)',
+          arabic: '«فَإِذَا زَادَتْ وَاحِدَةً [بر تسعین] فَفِيهَا حِقَّتَانِ إِلَى عِشْرِينَ وَ مِائَةٍ، فَإِذَا كَثُرَتِ الْإِبِلُ فَفِي كُلِّ خَمْسِينَ حِقَّةٌ»',
+          note: 'در این روایت نیز پس از رسیدن به بیش از ۱۲۰ شتر، تنها حکم ۵۰تایی بیان شده و نسبت به ۴۰تایی ساکت است.'
+        }
+      ]
+    };
+
+    let currentGroup = 1;
+    let currentHadithId = 'g1-1';
+
+    function selectGroup(g) {
+      currentGroup = g;
+      document.getElementById('grp-btn-1').classList.toggle('active', g === 1);
+      document.getElementById('grp-btn-2').classList.toggle('active', g === 2);
+      currentHadithId = hadithGroups[g][0].id;
+      renderHadithUI();
+    }
+
+    function selectHadith(id) {
+      currentHadithId = id;
+      renderHadithUI();
+    }
+
+    function renderHadithUI() {
+      const list = hadithGroups[currentGroup];
+      document.getElementById('hadithTabs').innerHTML = list.map(h => `
+        <button type="button" class="tab-btn ${h.id === currentHadithId ? 'active' : ''}" onclick="selectHadith('${h.id}')">${h.tab}</button>
+      `).join('');
+
+      const cur = list.find(h => h.id === currentHadithId);
+      document.getElementById('hadithPanel').innerHTML = `
+        <h3 style="color:var(--primary)">${cur.title}</h3>
+        <div><span class="ref-pill">${cur.ref}</span></div>
+        <div class="quote-box arabic">${cur.arabic}</div>
+        <p class="muted" style="margin-top:10px;">${cur.note}</p>
+      `;
+    }
+    renderHadithUI();
+
+    // ==================== SECTION 3: SIMULATOR (SESSION 25 RULES: 140+ COVERED) ====================
+    const quickNums = [120, 121, 130, 140, 150, 160, 170, 180, 190, 200, 240, 400];
+    const specialNums = [140, 190, 200, 400];
+
+    const quickJumpsEl = document.getElementById('quickJumps');
+    quickNums.forEach(num => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.dataset.num = num;
+      btn.className = 'jump-btn' + (specialNums.includes(num) ? ' special' : '');
+      btn.textContent = toFa(num);
+      btn.onclick = () => updateSimulator(num);
+      quickJumpsEl.appendChild(btn);
+    });
+
+    function formatCombo(a40, b50) {
+      const parts = [];
+      if (b50 > 0) parts.push(`${toFa(b50)} حقّه`);
+      if (a40 > 0) parts.push(`${toFa(a40)} بنت لبون`);
+      return parts.join(' + ');
+    }
+
+    function formatMath(a40, b50, total) {
+      const parts = [];
+      if (a40 > 0) parts.push(`${a40} × 40`);
+      if (b50 > 0) parts.push(`${b50} × 50`);
+      return `<span class="math-ltr" dir="ltr">${parts.join(' + ')} = ${total}</span>`;
+    }
+
+    function stepCamel(delta) {
+      const cur = parseInt(document.getElementById('camelInput').value, 10) || 120;
+      updateSimulator(cur + delta);
+    }
+
+    function updateSimulator(val) {
+      const n = Math.max(120, Math.min(400, parseInt(val, 10) || 120));
+      document.getElementById('camelSlider').value = n;
+      document.getElementById('camelInput').value = n;
+      document.getElementById('simDisplayNum').textContent = toFa(n);
+
+      document.querySelectorAll('#quickJumps .jump-btn').forEach(b => {
+        b.classList.toggle('active', parseInt(b.dataset.num, 10) === n);
+      });
+
+      const subLabel = document.getElementById('simSubLabel');
+      const arakiTitle = document.getElementById('resArakiTitle');
+      const arakiMath = document.getElementById('resArakiMath');
+      const arakiNote = document.getElementById('resArakiNote');
+
+      const takhyirTitle = document.getElementById('resTakhyirTitle');
+      const takhyirBox = document.getElementById('resTakhyirBox');
+      const takhyirNote = document.getElementById('resTakhyirNote');
+
+      // Session 25 Rule: <=120: 2 hiqqah; 121-139: 3 bint labun (130 not independent in s25); 140+: all multiples of 10 covered
+      if (n === 120) {
+        subLabel.textContent = 'انتهای نصاب یازدهم (۹۱ تا ۱۲۰ شتر)';
+        arakiTitle.textContent = '۲ حقّه (نصاب ۹۱ تا ۱۲۰)';
+        arakiMath.innerHTML = 'هنوز وارد نصاب دوازدهم (۱۲۱ به بالا) نشده‌ایم.';
+        arakiNote.textContent = 'تا عدد ۱۲۰ همچنان نصاب ۹۱ (دو حقّه) جاری است.';
+      } else if (n <= 139) {
+        const rem = n - 120;
+        subLabel.textContent = 'محدودۀ ۱۲۱ تا ۱۳۹ شتر (پیش از ۱۴۰)';
+        arakiTitle.textContent = '۳ بنت لبون (نصاب ثابت تا پیش از ۱۴۰)';
+        arakiMath.innerHTML = `<span class="math-ltr" dir="ltr">3 × 40 = 120</span> شتر | نیّفات و کسورات معفو: ${toFa(rem)} شتر`;
+        arakiNote.textContent = 'بر اساس تقریر جلسۀ ۲۵، پس از ۱۲۱ تا پیش از ۱۴۰ نصاب مستقلی در ۱۳۰ نیست و همان سه ۴۰تایی (۳ بنت لبون) ثابت می‌ماند و مازاد آن معفوّعنه است.';
+      } else {
+        const base10 = Math.floor(n / 10) * 10;
+        const rem = n - base10;
+
+        // Check pure 40 and pure 50 first for exclusive takhyir in multiples of 200 (200, 400)
+        if (base10 % 200 === 0) {
+          const c40 = base10 / 40;
+          const c50 = base10 / 50;
+          subLabel.textContent = 'مضرب مشترک ۴۰ و ۵۰ — مورد انحصاری تخییر!';
+          arakiTitle.textContent = `تخییر: ${toFa(c40)} بنت لبون یا ${toFa(c50)} حقّه`;
+          arakiMath.innerHTML = `${formatMath(c40, 0, base10)} یا ${formatMath(0, c50, base10)}` + (rem > 0 ? ` | نیّف معفو: ${toFa(rem)}` : ' | پوشش کامل بدون عفو');
+          arakiNote.textContent = 'چون هر دو کلیِ ۴۰تایی و ۵۰تایی به‌تنهایی و بدون هیچ عفوی تمام عدد را پوشش می‌دهند، مالک میان آن دو مخیر است.';
+        } else {
+          // Find exact coverage (prefer pure if possible, else combined)
+          let chosen = null;
+          if (base10 % 50 === 0) chosen = { a: 0, b: base10 / 50 };
+          else if (base10 % 40 === 0) chosen = { a: base10 / 40, b: 0 };
+          else {
+            for (let b = Math.floor(base10 / 50); b >= 0; b--) {
+              const left = base10 - b * 50;
+              if (left % 40 === 0) {
+                chosen = { a: left / 40, b };
+                break;
+              }
+            }
+          }
+          subLabel.textContent = rem === 0 ? 'عدد سرِ ده — پوشش کامل ده‌گان‌ها' : `پایه ${toFa(base10)} + ${toFa(rem)} نیّف معفو`;
+          arakiTitle.textContent = formatCombo(chosen.a, chosen.b);
+          arakiMath.innerHTML = `${formatMath(chosen.a, chosen.b, base10)} شتر` + (rem > 0 ? ` | نیّفات معفو: ${toFa(rem)} شتر` : ' | تعداد عفو: ۰');
+          arakiNote.textContent = 'روایت در مقام «ضرب‌القاعده» است؛ لذا در این عدد باید با ۴۰تایی، ۵۰تایی یا ترکیب هر دو تمام ده‌گان‌ها پوشش داده شود و عفو ده‌گان‌ها جایز نیست.';
+        }
+      }
+
+      // Comparison with Absolute Takhyir
+      if (n === 120) {
+        takhyirTitle.textContent = '۲ حقّه (اتفاق در ۱۲۰)';
+        takhyirBox.innerHTML = 'در عدد ۱۲۰ اختلافی میان اقوال وجود ندارد.';
+        takhyirNote.textContent = 'اختلاف میان ضرب‌القاعده و تخییر مطلق از ۱۲۱ به بالا آغاز می‌شود.';
+      } else {
+        const c40 = Math.floor(n / 40);
+        const rem40 = n - c40 * 40;
+        const c50 = Math.floor(n / 50);
+        const rem50 = n - c50 * 50;
+
+        takhyirTitle.textContent = `تخییر مطلق میان ${toFa(c40)} بنت لبون یا ${toFa(c50)} حقّه`;
+        takhyirBox.innerHTML = `
+          <div>• شقّ ۴۰تایی: <strong>${toFa(c40)} بنت لبون</strong> (<span class="math-ltr" dir="ltr">${c40} × 40 = ${c40 * 40}</span> ← <strong style="color:var(--danger)">${toFa(rem40)} شتر عفو</strong>)</div>
+          <div style="margin-top:6px;">• شقّ ۵۰تایی: <strong>${toFa(c50)} حقّه</strong> (<span class="math-ltr" dir="ltr">${c50} × 50 = ${c50 * 50}</span> ← <strong style="color:var(--danger)">${toFa(rem50)} شتر عفو</strong>)</div>
+        `;
+        takhyirNote.textContent = (rem40 >= 10 || rem50 >= 10)
+          ? 'نقد استاد: ذوق و مذاق عرفی نمی‌پذیرد که روایت ضابطه بدهد و در عین حال ۱۰، ۲۰، ۳۰ یا ۴۰ شتر بدون زکات عفو شود.'
+          : 'در این عدد هر دو شقّ پوشش کامل دارند و با ضابطۀ تخییر انحصاری هم‌سو هستند.';
+      }
+    }
+    updateSimulator(140);
+
+    // ==================== SECTION 5: CLASSROOM Q&A ====================
+    const qaData = [
+      {
+        id: 1,
+        tab: '۱. فهم عرفی شترداران',
+        title: 'آیا این محاسبۀ ترکیبی برای عرف دشوار و پیچیده نیست؟',
+        body: '<p>خیر؛ مخاطبانی که شتر دارند و با شتر سروکار دارند، به محض شنیدن <span class="arabic">«فِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ»</span> خیلی زود و به‌صورت بدیهی می‌فهمند کجا ۴۰ تا ۴۰ تا و کجا ۵۰ تا ۵۰ تاست. این بحث وقتی در دست‌انداز مباحث فقهی ما افتاده قدری پیچیده به نظر رسیده است!</p>'
+      },
+      {
+        id: 2,
+        tab: '۲. بطلان دو زکات در یک سال',
+        title: 'آیا عبارت روایت به معنای دادن هر دو زکات بر یک مال (مثلاً در ۱۲۱) است؟',
+        body: '<p>خیر؛ علاوه بر فهم عرفی، از خارج می‌دانیم به یک مال در یک سال دو زکات تعلق نمی‌گیرد. اگر مالک در ۱۲۱ هم برای هر ۵۰ تا حقّه (۲ حقّه) و هم برای هر ۴۰ تا بنت لبون (۳ بنت لبون) بدهد، دو بار زکات داده است که باطل است.</p>'
+      },
+      {
+        id: 3,
+        tab: '۳. فلسفۀ «و» به جای «أو»',
+        title: 'چرا در روایت از واو عطف («و») استفاده شده و «أو» نیامده است؟',
+        body: '<p>دقیقاً به این دلیل که گاهی <strong>هر دو با هم</strong> در یک عدد وجود دارند (مانند ۱۴۰ و ۱۹۰) و روایت در مقام <strong>«ضرب‌القاعده»</strong> است. اگر می‌فرمود «أو»، شاید از آن تخییر مطلق فهمیده می‌شد، درحالی‌که تخییر نیست مگر در جایی که هر دو کلی به‌طور کامل بر مصداق منطبق شوند (مثل ۲۰۰).</p>'
+      },
+      {
+        id: 4,
+        tab: '۴. جمع دو طایفۀ روایات',
+        title: 'نسبت میان طایفۀ دوم (تنها ۵۰تایی) و طایفۀ اول (۴۰تایی و ۵۰تایی) چیست؟',
+        body: '<p>در طایفۀ دوم کلام <strong>مطلق</strong> و نسبت به موارد ۴۰تایی یا ترکیبی <strong>ساکت</strong> است؛ و طایفۀ اول (که ساکت نیست) آن را <strong>تبیین و تقیید</strong> می‌زند؛ و برای تقیید مطلق توسط مقیّد هیچ نیازی به ناظر بودن نیست.</p>'
+      },
+      {
+        id: 5,
+        tab: '۵. معنای دقیق «نصاب»',
+        title: 'نصاب به چه معناست؟',
+        body: '<p>نصاب یعنی <strong>بلوغ حد معین</strong>؛ و این حد، حد <strong>عددی و کمّی</strong> است نه حد کیفی.</p>'
+      }
+    ];
+
+    function renderQA(id) {
+      document.getElementById('qaTabs').innerHTML = qaData.map(q => `
+        <button type="button" class="tab-btn ${q.id === id ? 'active' : ''}" onclick="renderQA(${q.id})">${q.tab}</button>
+      `).join('');
+      const cur = qaData.find(q => q.id === id);
+      document.getElementById('qaPanel').innerHTML = `<h3 style="color:var(--primary)">${cur.title}</h3>${cur.body}`;
+    }
+    renderQA(1);
+
+    // ==================== SECTION 6: 6-QUESTION QUIZ ====================
+    const quizData = [
+      {
+        q: '۱. موضع دقیق مرحوم سید یزدی در «العروة الوثقی» دربارۀ نصاب ۱۲۱ شتر به بالا چیست؟',
+        opts: [
+          'فتوای ایشان تخییر مطلق است، ولی می‌فرماید احوط رعایت استیفا و أقلّ عفواً است',
+          'ایشان به وجوب ترکیب ۴۰تایی و ۵۰تایی فتوا داده‌اند',
+          'ایشان تنها به حساب ۵۰تایی فتوا داده‌اند',
+          'ایشان ۱۳۰ را نصاب مستقل دانسته‌اند'
+        ],
+        c: 0,
+        exp: 'مرحوم سید رأی اول (تخییر مطلق) را به عنوان فتوا انتخاب می‌کند و سپس رعایت استیفا و أقلّ عفواً را احوط می‌داند.'
+      },
+      {
+        q: '۲. کدام سه روایت در «طایفۀ اول» (ذکر اربعین و خمسین با هم) قرار می‌گیرند؟',
+        opts: [
+          'صحیحۀ ابی‌بصیر، صحیحۀ عبدالرحمن بن حجاج و صحیحۀ زراره',
+          'دو صحیحۀ زراره (وسائل، ابواب زکاة الأنعام، ب ۲، ح ۱ و ۳) و ذیل صحیحۀ فضلا (همان، ح ۶)',
+          'تنها یک روایت از زراره و دو روایت از ابی‌بصیر',
+          'روایات فقه الرضا و الهدایة'
+        ],
+        c: 1,
+        exp: 'طایفۀ اول شامل دو صحیحۀ زراره (ح ۱ و ح ۳) و ذیل صحیحۀ فضلا (ح ۶) است.'
+      },
+      {
+        q: '۳. علت سقوط قید «فَإِنْ زَادَتْ وَاحِدَةً» در برخی نسخ صحیحۀ فضلا (به نقل از معانی الأخبار صدوق) چیست؟',
+        opts: [
+          'نسخ شدن این قید در مدینه',
+          'اشتباه یا اجتهاد شخصی برخی مستنسخین برای پرهیز از تکرار عبارت',
+          'تقیه از حکام اموی',
+          'ضعف سند مرحوم صدوق'
+        ],
+        c: 1,
+        exp: 'برخی مستنسخین گمان می‌کردند تکرار «فإن زادت» زائد است و به اجتهاد شخصی آن را حذف کرده‌اند.'
+      },
+      {
+        q: '۴. در نظر مختار استاد در جلسۀ ۲۵، زکات واجب در ۱۹۰ شتر کدام است؟',
+        opts: [
+          '۳ حقّه (۱۵۰ شتر) با عفو ۴۰ شتر',
+          '۴ بنت لبون (۱۶۰ شتر) با عفو ۳۰ شتر',
+          'ترکیب ۳ حقّه + ۱ بنت لبون (پوشش کامل بدون عفو: 40 + 150 = 190)',
+          'تخییر مطلق میان ۴ بنت لبون و ۳ حقّه'
+        ],
+        c: 2,
+        exp: 'در ۱۹۰ شتر باید به‌صورت ترکیبی ۳ حقّه و ۱ بنت لبون داد تا همۀ ده‌گان‌ها بدون عفو پوشش داده شوند.'
+      },
+      {
+        q: '۵. فلسفۀ به‌کار رفتن «و» به جای «أو» در «فِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ» چیست؟',
+        opts: [
+          'دلالت بر تخییر مطلق مالک در همۀ اعداد',
+          'بیان ضرب‌القاعدۀ کلی و جواز ترکیب هر دو نصاب در یک عدد (مانند ۱۴۰ و ۱۹۰)',
+          'وجوب پرداخت هم‌زمان دو زکات در عدد ۱۲۱',
+          'تاکید بر اختصاص زکات به ۵۰تایی'
+        ],
+        c: 1,
+        exp: 'اگر «أو» بود ممکن بود تخییر فهمیده شود؛ اما «و» برای ضرب‌القاعده و امکان جمع هر دو در اعداد ترکیبی است.'
+      },
+      {
+        q: '۶. نحوۀ جمع میان طایفۀ دوم (تنها «فِي كُلِّ خَمْسِينَ حِقَّةٌ») و طایفۀ اول چیست؟',
+        opts: [
+          'تعارض مستقر و تساقط هر دو طایفه',
+          'طایفۀ دوم نسبت به ۴۰تایی ساکت و مطلق است و با طایفۀ اول (بدون نیاز به ناظر بودن) تقیید و تبیین می‌شود',
+          'حمل طایفۀ اول بر تقیه',
+          'حمل طایفۀ دوم بر استحباب'
+        ],
+        c: 1,
+        exp: 'طایفۀ دوم نسبت به غیر ۵۰تایی ساکت است و طایفۀ اول آن را تبیین و تقیید می‌زند.'
+      }
+    ];
+
+    let qScore = 0;
+    let qAnswered = new Set();
+    function initQuiz() {
+      qScore = 0;
+      qAnswered = new Set();
+      document.getElementById('quizScore').textContent = 'امتیاز: ۰ از ۶';
+      const box = document.getElementById('quizContainer');
+      box.innerHTML = '';
+
+      quizData.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'box';
+        div.innerHTML = `
+          <div style="font-weight:800; margin-bottom:10px;">${item.q}</div>
+          <div id="q-opts-${idx}" style="display:flex; flex-direction:column; gap:6px;"></div>
+          <div id="q-exp-${idx}" class="hidden" style="margin-top:10px; font-size:0.8rem; padding:10px; border-radius:10px;"></div>
+        `;
+        box.appendChild(div);
+
+        const oWrap = document.getElementById(`q-opts-${idx}`);
+        item.opts.forEach((txt, oIdx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-opt';
+          b.textContent = txt;
+          b.onclick = () => {
+            if (qAnswered.has(idx)) return;
+            qAnswered.add(idx);
+            const expEl = document.getElementById(`q-exp-${idx}`);
+            expEl.classList.remove('hidden');
+
+            Array.from(oWrap.children).forEach((btn, bi) => {
+              btn.disabled = true;
+              if (bi === item.c) btn.classList.add('correct');
+              else if (bi === oIdx) btn.classList.add('wrong');
+            });
+
+            if (oIdx === item.c) {
+              qScore++;
+              document.getElementById('quizScore').textContent = `امتیاز: ${toFa(qScore)} از ۶`;
+              expEl.style.background = 'var(--primary-light)';
+              expEl.style.color = 'var(--primary)';
+              expEl.innerHTML = `<strong>صحیح!</strong> ${item.exp}`;
+            } else {
+              expEl.style.background = 'var(--danger-light)';
+              expEl.style.color = 'var(--danger)';
+              expEl.innerHTML = `<strong>نادرست.</strong> ${item.exp}`;
+            }
+          };
+          oWrap.appendChild(b);
+        });
+      });
+    }
+    initQuiz();
+
+    // ==================== MODE 2: OFFLINE CANVAS STUDIO (7 SLIDES) ====================
+    let canvasRatio = '4:5';
+    let currentSlideIdx = 0;
+
+    const slidesData = [
+      {
+        num: 1,
+        badge: 'جلد و شناسنامۀ جلسه ۲۵',
+        title: 'نصاب دوازدهم شتر (۱۲۱ به بالا) و ضرب‌القاعدۀ پوشش ده‌گان‌ها',
+        points: [
+          'مبحث: فقه الزکاة الخاص › زکات الأموال › نصاب إبل | تاریخ: ۲۱/۰۹/۱۴۰۵',
+          'محور ۱: مرور دو قول اصلی (تخییر مطلق و استیفای عدد)، موضع «العروة الوثقی» و تحلیل ۵ روایت در دو طایفه.',
+          'محور ۲ و ۳: ضرب‌القاعدۀ پوشش ده‌گان‌ها از ۱۴۰ به بالا، عفو کسورات و پاسخ به پرسش‌های دلالی.'
+        ],
+        quote: '«فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ»'
+      },
+      {
+        num: 2,
+        badge: 'مرور دو قول و موضع عروه',
+        title: 'تخییر مطلق در برابر استیفای عدد',
+        points: [
+          'قول اول (تخییر مطلق): مالک مخیر است ۴۰تایی یا ۵۰تایی حساب کند ولو ۳۰ یا ۴۰ شتر عفو شود.',
+          'قول دوم (استیفای عدد): باید حسابی را انتخاب کند که کل عدد را پوشش دهد (در ۱۵۰ سه حقه و در ۲۴۰ شش بنت لبون).',
+          'موضع «العروة الوثقی»: فتوای مرحوم سید تخییر مطلق است، همراه با احتیاط در استیفا و أقلّ عفواً.'
+        ],
+        quote: 'تفاوت عملی دو قول در اعدادی چون ۱۵۰، ۱۶۰، ۱۹۰ و ۲۴۰ آشکار می‌شود'
+      },
+      {
+        num: 3,
+        badge: 'دو طایفۀ روایات (۵ روایت معتبر)',
+        title: 'طایفۀ اول (اربعین و خمسین) و طایفۀ دوم (خمسین تنها)',
+        points: [
+          'طایفۀ اول (۳ روایت): دو صحیحۀ زراره (وسائل، ابواب زکاة الأنعام، ب ۲، ح ۱ و ۳) و ذیل صحیحۀ فضلا (همان، ح ۶).',
+          'طایفۀ دوم (۲ روایت): صحیحۀ ابی‌بصیر (همان، ح ۲) و ذیل صحیحۀ عبدالرحمن بن حجاج به نقل شیخ (تنها ۵۰تایی).',
+          'نکتۀ نسخه‌شناسی: سقوط قید «فإن زادت واحدة» در برخی نسخ به دلیل اجتهاد یا اشتباه مستنسخین.'
+        ],
+        quote: '«فَإِنْ زَادَتْ عَلَى الْعِشْرِينَ وَالْمِائَةِ وَاحِدَةً فَفِي كُلِّ خَمْسِينَ حِقَّةٌ وَفِي كُلِّ أَرْبَعِينَ ابْنَةُ لَبُونٍ»'
+      },
+      {
+        num: 4,
+        badge: 'نظر مختار استاد — ضرب‌القاعده',
+        title: 'پوشش کامل ده‌گان‌ها از ۱۴۰ به بالا و عفو کسورات',
+        points: [
+          'از ۱۴۰ به بالا همۀ ده‌گان‌ها با ۴۰تایی، ۵۰تایی یا ترکیب هر دو پوشش کامل دارند:',
+          '۱۴۰ (\u206640 + 100\u2069) | ۱۵۰ (\u20663 × 50\u2069) | ۱۶۰ (\u20664 × 40\u2069) | ۱۷۰ (\u2066120 + 50\u2069) | ۱۸۰ (\u206680 + 100\u2069) | ۱۹۰ (\u206640 + 150\u2069).',
+          'تا ۱۲۰ دو حقه، ۱۲۱ تا ۱۳۹ سه بنت لبون، و نیّفات میان ده‌گان‌ها (مانند ۱۴۱ تا ۱۴۹) معفوعنها هستند.'
+        ],
+        quote: 'ذوق عرفی نمی‌پذیرد روایت ضابطه بدهد و هم‌زمان ۱۰ تا ۴۰ شتر عفو شود'
+      },
+      {
+        num: 5,
+        badge: 'ضابطۀ تخییر انحصاری',
+        title: 'مورد انحصاری تخییر: مضارب مشترک ۴۰ و ۵۰ (مانند ۲۰۰)',
+        points: [
+          'در اعداد غیرمشترک (۱۴۰، ۱۵۰، ۱۶۰، ۱۹۰)، مالک حق ندارد با انتخاب شقّ ناقص ده‌گان‌ها را عفو کند.',
+          'تخییر تنها در اعدادی چون ۲۰۰ (و ۴۰۰) جاری است که هر دو کلی به‌طور کامل بر عدد منطبق می‌شوند:',
+          '۲۰۰ شتر: ۵ بنت لبون (\u20665 × 40 = 200\u2069) یا ۴ حقّه (\u20664 × 50 = 200\u2069).'
+        ],
+        quote: 'انحصار تخییر در مضارب مشترکِ بدون عفو، ظهور قوی و شبه‌نص روایت است'
+      },
+      {
+        num: 6,
+        badge: 'پاسخ به پرسش‌های دلالی و اصولی',
+        title: 'فهم عرفی، واو عطف و تقیید طایفۀ دوم با طایفۀ اول',
+        points: [
+          'فهم عرفی: برای شترداران درک ۴۰تایی و ۵۰تایی بدیهی است؛ و بر یک مال در یک سال دو زکات تعلق نمی‌گیرد.',
+          'فلسفۀ «و» به جای «أو»: بیان ضرب‌القاعده و امکان ترکیب هر دو نصاب در یک عدد است، نه تخییر مطلق.',
+          'جمع دو طایفه: طایفۀ دوم نسبت به ۴۰تایی ساکت و مطلق است و با طایفۀ اول (بدون نیاز به ناظر بودن) تقیید می‌خورد.'
+        ],
+        quote: 'نصاب یعنی بلوغ حد معین؛ و این حد، حد عددی و کمّی است نه کیفی'
+      },
+      {
+        num: 7,
+        badge: 'جمع‌بندی جلسۀ ۲۵',
+        title: 'خلاصۀ ضوابط سه‌گانۀ نظر مختار در نصاب دوازدهم',
+        points: [
+          '۱. نفی تخییر مطلق و التزام به اصل «ضرب‌القاعده» و جواز ترکیب دو نصاب.',
+          '۲. آغاز پوشش کامل ده‌گان‌ها از ۱۴۰ به بالا و عفو نیّفات و کسورات میان ده‌گان‌ها.',
+          '۳. انحصار تخییر در مضارب مشترک (مانند ۲۰۰ و ۴۰۰).'
+        ],
+        quote: '«وَصَلَّى اللَّهُ عَلَىٰ مُحَمَّدٍ وَآلِهِ الطَّاهِرِينَ»'
+      }
+    ];
+
+    function setCanvasRatio(r) {
+      canvasRatio = r;
+      document.getElementById('ratio-4-5').className = r === '4:5' ? 'btn btn-primary' : 'btn btn-subtle';
+      document.getElementById('ratio-9-16').className = r === '9:16' ? 'btn btn-primary' : 'btn btn-subtle';
+      drawCurrentSlide();
+    }
+
+    function renderSlideList() {
+      document.getElementById('slideList').innerHTML = slidesData.map((s, i) => `
+        <button type="button" class="slide-list-btn ${i === currentSlideIdx ? 'active' : ''}" onclick="selectSlide(${i})">
+          اسلاید ${toFa(s.num)}: ${s.badge}
+        </button>
+      `).join('');
+    }
+
+    function selectSlide(idx) {
+      currentSlideIdx = idx;
+      renderSlideList();
+      drawCurrentSlide();
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawWrapped(ctx, text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '', curY = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, curY);
+          line = words[i];
+          curY += lineH;
+        } else line = test;
+      }
+      if (line) {
+        ctx.fillText(line, x, curY);
+        curY += lineH;
+      }
+      return curY;
+    }
+
+    function drawSlide(idx) {
+      const canvas = document.getElementById('slideCanvas');
+      const W = 1080;
+      const H = canvasRatio === '4:5' ? 1350 : 1920;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const st = getComputedStyle(document.documentElement);
+      const c = {
+        bg: st.getPropertyValue('--canvas-bg').trim(),
+        surface: st.getPropertyValue('--canvas-surface').trim(),
+        primary: st.getPropertyValue('--canvas-primary').trim(),
+        accent: st.getPropertyValue('--canvas-accent').trim(),
+        text: st.getPropertyValue('--canvas-text').trim(),
+        muted: st.getPropertyValue('--canvas-muted').trim(),
+        border: st.getPropertyValue('--border').trim()
+      };
+
+      const uiFont = '"Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif';
+      const arFont = '"Amiri", "Traditional Arabic", "Geeza Pro", serif';
+      const sl = slidesData[idx];
+
+      ctx.direction = 'rtl';
+      ctx.fillStyle = c.bg;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = c.accent;
+      ctx.lineWidth = 6;
+      drawRoundRect(ctx, 34, 34, W - 68, H - 68, 32);
+      ctx.stroke();
+
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      drawRoundRect(ctx, 50, 50, W - 100, H - 100, 22);
+      ctx.stroke();
+
+      const pad = 88;
+
+      // Top Badge Bar
+      ctx.fillStyle = c.primary;
+      drawRoundRect(ctx, pad, 82, W - pad * 2, 68, 16);
+      ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `800 28px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(sl.badge, W - pad - 24, 126);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#fde68a';
+      ctx.fillText(`${toFa(sl.num)} / ۷`, pad + 24, 126);
+
+      // TOP ATTRIBUTION BAR (ONLY تهیه و تنظیم)
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, 162, W - pad * 2, 48, 12);
+      ctx.fill();
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.fillStyle = c.accent;
+      ctx.font = `700 21px ${uiFont}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 193);
+
+      // Slide Title
+      ctx.textAlign = 'right';
+      ctx.fillStyle = c.primary;
+      ctx.font = `900 ${canvasRatio === '4:5' ? 42 : 48}px ${uiFont}`;
+      let curY = drawWrapped(ctx, sl.title, W - pad, 272, W - pad * 2, canvasRatio === '4:5' ? 62 : 72);
+      curY += 16;
+
+      // Points
+      const ptSize = canvasRatio === '4:5' ? 29 : 34;
+      const ptLH = canvasRatio === '4:5' ? 48 : 56;
+      const gap = canvasRatio === '4:5' ? 22 : 32;
+
+      sl.points.forEach(pt => {
+        ctx.font = `600 ${ptSize}px ${uiFont}`;
+        const words = pt.split(' ');
+        let line = '', lines = 1;
+        for (const w of words) {
+          const test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > W - pad * 2 - 70 && line) { lines++; line = w; }
+          else line = test;
+        }
+        const boxH = lines * ptLH + 34;
+
+        ctx.fillStyle = c.surface;
+        drawRoundRect(ctx, pad, curY, W - pad * 2, boxH, 16);
+        ctx.fill();
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = c.accent;
+        ctx.beginPath();
+        ctx.arc(W - pad - 24, curY + 34, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = c.text;
+        drawWrapped(ctx, pt, W - pad - 46, curY + 46, W - pad * 2 - 70, ptLH);
+        curY += boxH + gap;
+      });
+
+      // Quote Box
+      const qY = H - 300;
+      ctx.fillStyle = c.surface;
+      drawRoundRect(ctx, pad, qY, W - pad * 2, 126, 16);
+      ctx.fill();
+      ctx.fillStyle = c.accent;
+      ctx.fillRect(W - pad - 10, qY + 14, 8, 98);
+
+      ctx.fillStyle = c.primary;
+      ctx.font = `700 29px ${arFont}`;
+      ctx.textAlign = 'center';
+      drawWrapped(ctx, sl.quote, W / 2, qY + 56, W - pad * 2 - 60, 48);
+
+      // BOTTOM FOOTER BAR (ONLY COURSE NAME + تهیه و تنظیم)
+      ctx.strokeStyle = c.border;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(pad, H - 138);
+      ctx.lineTo(W - pad, H - 138);
+      ctx.stroke();
+
+      ctx.fillStyle = c.muted;
+      ctx.font = `700 22px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText('درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۵', W - pad, H - 94);
+      ctx.textAlign = 'left';
+      ctx.fillStyle = c.accent;
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', pad, H - 94);
+    }
+
+    function drawCurrentSlide() {
+      drawSlide(currentSlideIdx);
+    }
+
+    function downloadCurrentSlide() {
+      drawSlide(currentSlideIdx);
+      const canvas = document.getElementById('slideCanvas');
+      const a = document.createElement('a');
+      a.download = `fiqh-zakat-s25-slide-0${currentSlideIdx + 1}-${canvasRatio.replace(':', 'x')}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+      showToast(`اسلاید ${toFa(currentSlideIdx + 1)} ذخیره شد.`);
+    }
+
+    function downloadAllSlides() {
+      slidesData.forEach((s, i) => {
+        setTimeout(() => {
+          drawSlide(i);
+          const canvas = document.getElementById('slideCanvas');
+          const a = document.createElement('a');
+          a.download = `fiqh-zakat-s25-slide-0${s.num}-${canvasRatio.replace(':', 'x')}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+          if (i === slidesData.length - 1) setTimeout(drawCurrentSlide, 300);
+        }, i * 380);
+      });
+      showToast('در حال دانلود یک‌به‌یک هر ۷ اسلاید...');
+    }
+
+    const captionText = [
+      'درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۵ (۲۱/۰۹/۱۴۰۵)',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '',
+      'موضوع: نصاب دوازدهم شتر (۱۲۱ به بالا) و قاعدۀ «فِي كُلِّ أَرْبَعِينَ بِنْتُ لَبُونٍ وَفِي كُلِّ خَمْسِينَ حِقَّةٌ»',
+      '',
+      'محورهای کلیدی جلسه:',
+      '۱. مرور دو قول اصلی (تخییر مطلق و استیفای عدد) و موضع صاحب عروه در «العروة الوثقی»',
+      '۲. تحلیل ۵ روایت معتبر در دو طایفه (وسائل الشیعة، کتاب الزکاة، ابواب زکاة الأنعام، ب ۲، ح ۱، ۲، ۳ و ۶) و نکتۀ اجتهاد مستنسخین',
+      '۳. تبیین نظر مختار استاد: ضرب‌القاعدۀ پوشش کامل ده‌گان‌ها از ۱۴۰ به بالا، عفو نیّفات و انحصار تخییر در مضارب مشترک (۲۰۰، ۴۰۰)',
+      '۴. پاسخ به پرسش‌های دلالی (فهم عرفی شترداران، بطلان دو زکات در یک سال، فلسفۀ «و» به جای «أو» و تقیید طایفۀ دوم)',
+      '',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '#فقه_الزکاة #آیت_الله_اراکی #نصاب_ابل #زکات_انعام #جلسه_۲۵'
+    ].join('\n');
+
+    document.getElementById('captionArea').value = captionText;
+
+    function copyCaption() {
+      const ta = document.getElementById('captionArea');
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('کپشن آماده شبکه‌های اجتماعی کپی شد.');
+      } catch (e) {
+        showToast('امکان کپی خودکار وجود نداشت.');
+      }
+    }
+  </script>
+</body>
+</html>
