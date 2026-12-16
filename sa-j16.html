@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۶</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       1. DESIGN TOKENS & 4 SELECTABLE HIGH-CONTRAST THEMES
+       - Dark text (#0F172A, #1E293B, #334155) EXPLICITLY on all light cards
+       - White (#FFFFFF) & Light Gold (#FDE68A) STRICTLY on dark surfaces
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --accent: #1D4ED8;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --accent: #6D28D9;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --accent: #0F766E;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --accent: #0E7490;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-amber: #FCD34D;
+      --border-danger: #FDA4AF;
+
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+    }
+
+    /* =====================================================================
+       2. RESET & PERSIAN / ARABIC TYPOGRAPHY
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.9;
+      overflow-x: hidden;
+    }
+
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.24em;
+      line-height: 2.2;
+      font-weight: 700;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       3. STICKY HEADER & QUICK NAVIGATION
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: #E2E8F0;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--gold);
+      transition: width 0.15s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+
+    .brand-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.4;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-top: 2px;
+    }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-body);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .mode-btn:hover {
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+    }
+
+    .mode-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 8px;
+    }
+
+    .theme-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .theme-dot:hover { transform: scale(1.15); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.1); }
+
+    .font-btn {
+      padding: 3px 8px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid #E2E8F0;
+      scrollbar-width: none;
+    }
+
+    .sub-nav::-webkit-scrollbar { display: none; }
+
+    .sub-nav a {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background-color: var(--bg-slate);
+      color: var(--text-primary);
+      border: 1px solid #E2E8F0;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .sub-nav a:hover {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+    }
+
+    /* =====================================================================
+       4. MAIN LAYOUT & HERO SECTION
+       ===================================================================== */
+    main {
+      padding: 24px 0 52px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: #E2E8F0;
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb .sep { color: var(--gold-light); font-weight: 900; }
+    .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hero-pill {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .hero-pill.gold {
+      background-color: var(--gold-light);
+      color: #0F172A;
+      border-color: var(--gold-light);
+    }
+
+    .hero-h1 {
+      font-size: 1.48rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.58;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 768px) { .hero-h1 { font-size: 2rem; } }
+    .hero-h1 span { color: var(--gold-light); }
+
+    .hero-lead {
+      font-size: 0.92rem;
+      color: #F1F5F9;
+      max-width: 920px;
+      margin-bottom: 20px;
+      line-height: 1.9;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .meta-card {
+      background-color: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(253, 230, 138, 0.32);
+      border-radius: 14px;
+      padding: 12px 15px;
+    }
+
+    .meta-label {
+      font-size: 0.74rem;
+      color: var(--gold-light);
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .meta-val {
+      font-size: 0.88rem;
+      color: #FFFFFF;
+      font-weight: 800;
+    }
+
+    /* 3 Crisp White Summary Cards inside Hero (EXPLICIT DARK TEXT) */
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+
+    .hero-axis-card {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border-radius: 16px;
+      padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+
+    .hero-axis-card:hover { transform: translateY(-2px); }
+
+    .hero-axis-card h3 {
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: var(--heading);
+      margin-bottom: 6px;
+    }
+
+    .hero-axis-card p {
+      font-size: 0.82rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+
+    /* =====================================================================
+       5. CONTENT SECTIONS & LIGHT CARDS (EXPLICIT DARK TEXT EVERYWHERE)
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card);
+      color: var(--text-body);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+      scroll-margin-top: 138px;
+    }
+
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 2px solid #E2E8F0;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border: 1px solid var(--soft-border);
+      margin-bottom: 8px;
+    }
+
+    .sec-badge.amber {
+      background-color: var(--bg-amber);
+      color: var(--gold-dark);
+      border-color: var(--border-amber);
+    }
+
+    .sec-badge.danger {
+      background-color: var(--bg-danger);
+      color: var(--text-danger);
+      border-color: var(--border-danger);
+    }
+
+    .sec-title {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--heading);
+      line-height: 1.48;
+    }
+
+    .sec-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white {
+      background-color: #FFFFFF;
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-soft {
+      background-color: var(--bg-soft);
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-theme {
+      background-color: var(--soft-bg);
+      color: #0F172A;
+      border: 2px solid var(--dark-2);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-amber {
+      background-color: var(--bg-amber);
+      color: #0F172A;
+      border: 2px solid var(--border-amber);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-danger {
+      background-color: var(--bg-danger);
+      color: #0F172A;
+      border: 2px solid #E11D48;
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .quote-box {
+      background-color: #FFFFFF;
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      font-weight: 700;
+    }
+
+    .ref-pill {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--gold-dark);
+      background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* Interactive Tabs & Accordion */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border-color: var(--dark-2);
+    }
+
+    .tab-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+    }
+
+    /* Sky Simulator */
+    .sky-bar {
+      position: relative;
+      height: 58px;
+      border-radius: 16px;
+      background: linear-gradient(to left, #0B132B 0%, #1C2541 25%, #3A506B 48%, #C05621 68%, #F6AD55 86%, #FDE047 100%);
+      border: 2px solid var(--border);
+      margin: 14px 0 8px;
+      overflow: hidden;
+    }
+
+    .sky-marker {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 6px;
+      background-color: #FFFFFF;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+      border-radius: 4px;
+      transition: right 0.12s ease;
+    }
+
+    .sky-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: #334155;
+      margin-bottom: 14px;
+    }
+
+    .sky-slider {
+      width: 100%;
+      accent-color: var(--dark-1);
+      height: 8px;
+      cursor: pointer;
+    }
+
+    /* Action Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      transition: all 0.18s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+
+    /* Quiz */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--dark-2);
+      background-color: var(--soft-bg);
+      color: var(--heading);
+    }
+
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* Studio */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 320px 1fr; } }
+
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      margin-bottom: 8px;
+      border-radius: 12px;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .canvas-stage {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .caption-area {
+      width: 100%;
+      min-height: 165px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: inherit;
+      font-size: 0.84rem;
+      line-height: 1.8;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 380px;
+      z-index: 999;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-top: 3px solid var(--gold);
+      padding: 22px 16px;
+      text-align: center;
+      font-size: 0.86rem;
+    }
+
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای ثابت ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۱۶</div>
+          <div>
+            <div class="brand-title">درس خارج فقه الصلاة آیت‌الله محسن اراکی (دامت برکاته) — جلسه ۱۶</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active" onclick="switchView('info')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn" onclick="switchView('studio')">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <div class="tool-group" title="تغییر تم رنگی (۴ تم)">
+            <button type="button" id="dot-sapphire" class="theme-dot active" onclick="setTheme('sapphire')" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی لاجوردی"></button>
+            <button type="button" id="dot-purple" class="theme-dot" onclick="setTheme('purple')" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش ارغوانی"></button>
+            <button type="button" id="dot-emerald" class="theme-dot" onclick="setTheme('emerald')" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="سبز زمردی"></button>
+            <button type="button" id="dot-navy" class="theme-dot" onclick="setTheme('navy')" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" class="font-btn" onclick="adjustFont(-1)">-A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(0)">A</button>
+            <button type="button" class="font-btn" onclick="adjustFont(1)">+A</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec1">۱. دو قول و استدلال قدما</a>
+        <a href="#sec2">۲. پاسخ ۴بندی مستمسک</a>
+        <a href="#sec3">۳. نقد ۲گانۀ آیت‌الله وحید (ق)</a>
+        <a href="#sec4">۴. آزمایشگاه تعاملی</a>
+        <a href="#sec5">۵. آزمونک مرور (۶ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- بخش آغازین (Hero) -->
+    <section class="hero-card">
+      <div class="breadcrumb">
+        <span>مواقیت الصلاة</span><span class="sep">◄</span>
+        <span>وقت صلاة الصبح</span><span class="sep">◄</span>
+        <span class="cur">پایان وقت نماز صبح و بررسی صحیحۀ عبدالله بن سنان</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج فقه الصلاة آیت‌الله محسن اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۱۶ | تاریخ: ۱۴۰۵/۰۹/۲۴</span>
+      </div>
+
+      <h1 class="hero-h1">پایان وقت نماز صبح <span>در ترازوی صحیحۀ عبدالله بن سنان</span></h1>
+      <p class="hero-lead">
+        تحلیل دو قول فقهی، تقریب سه‌فرازی استدلال قدما (شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل)، پاسخ چهاربندی مرحوم آیت‌الله حکیم در «مستمسک» و نقد دوگانۀ شیخنا الأستاذ آیت‌الله العظمی وحید (قدس سره).
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله محسن اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">مشخصات جلسه</div>
+          <div class="meta-val">جلسه ۱۶ — ۱۴۰۵/۰۹/۲۴</div>
+        </div>
+      </div>
+
+      <!-- ۳ کارت چکیدۀ روشن با متن تیره -->
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>۱. دو قول و استدلال قدما</h3>
+          <p>قول مشهور (تا طلوع شمس) در برابر قول شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل (حمرۀ مشرقیه پایان وقت اختیاری و ما بعد آن اضطراری) بر پایۀ ۳ فراز صحیحۀ عبدالله بن سنان.</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۲. پاسخ ۴بندی مستمسک</h3>
+          <p>آیت‌الله حکیم کبرای صدر روایت را ناظر به وقت فضیلت و اجزاء، جملۀ فجر را تطبیق صغری بر کبری (به قرینۀ نبود ادات اضراب) و ذیل روایت و وقت مغرب را مؤید تأکید بر وقت فضیلت دانسته‌اند.</p>
+        </a>
+        <a href="#sec3" class="hero-axis-card">
+          <h3>۳. نقد ۲گانۀ آیت‌الله وحید (ق)</h3>
+          <p>نبود تطابق معنایی میان «أفضلهما» و اصل «وقت صلاة الفجر» (افادۀ استثنا توسط خود معنا)، و وجود ادات استثنای «وَلَكِنَّهُ» در فراز وقت معذورین.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- بخش ۱: دو قول در پایان وقت نماز صبح و تقریب استدلال قدما -->
+    <section id="sec1" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش اول — اقوال فقهی و دلیل اول قدما</span>
+        <h2 class="sec-title">۱. دو قول در پایان وقت نماز صبح و تقریب استدلال قدما</h2>
+        <p class="sec-desc">تقابل قول مشهور با دیدگاه شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل در پایان وقت نماز صبح</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="box-theme">
+          <span class="sec-badge">قول اول — قول مشهور</span>
+          <h3>امتداد وقت ادای نماز صبح تا طلوع شمس</h3>
+          <p>آغاز وقت صلاة صبح، <strong>فجر صادق</strong> و پایان وقت اداء برای همگان <strong>طلوع شمس</strong> است.</p>
+        </div>
+        <div class="box-amber">
+          <span class="sec-badge amber">قول دوم — شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل</span>
+          <h3>تفکیک وقت اختیاری (حمرۀ مشرقیه) و اضطراری (تا طلوع شمس)</h3>
+          <p>پایان وقت اختیاری هنگام <strong>طلوع حمرۀ مشرقیه</strong> (قرمزی افق، حدوداً نیم ساعت پیش از طلوع شمس) است؛ پس از آن برای مختار نماز قضا شده و تا طلوع شمس صرفاً <strong>وقت اضطراری ویژۀ ذوی‌الاعذار</strong> (فراموشی، خواب، بیماری و...) است.</p>
+        </div>
+      </div>
+
+      <!-- متن کامل صحیحۀ عبدالله بن سنان -->
+      <div class="box-soft" style="margin-bottom: 18px;">
+        <span class="sec-badge">متن کامل مستند قدما — صحیحۀ عبدالله بن سنان عن أبی‌عبدالله (ع)</span>
+        <div class="quote-box arabic">
+          «لِكُلِّ صَلَاةٍ وَقْتَانِ، وَ أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا: وَ وَقْتُ صَلَاةِ الْفَجْرِ حِينَ يَنْشَقُّ الْفَجْرُ إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ، وَ لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً، وَ لَكِنَّهُ وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ، وَ وَقْتُ الْمَغْرِبِ حِينَ تَجِبُ الشَّمْسُ إِلَى أَنْ تَشْتَبِكَ النُّجُومُ، وَ لَيْسَ لِأَحَدٍ أَنْ يَجْعَلَ آخِرَ الْوَقْتَيْنِ وَقْتاً إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ»
+          <div><span class="ref-pill">وسائل الشیعة؛ کتاب الصلاة، ابواب المواقیت، ب ۲۶، ح ۵</span></div>
+        </div>
+      </div>
+
+      <!-- شرح لغوی و فقهی ۵ فراز روایت (تعاملی) -->
+      <h3 style="color: var(--heading); margin-bottom: 10px;">شرح لغوی و فقهی ۵ فراز روایت (روی هر فراز کلیک کنید):</h3>
+      <div id="lexTabs" class="tabs-bar"></div>
+      <div id="lexPanel" class="box-soft" style="margin-bottom: 20px;"></div>
+
+      <!-- تقریب سه‌فرازی استدلال قدما -->
+      <h3 style="color: var(--heading); margin-bottom: 10px;">تقریب سه‌فرازی استدلال شیخ طوسی و قدما:</h3>
+      <div class="grid-3">
+        <div class="box-white">
+          <span class="sec-badge">فراز اول</span>
+          <h3>استثنای فجر و غایت «إلی»</h3>
+          <p class="muted">هرچند کبرای صدر ممکن است ناظر به فضیلت و اجزاء باشد، اما با آوردن «وَ وَقْتُ صَلَاةِ الْفَجْرِ... إِلَى أَنْ يَتَجَلَّلَ...» نماز فجر استثنا شده و غایت وقت اختیاری روشن شدن آسمان است.</p>
+        </div>
+        <div class="box-white">
+          <span class="sec-badge amber">فراز دوم</span>
+          <h3>نهی از تأخیر عمدی و حصر در معذورین</h3>
+          <p class="muted">عبارت «لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً» و «وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ» بیان عناوین عذری و مؤید اختصاص ما بعد آن به وقت مضطر است.</p>
+        </div>
+        <div class="box-white">
+          <span class="sec-badge danger">فراز سوم</span>
+          <h3>شبه‌صراحت ذیل روایت</h3>
+          <p class="muted">فراز «لَيْسَ لِأَحَدٍ أَنْ يَجْعَلَ آخِرَ الْوَقْتَيْنِ وَقْتاً إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ» شبه‌صریح در اضطراری بودن وقت دوم (از حمرۀ مشرقیه تا طلوع شمس) است.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۲: پاسخ چهاربندی مرحوم آیت‌الله حکیم در «مستمسک» -->
+    <section id="sec2" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge amber">بخش دوم — پاسخ مشهور در «مستمسک العروة الوثقی»</span>
+        <h2 class="sec-title">۲. پاسخ چهاربندی مرحوم آیت‌الله حکیم در «مستمسک»</h2>
+        <p class="sec-desc">چهار نکته و قرینه برای ردّ استدلال قدما به صحیحۀ عبدالله بن سنان و حمل روایت بر وقت فضیلت و اجزاء</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 16px;">
+        <div class="box-white">
+          <span class="sec-badge">بند اول</span>
+          <h3>دلالت کبرای صدر بر وقت فضیلت و اجزاء</h3>
+          <p class="muted">دو قرینه نشان می‌دهد کبرای «لِكُلِّ صَلَاةٍ وَقْتَانِ، وَ أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا» ناظر به فضیلت و اجزاء است:</p>
+          <ul style="padding-right: 18px; margin-top: 6px; display: flex; flex-direction: column; gap: 4px;">
+            <li>تعبیر <strong>«أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا»</strong> نشان می‌دهد وقت دوم هم وقتِ اصل نماز (اجزاء) است.</li>
+            <li>تعبیر <strong>«لِكُلِّ صَلَاةٍ»</strong>؛ زیرا همۀ نمازها وقت مختار و مضطر ندارند ولی همه وقت فضیلت و اجزاء دارند.</li>
+          </ul>
+        </div>
+
+        <div class="box-white">
+          <span class="sec-badge">بند دوم</span>
+          <h3>تطبیق صغری بر کبری به قرینۀ نبود ادات اضراب</h3>
+          <p class="muted">
+            جملۀ «وَ وَقْتُ صَلَاةِ الْفَجْرِ...» در مقام تطبیق همان «أوّل الوقتین و أفضلهما» بر نماز صبح است؛ اگر قصد استثنا داشت می‌بایست با ادات اضراب (مانند <strong>«لكن»، «بل»، «لكنّ» یا «إلّا أنّ»</strong>) سخن بگوید. نبود ادات اضراب ظهور در تطبیق دارد.
+          </p>
+        </div>
+
+        <div class="box-white">
+          <span class="sec-badge amber">بند سوم</span>
+          <h3>حمل نهی از تأخیر بر تأکید وقت فضیلت</h3>
+          <p class="muted">
+            «لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً» برای تأکید بر اول وقت است؛ چنان‌که در روایات دیگر تأخیر نماز حتی در وقت اجزاء، استخفاف به نماز و ناسازگار با <span class="arabic">«حَافِظُوا عَلَى الصَّلَوَاتِ وَ الصَّلَاةِ الْوُسْطَى‌»</span> <span class="ref-pill">سوره بقره: ۲۳۸</span> دانسته شده است. «وَلَكِنَّهُ وَقْتُ مَنْ شُغِلَ...» یعنی در درک نکردن وقت فضیلت معذورند، نه در اصل وقت.
+          </p>
+        </div>
+
+        <div class="box-white">
+          <span class="sec-badge amber">بند چهارم</span>
+          <h3>استشهاد به وقت مغرب و پاسخ به ذیل روایت</h3>
+          <p class="muted">
+            ذکر وقت مغرب تا «تَشْتَبِكَ النُّجُومُ» مؤید نظر مشهور است؛ زیرا در نماز مغرب قطعاً وقت اختیاری/اضطراری نداریم و وقتش تا منتصف اللیل است و اشتباک نجوم (معمولاً پس از زوال حمرۀ مغربیه) صرفاً پایان وقت فضیلت است. ذیل روایت نیز برای تأکید بر رعایت وقت فضیلت است.
+          </p>
+        </div>
+      </div>
+
+      <!-- کادر نکتۀ نسخه‌شناختی حرف واو (بدون نام مقرر) -->
+      <div class="box-amber">
+        <span class="sec-badge amber">نکتۀ نسخه‌شناختی حرف «واو»</span>
+        <h3>بحث نسخۀ «وَ وَقْتُ صَلَاةِ الْفَجْرِ» با واو یا بدون واو</h3>
+        <p style="margin-top: 4px;">
+          در عبارت منقول آمده است: <span class="arabic" style="font-size:1.1em;">«فَإِنَّ عَطْفَ وَقْتِ صَلَاةِ الْفَجْرِ عَلَى هَذِهِ الْكُبْرَى مِنْ غَيْرِ أَدَاةِ إِضْرَابٍ...»</span>. در نسخۀ وسائل قدیم (و نسخۀ مورد استناد مرحوم حکیم و شیخنا الأستاذ) حرف «واو» وجود دارد، هرچند در نسخۀ نرم‌افزار نور بدون «واو» آمده است. به فرمودۀ استاد، حتی بدون واو نیز مدار استدلال بر <strong>نبود ادات اضراب</strong> است و وجود واو مدخلیت چندانی ندارد.
+        </p>
+      </div>
+    </section>
+
+    <!-- بخش ۳: نقد دوگانۀ شیخنا الأستاذ آیت‌الله العظمی وحید (قدس سره) -->
+    <section id="sec3" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge danger">بخش سوم — ارزیابی و نقد پاسخ مستمسک</span>
+        <h2 class="sec-title">۳. نقد دوگانۀ شیخنا الأستاذ آیت‌الله العظمی وحید (قدس سره) بر مستمسک</h2>
+        <p class="sec-desc">چرا پاسخ مرحوم آیت‌الله حکیم نمی‌تواند استدلال قدما به صحیحۀ عبدالله بن سنان را مخدوش سازد؟</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-danger">
+          <span class="sec-badge danger">اشکال اول</span>
+          <h3 style="color: var(--text-danger);">نبود تطابق معنایی میان صغری و کبری</h3>
+          <p style="margin-top: 6px;">
+            تطبیق صغری بر کبری مشروط به <strong>تطابق معنایی</strong> میان آن دو است؛ کبری می‌گوید «أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا»، اما ظهور جملۀ «وَ وَقْتُ صَلَاةِ الْفَجْرِ حِينَ يَنْشَقُّ الْفَجْرُ إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ» در بیان <strong>اصل وقت نماز</strong> است نه «أفضلهما». بنابراین نمی‌تواند تطبیق باشد، بلکه <strong>استثنا (شبیه تخصیص)</strong> است و خود معنا بی‌نیاز از ادات اضراب افادۀ استثنا می‌کند.
+          </p>
+        </div>
+
+        <div class="box-theme">
+          <span class="sec-badge">اشکال دوم</span>
+          <h3 style="color: var(--heading);">وجود ادات استثنا در فراز «وَلَكِنَّهُ»</h3>
+          <p style="margin-top: 6px;">
+            در جملۀ «وَ لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً <strong>وَ لَكِنَّهُ</strong> وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ»، خودِ ادات <strong>«وَلَكِنَّهُ»</strong> ادات استثنا از کبرای «أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا» را ایجاد کرده و بر اضطراری بودن وقت دوم تأکید می‌ورزد.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۴: آزمایشگاه تعاملی (خط‌زمان افق فجر + مقایسه‌گر سه‌جانبۀ روایت) -->
+    <section id="sec4" class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge">بخش چهارم — ابزارهای تعاملی</span>
+        <h2 class="sec-title">۴. آزمایشگاه تعاملی: شبیه‌ساز خط‌زمان فجر و مقایسه‌گر سه‌جانبۀ روایت</h2>
+        <p class="sec-desc">تطبیق زندۀ دو قول فقهی بر حالات آسمان و مقایسۀ برداشت قدما، مستمسک و آیت‌الله وحید (ق) در ۵ فراز روایت</p>
+      </div>
+
+      <!-- ابزار الف: شبیه‌ساز خط‌زمان فجر تا طلوع شمس -->
+      <div class="box-soft" style="margin-bottom: 22px;">
+        <span class="sec-badge amber">ابزار الف — شبیه‌ساز خط‌زمان فجر صادق تا طلوع شمس</span>
+        <h3>حالت مکلف و زمان افق را تغییر دهید تا حکم نماز صبح در هر دو قول را مشاهده کنید:</h3>
+
+        <div class="tabs-bar" style="margin-top: 10px;">
+          <button type="button" id="mk-mokhtar" class="tab-btn active" onclick="setMukallaf('mokhtar')">مکلف مختار (بدون عذر)</button>
+          <button type="button" id="mk-moztar" class="tab-btn" onclick="setMukallaf('moztar')">مکلف مضطر / ذوالعذر (خواب، نسیان، سهو، شغل، مرض)</button>
+        </div>
+
+        <div class="sky-bar">
+          <div id="skyMarker" class="sky-marker" style="right: 20%;"></div>
+        </div>
+        <div class="sky-labels">
+          <span>فجر صادق (۰)</span>
+          <span>نیمه‌روشن (۳۵)</span>
+          <span>حمرۀ مشرقیه / ~۳۰ دقیقه پیش از طلوع (۶۵)</span>
+          <span>طلوع شمس (۱۰۰)</span>
+        </div>
+
+        <input type="range" id="skySlider" class="sky-slider" min="0" max="100" value="20" oninput="updateSkySim()" />
+
+        <div id="skyStatus" style="font-weight: 800; color: var(--heading); margin: 10px 0 12px;"></div>
+
+        <div class="grid-2">
+          <div id="simMashhur" class="box-white"></div>
+          <div id="simQodama" class="box-white"></div>
+        </div>
+      </div>
+
+      <!-- ابزار ب: مقایسه‌گر سه‌جانبۀ فرازهای صحیحۀ عبدالله بن سنان -->
+      <div class="box-soft">
+        <span class="sec-badge">ابزار ب — مقایسه‌گر سه‌جانبۀ فرازهای صحیحۀ عبدالله بن سنان</span>
+        <h3>یکی از ۵ فراز روایت را انتخاب کنید تا برداشت قدما، مستمسک و نقد آیت‌الله وحید (ق) را کنار هم ببینید:</h3>
+        <div id="cmpTabs" class="tabs-bar" style="margin-top: 10px;"></div>
+        <div id="cmpOutput"></div>
+      </div>
+    </section>
+
+    <!-- بخش ۵: آزمونک مرور مباحث جلسه (۶ پرسش تحلیلی) -->
+    <section id="sec5" class="card-section">
+      <div class="sec-header" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge">بخش پنجم</span>
+          <h2 class="sec-title">۵. آزمونک مرور مباحث جلسه (۶ پرسش تحلیلی)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge" style="margin:0; font-size:0.84rem;">امتیاز: ۰ از ۶</span>
+          <button type="button" class="btn btn-outline" onclick="initQuiz()">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge amber">استودیوی کاملاً آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۶ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">اسلایدها به‌صورت خودکار با هر ۴ تم رنگی (آبی لاجوردی، بنفش ارغوانی، سبز زمردی و سرمه‌ای فیروزه‌ای) هماهنگ می‌شوند.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:14px;">
+            <button type="button" id="ratio-4-5" class="btn btn-primary" style="flex:1;" onclick="setCanvasRatio('4:5')">۴:۵ (پست)</button>
+            <button type="button" id="ratio-9-16" class="btn btn-outline" style="flex:1;" onclick="setCanvasRatio('9:16')">۹:۱۶ (استوری)</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <button type="button" class="btn btn-primary" style="width:100%; margin-top:10px;" onclick="downloadCurrentSlide()">دانلود این اسلاید (PNG)</button>
+          <button type="button" class="btn btn-gold" style="width:100%; margin-top:8px;" onclick="downloadAllSlides()">دانلود همۀ ۶ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color: var(--heading);">کپشن آمادۀ انتشار در کانال (@doros_araki):</strong>
+              <button type="button" class="btn btn-outline" onclick="copyCaption()">کپی کپشن کانال</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== پاورقی صفحه ==================== -->
+  <footer>
+    <strong>درس خارج فقه الصلاة آیت‌الله محسن اراکی (دامت برکاته) — جلسه ۱۶</strong> | تهیه و تنظیم: حجت‌الاسلام قادر بریسم | کانال @doros_araki
+  </footer>
+
+  <!-- ==================== جاوااسکریپت تعاملی و آفلاین ==================== -->
+  <script>
+    function toFa(n) {
+      return String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('progressBar').style.width = `${dh > 0 ? (st / dh) * 100 : 0}%`;
+    });
+
+    let baseFontSize = 16;
+    function adjustFont(delta) {
+      if (delta === 0) baseFontSize = 16;
+      else baseFontSize = Math.max(13, Math.min(20, baseFontSize + delta));
+      document.documentElement.style.fontSize = baseFontSize + 'px';
+    }
+
+    let currentView = 'info';
+    function setTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      ['sapphire', 'purple', 'emerald', 'navy'].forEach(t => {
+        document.getElementById('dot-' + t).classList.toggle('active', t === theme);
+      });
+      if (currentView === 'studio') drawCurrentSlide();
+      showToast('تم رنگی با موفقیت تغییر یافت.');
+    }
+
+    function switchView(view) {
+      currentView = view;
+      const info = document.getElementById('viewInfo');
+      const studio = document.getElementById('viewStudio');
+      const subNav = document.getElementById('subNav');
+      document.getElementById('btnViewInfo').classList.toggle('active', view === 'info');
+      document.getElementById('btnViewStudio').classList.toggle('active', view === 'studio');
+
+      if (view === 'info') {
+        info.classList.remove('hidden');
+        studio.classList.add('hidden');
+        subNav.classList.remove('hidden');
+      } else {
+        info.classList.add('hidden');
+        studio.classList.remove('hidden');
+        subNav.classList.add('hidden');
+        renderSlideList();
+        drawCurrentSlide();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== بخش ۱: شرح ۵ فراز روایت ====================
+    const lexData = [
+      {
+        id: 1,
+        tab: '۱. إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ',
+        title: '«إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ»',
+        body: 'یعنی تا وقتی که صبح آسمان را بپوشاند؛ در آغاز طلوع فجر آسمان تاریک است، کم‌کم تاریکی برطرف و همه‌جا روشن می‌شود و حمرۀ مشرقیه پیش از طلوع شمس پدیدار می‌گردد.'
+      },
+      {
+        id: 2,
+        tab: '۲. لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً...',
+        title: '«وَ لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً، وَ لَكِنَّهُ وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ»',
+        body: 'بیان عناوین عذری (شغل، نسیان، سهو و نوم) و اختصاص ما بعد حمرۀ مشرقیه به وقت مضطر و معذورین.'
+      },
+      {
+        id: 3,
+        tab: '۳. تَجِبُ الشَّمْسُ',
+        title: '«تَجِبُ الشَّمْسُ»',
+        body: 'به معنای «تَغْرُبُ» یعنی غروب خورشید.'
+      },
+      {
+        id: 4,
+        tab: '۴. إِلَى أَنْ تَشْتَبِكَ النُّجُومُ',
+        title: '«إِلَى أَنْ تَشْتَبِكَ النُّجُومُ»',
+        body: 'تاریک شدن آسمان تا حدی که از حالت تک‌ستاره‌ها گذشته و همۀ ستارگان طالع شده و شبکۀ ستارگان نمایان شود (معمولاً پس از زوال حمرۀ مغربیه).'
+      },
+      {
+        id: 5,
+        tab: '۵. إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ',
+        title: '«إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ»',
+        body: 'واژۀ «عِلّت» در لسان روایات معمولاً به معنای «مرض» است (علیل = مریض، صاحب علت = مریض)؛ پس آخر الوقتین فقط برای معذور یا بیمار است.'
+      }
+    ];
+
+    function renderLex(id) {
+      document.getElementById('lexTabs').innerHTML = lexData.map(l => `
+        <button type="button" class="tab-btn ${l.id === id ? 'active' : ''}" onclick="renderLex(${l.id})">${l.tab}</button>
+      `).join('');
+      const cur = lexData.find(x => x.id === id);
+      document.getElementById('lexPanel').innerHTML = `
+        <h3 class="arabic" style="color:var(--heading);">${cur.title}</h3>
+        <p style="margin-top:6px;">${cur.body}</p>
+      `;
+    }
+    renderLex(1);
+
+    // ==================== بخش ۴ (ابزار الف): شبیه‌ساز افق فجر تا طلوع ====================
+    let mukallafState = 'mokhtar';
+    function setMukallaf(state) {
+      mukallafState = state;
+      document.getElementById('mk-mokhtar').classList.toggle('active', state === 'mokhtar');
+      document.getElementById('mk-moztar').classList.toggle('active', state === 'moztar');
+      updateSkySim();
+    }
+
+    function updateSkySim() {
+      const val = parseInt(document.getElementById('skySlider').value, 10);
+      document.getElementById('skyMarker').style.right = val + '%';
+
+      let phaseText = '';
+      let mashhurTitle = '', mashhurDesc = '';
+      let qodamaTitle = '', qodamaDesc = '', qodamaClass = 'box-white';
+
+      if (val < 65) {
+        phaseText = val < 35
+          ? 'وضعیت افق: آغاز فجر صادق تا آسمان نیمه‌روشن (پیش از حمرۀ مشرقیه)'
+          : 'وضعیت افق: روشن‌تر شدن آسمان (هنوز پیش از حمرۀ مشرقیه)';
+        mashhurTitle = 'وقت فضیلت و اداء ✔';
+        mashhurDesc = 'نماز صبح هم اداء است و هم در محدودۀ وقت فضیلت قرار دارد.';
+        qodamaTitle = 'وقت اختیاری (اداء) ✔';
+        qodamaDesc = 'چه برای مختار و چه برای مضطر، نماز در وقت اختیاری و صحیح و اداء است.';
+        qodamaClass = 'box-theme';
+      } else if (val < 100) {
+        phaseText = 'وضعیت افق: طلوع حمرۀ مشرقیه و روشن شدن آسمان (~۳۰ دقیقه پیش از طلوع شمس)';
+        mashhurTitle = 'وقت اجزاء (اداء) ✔';
+        mashhurDesc = 'وقت فضیلت گذشته، اما وقت ادای نماز صبح برای همگان تا طلوع شمس باقی است.';
+        if (mukallafState === 'mokhtar') {
+          qodamaTitle = 'پایان وقت اختیاری — نماز قضا شده است ✖';
+          qodamaDesc = 'برای مکلف مختار (بدون عذر)، با طلوع حمرۀ مشرقیه وقت اختیاری به پایان رسیده است.';
+          qodamaClass = 'box-danger';
+        } else {
+          qodamaTitle = 'وقت اضطراری (ویژۀ ذوی‌الاعذار) ✔';
+          qodamaDesc = 'برای مکلف مضطر (خواب، نسیان، سهو، شغل یا مرض)، وقت اداء تا طلوع شمس ادامه دارد.';
+          qodamaClass = 'box-amber';
+        }
+      } else {
+        phaseText = 'وضعیت افق: طلوع خورشید (طلوع شمس)';
+        mashhurTitle = 'پایان وقت — نماز قضا است ✖';
+        mashhurDesc = 'با طلوع شمس وقت نماز صبح به پایان رسیده و نماز قضا محسوب می‌شود.';
+        qodamaTitle = 'پایان وقت اضطراری — نماز قضا است ✖';
+        qodamaDesc = 'با طلوع شمس حتی وقت اضطراری ذوی‌الاعذار نیز به پایان می‌رسد.';
+        qodamaClass = 'box-danger';
+      }
+
+      document.getElementById('skyStatus').textContent = phaseText;
+      document.getElementById('simMashhur').innerHTML = `
+        <span class="sec-badge">قول مشهور</span>
+        <h3>${mashhurTitle}</h3>
+        <p class="muted">${mashhurDesc}</p>
+      `;
+      const qBox = document.getElementById('simQodama');
+      qBox.className = qodamaClass;
+      qBox.innerHTML = `
+        <span class="sec-badge amber">قول شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل</span>
+        <h3>${qodamaTitle}</h3>
+        <p>${qodamaDesc}</p>
+      `;
+    }
+    updateSkySim();
+
+    // ==================== بخش ۴ (ابزار ب): مقایسه‌گر سه‌جانبۀ ۵ فراز ====================
+    const cmpData = [
+      {
+        id: 1,
+        tab: '۱. صدر روایت',
+        phrase: '«لِكُلِّ صَلَاةٍ وَقْتَانِ، وَ أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا»',
+        qodama: 'کبرای عام دربارۀ سایر نمازهاست (فضیلت و اجزاء)، اما نماز فجر در جملۀ بعدی از آن استثنا شده است.',
+        hakim: 'دو قرینه بر فضیلت و اجزاء: «أفضلهما» نشان می‌دهد وقت دوم هم وقت اجزاء است، و «لکل صلاة» چون همۀ نمازها وقت اضطراری ندارند.',
+        vahid: 'کبری ناظر به «أفضلهما» است، لذا جملۀ بعدی که اصل وقت فجر را می‌گوید با آن تطابق معنایی ندارد و استثنا می‌شود.'
+      },
+      {
+        id: 2,
+        tab: '۲. وقت فجر',
+        phrase: '«وَ وَقْتُ صَلَاةِ الْفَجْرِ حِينَ يَنْشَقُّ الْفَجْرُ إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ»',
+        qodama: 'تعیین غایت وقت اختیاری نماز صبح با حرف «إلی» به روشن شدن آسمان و طلوع حمرۀ مشرقیه.',
+        hakim: 'تطبیق همان کبرای صدر (بیان أول الوقتین و أفضلهما) به قرینۀ نبود ادات اضراب (لكن، بل، لكنّ، إلّا أنّ).',
+        vahid: 'ظهور در بیان اصل وقت نماز دارد نه «أفضلهما»؛ پس تطابق معنایی نیست و خود معنا بی‌نیاز از ادات اضراب افادۀ استثنا می‌کند.'
+      },
+      {
+        id: 3,
+        tab: '۳. وقت معذورین',
+        phrase: '«وَ لَا يَنْبَغِي تَأْخِيرُ ذَلِكَ عَمْداً، وَ لَكِنَّهُ وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ»',
+        qodama: 'نهی از تأخیر عمدی و حصر ما بعد حمرۀ مشرقیه در عناوین عذری، مؤید اضطراری بودن وقت دوم است.',
+        hakim: 'تأکید بر رعایت وقت فضیلت (همسو با بقره: ۲۳۸)؛ یعنی این افراد در درک نکردن وقت فضیلت معذورند نه در اصل وقت.',
+        vahid: 'خود تعبیر «وَلَكِنَّهُ» ادات استثنا از کبرای «أوّل الوقتین أفضلهما» است و بر اضطراری بودن وقت دوم تأکید می‌ورزد.'
+      },
+      {
+        id: 4,
+        tab: '۴. وقت مغرب',
+        phrase: '«وَ وَقْتُ الْمَغْرِبِ حِينَ تَجِبُ الشَّمْسُ إِلَى أَنْ تَشْتَبِكَ النُّجُومُ»',
+        qodama: 'استشهاد قدما بر محوریت سه فراز اختصاصی فجر و ذیل روایت استوار است.',
+        hakim: 'مؤید قوی مشهور؛ زیرا در مغرب قطعاً وقت اختیاری/اضطراری نداریم و وقتش تا منتصف اللیل است، پس اشتباک نجوم صرفاً پایان وقت فضیلت است.',
+        vahid: 'اشکال دوگانۀ آیت‌الله وحید متوجه ناتمامی پاسخ مستمسک دربارۀ تطبیق صغری بر کبری و وجود ادات «ولکنه» در فراز فجر است.'
+      },
+      {
+        id: 5,
+        tab: '۵. ذیل روایت',
+        phrase: '«وَ لَيْسَ لِأَحَدٍ أَنْ يَجْعَلَ آخِرَ الْوَقْتَيْنِ وَقْتاً إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ»',
+        qodama: 'شبه‌صریح در آن است که آخر الوقتین (حمرۀ مشرقیه تا طلوع شمس) فقط وقت مضطر و بیمار («علت» = مرض) است.',
+        hakim: 'مانند فراز نهی از تأخیر، برای تأکید شدید بر رعایت وقت فضیلت است نه بیان وقت اضطراری.',
+        vahid: 'در کنار ظهور اصل وقت فجر و ادات «ولکنه»، این ذیل نیز بر استثنای وقت دوم و اختصاص آن به معذورین تأکید دارد.'
+      }
+    ];
+
+    function renderCmp(id) {
+      document.getElementById('cmpTabs').innerHTML = cmpData.map(c => `
+        <button type="button" class="tab-btn ${c.id === id ? 'active' : ''}" onclick="renderCmp(${c.id})">${c.tab}</button>
+      `).join('');
+      const cur = cmpData.find(x => x.id === id);
+      document.getElementById('cmpOutput').innerHTML = `
+        <div class="quote-box arabic" style="margin-bottom:14px;">${cur.phrase}</div>
+        <div class="grid-3">
+          <div class="box-white">
+            <span class="sec-badge">۱. برداشت قدما (شیخ طوسی)</span>
+            <p>${cur.qodama}</p>
+          </div>
+          <div class="box-amber">
+            <span class="sec-badge amber">۲. پاسخ آیت‌الله حکیم (مستمسک)</span>
+            <p>${cur.hakim}</p>
+          </div>
+          <div class="box-danger">
+            <span class="sec-badge danger">۳. نقد آیت‌الله العظمی وحید (ق)</span>
+            <p>${cur.vahid}</p>
+          </div>
+        </div>
+      `;
+    }
+    renderCmp(1);
+
+    // ==================== بخش ۵: آزمونک مرور (۶ پرسش) ====================
+    const quizData = [
+      {
+        q: '۱. کدام فقها قائل به پایان یافتن وقت اختیاری نماز صبح در طلوع حمرۀ مشرقیه شده‌اند؟',
+        opts: [
+          'شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل',
+          'آیت‌الله حکیم و مشهور فقهای متأخر',
+          'فقط ابن‌ادریس حلی',
+          'همۀ فقهای امامیه به اتفاق'
+        ],
+        c: 0,
+        exp: 'شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل پایان وقت اختیاری نماز صبح را طلوع حمرۀ مشرقیه و ما بعد آن تا طلوع شمس را وقت اضطراری دانسته‌اند.'
+      },
+      {
+        q: '۲. معنای واژۀ «عِلّت» در ذیل صحیحۀ عبدالله بن سنان («إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ») در لسان روایات چیست؟',
+        opts: [
+          'دلیل عقلی',
+          'مرض و بیماری (علیل = مریض، صاحب علت = مریض)',
+          'فراموشی و سهو',
+          'سفر شرعی'
+        ],
+        c: 1,
+        exp: 'در لسان روایات «علت» معمولاً به معنای مرض و بیماری است.'
+      },
+      {
+        q: '۳. دو قرینۀ مرحوم آیت‌الله حکیم در «مستمسک» برای حمل کبرای صدر روایت بر وقت فضیلت و اجزاء کدام است؟',
+        opts: [
+          'تعبیر «أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا» (که نشان می‌دهد وقت دوم هم وقت اجزاء است) و تعبیر «لِكُلِّ صَلَاةٍ» (چون همۀ نمازها وقت اضطراری ندارند)',
+          'وجود حرف «واو» و معنای «تجِبُ الشمس»',
+          'روایت بودن از عبدالله بن سنان و نقل آن در وسائل قدیم',
+          'تعبیر «مَنْ شُغِلَ» و «أَوْ نَامَ»'
+        ],
+        c: 0,
+        exp: 'هر دو قرینۀ «أفضلهما» و «لکل صلاة» نشان می‌دهند کبرای صدر ناظر به وقت فضیلت و اجزاء است.'
+      },
+      {
+        q: '۴. ذکر وقت نماز مغرب تا «إِلَى أَنْ تَشْتَبِكَ النُّجُومُ» چه نقشی در پاسخ مرحوم آیت‌الله حکیم دارد؟',
+        opts: [
+          'اثبات می‌کند نماز مغرب هم وقت اضطراری دارد',
+          'مؤید نظر مشهور است؛ زیرا در مغرب قطعاً وقت اختیاری/اضطراری نداریم و اشتباک نجوم صرفاً پایان وقت فضیلت است',
+          'موجب ضعف سند صحیحۀ عبدالله بن سنان می‌شود',
+          'نشان می‌دهد وقت مغرب با زوال حمرۀ مغربیه قضا می‌شود'
+        ],
+        c: 1,
+        exp: 'وقت مغرب تا منتصف اللیل است و اشتباک نجوم پایان وقت فضیلت آن است؛ پس این فراز مؤید حمل روایت بر وقت فضیلت و اجزاء است.'
+      },
+      {
+        q: '۵. اشکال اول شیخنا الأستاذ آیت‌الله العظمی وحید (ق) بر بند دوم پاسخ مستمسک چیست؟',
+        opts: [
+          'تطبیق صغری بر کبری مشروط به تطابق معنایی است؛ درحالی‌که جملۀ وقت فجر ظهور در اصل وقت نماز دارد نه «أفضلهما»، پس خود معنا بی‌نیاز از ادات اضراب افادۀ استثنا می‌کند',
+          'در نسخۀ نرم‌افزار نور حرف «واو» وجود ندارد',
+          'آیۀ بقره: ۲۳۸ ربطی به نماز صبح ندارد',
+          'کبرای صدر روایت اصلاً ناظر به وقت فضیلت نیست'
+        ],
+        c: 0,
+        exp: 'نبود تطابق معنایی میان «أفضلهما» و اصل «وقت صلاة الفجر» مانع تطبیق است و خود معنا افادۀ استثنا می‌کند.'
+      },
+      {
+        q: '۶. اشکال دوم آیت‌الله العظمی وحید (ق) بر پاسخ مرحوم آیت‌الله حکیم متمرکز بر کدام تعبیر در روایت است؟',
+        opts: [
+          'تعبیر «تَجِبُ الشَّمْسُ»',
+          'تعبیر «وَلَكِنَّهُ» در فراز «وَ لَكِنَّهُ وَقْتُ مَنْ شُغِلَ...» که خود ادات استثنا از کبرای صدر روایت است',
+          'تعبیر «إِلَى أَنْ تَشْتَبِكَ النُّجُومُ»',
+          'تعبیر «لِكُلِّ صَلَاةٍ وَقْتَانِ»'
+        ],
+        c: 1,
+        exp: 'خود ادات «وَلَكِنَّهُ» استثنا را از کبرای «أوّل الوقتین أفضلهما» ایجاد کرده و بر اضطراری بودن وقت دوم تأکید می‌ورزد.'
+      }
+    ];
+
+    let qScore = 0;
+    let qAnswered = new Set();
+    function initQuiz() {
+      qScore = 0;
+      qAnswered = new Set();
+      document.getElementById('quizScore').textContent = 'امتیاز: ۰ از ۶';
+      const box = document.getElementById('quizContainer');
+      box.innerHTML = '';
+
+      quizData.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'box-soft';
+        div.innerHTML = `
+          <div style="font-weight:800; color:#0F172A; margin-bottom:10px;">${item.q}</div>
+          <div id="q-opts-${idx}" style="display:flex; flex-direction:column; gap:8px;"></div>
+          <div id="q-exp-${idx}" class="hidden" style="margin-top:10px; font-size:0.83rem; font-weight:700; padding:10px 12px; border-radius:10px;"></div>
+        `;
+        box.appendChild(div);
+
+        const oWrap = document.getElementById(`q-opts-${idx}`);
+        item.opts.forEach((txt, oIdx) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'quiz-opt';
+          b.textContent = txt;
+          b.onclick = () => {
+            if (qAnswered.has(idx)) return;
+            qAnswered.add(idx);
+            const expEl = document.getElementById(`q-exp-${idx}`);
+            expEl.classList.remove('hidden');
+
+            Array.from(oWrap.children).forEach((btn, bi) => {
+              btn.disabled = true;
+              if (bi === item.c) btn.classList.add('correct');
+              else if (bi === oIdx) btn.classList.add('wrong');
+            });
+
+            if (oIdx === item.c) {
+              qScore++;
+              document.getElementById('quizScore').textContent = `امتیاز: ${toFa(qScore)} از ۶`;
+              expEl.style.backgroundColor = '#ECFDF5';
+              expEl.style.color = '#064E3B';
+              expEl.style.border = '1px solid #6EE7B7';
+              expEl.innerHTML = `<strong>صحیح!</strong> ${item.exp}`;
+            } else {
+              expEl.style.backgroundColor = '#FFF1F2';
+              expEl.style.color = '#9F1239';
+              expEl.style.border = '1px solid #FDA4AF';
+              expEl.innerHTML = `<strong>نادرست.</strong> ${item.exp}`;
+            }
+          };
+          oWrap.appendChild(b);
+        });
+      });
+    }
+    initQuiz();
+
+    // ==================== استودیوی خروجی تصویر (۶ اسلاید آفلاین هماهنگ با ۴ تم) ====================
+    let canvasRatio = '4:5';
+    let currentSlideIdx = 0;
+
+    const slidesData = [
+      {
+        num: 1,
+        badge: 'جلسه ۱۶ — ۱۴۰۵/۰۹/۲۴',
+        title: 'پایان وقت نماز صبح در ترازوی صحیحۀ عبدالله بن سنان',
+        points: [
+          'درس خارج فقه الصلاة آیت‌الله محسن اراکی (دامت برکاته) | مسیر بحث: مواقیت الصلاة ◄ وقت صلاة الصبح.',
+          'تحلیل دو قول فقهی و تقریب سه‌فرازی استدلال قدما (شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل).',
+          'پاسخ چهاربندی مرحوم آیت‌الله حکیم در «مستمسک» و نقد دوگانۀ آیت‌الله العظمی وحید (قدس سره).'
+        ],
+        quote: 'کانال دروس خارج آیت‌الله اراکی — @doros_araki'
+      },
+      {
+        num: 2,
+        badge: 'دو قول فقهی و متن روایت',
+        title: 'مشهور در برابر قدما و نص صحیحۀ عبدالله بن سنان',
+        points: [
+          'قول مشهور: وقت نماز صبح از فجر صادق تا طلوع شمس برای همگان است.',
+          'قول قدما (شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل): پایان وقت اختیاری حمرۀ مشرقیه (~۳۰ دقیقه پیش از طلوع) و ما بعد آن اضطراری است.',
+          'مستند اول: صحیحۀ عبدالله بن سنان (وسائل الشیعة؛ کتاب الصلاة، ابواب المواقیت، ب ۲۶، ح ۵).'
+        ],
+        quote: '«لِكُلِّ صَلَاةٍ وَقْتَانِ، وَ أَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا...»'
+      },
+      {
+        num: 3,
+        badge: 'شرح ۵ فراز و تقریب قدما',
+        title: 'تقریب سه‌فرازی استدلال قدما به صحیحۀ عبدالله بن سنان',
+        points: [
+          'فراز ۱: استثنای نماز فجر و تعیین غایت وقت اختیاری به روشن شدن آسمان («إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ»).',
+          'فراز ۲: نهی از تأخیر عمدی و اختصاص ما بعد آن به عناوین عذری («مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ»).',
+          'فراز ۳: شبه‌صراحت ذیل روایت («إِلَّا مِنْ عُذْرٍ أَوْ عِلَّةٍ»؛ «علت» = مرض) در اضطراری بودن وقت دوم.'
+        ],
+        quote: '«تَجِبُ الشَّمْسُ» = تغرب | «تَشْتَبِكَ النُّجُومُ» = نمایانی شبکۀ ستارگان'
+      },
+      {
+        num: 4,
+        badge: 'پاسخ چهاربندی «مستمسک»',
+        title: 'پاسخ مرحوم آیت‌الله حکیم به استدلال قدما',
+        points: [
+          '۱. کبرای صدر ناظر به وقت فضیلت و اجزاء است («أفضلهما» و «لکل صلاة»).',
+          '۲. جملۀ فجر تطبیق صغری بر کبری است به قرینۀ نبود ادات اضراب (حتی با اختلاف نسخ در حرف «واو»).',
+          '۳ و ۴. نهی از تأخیر و ذیل روایت تأکید بر وقت فضیلت است (بقره: ۲۳۸)؛ و ذکر وقت مغرب تا اشتباک نجوم مؤید آن است.'
+        ],
+        quote: '«حَافِظُوا عَلَى الصَّلَوَاتِ وَ الصَّلَاةِ الْوُسْطَى‌» (سوره بقره: ۲۳۸)'
+      },
+      {
+        num: 5,
+        badge: 'نقد دوگانۀ آیت‌الله وحید (ق)',
+        title: 'دو اشکال شیخنا الأستاذ بر پاسخ مرحوم حکیم',
+        points: [
+          'اشکال اول: تطبیق صغری بر کبری مشروط به تطابق معنایی است، ولی جملۀ فجر ظهور در اصل وقت دارد نه «أفضلهما»؛ پس خود معنا بی‌نیاز از ادات اضراب افادۀ استثنا می‌کند.',
+          'اشکال دوم: در «وَ لَكِنَّهُ وَقْتُ مَنْ شُغِلَ...»، خودِ ادات «وَلَكِنَّهُ» استثنا را از کبرای صدر روایت ایجاد کرده است.'
+        ],
+        quote: 'خود معنا و ادات «وَلَكِنَّهُ» بر استثنای وقت دوم و اضطراری بودن آن دلالت دارد'
+      },
+      {
+        num: 6,
+        badge: 'جمع‌بندی تطبیقی سه‌جانبه',
+        title: 'سه قرائت از صحیحۀ عبدالله بن سنان در یک نگاه',
+        points: [
+          'قدما (شیخ طوسی، ابن حمزه، ابن‌ابی‌عقیل): تفکیک وقت اختیاری (حمرۀ مشرقیه) و اضطراری (تا طلوع شمس).',
+          'آیت‌الله حکیم (مستمسک): حمل تمام روایت بر وقت فضیلت و اجزاء به قرینۀ صدر، نبود ادات اضراب و وقت مغرب.',
+          'آیت‌الله العظمی وحید (ق): ناتمامی پاسخ مستمسک به دلیل نبود تطابق معنایی و وجود ادات استثنای «وَلَكِنَّهُ».'
+        ],
+        quote: '«وَصَلَّى اللَّهُ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ»'
+      }
+    ];
+
+    function setCanvasRatio(r) {
+      canvasRatio = r;
+      document.getElementById('ratio-4-5').className = r === '4:5' ? 'btn btn-primary' : 'btn btn-outline';
+      document.getElementById('ratio-9-16').className = r === '9:16' ? 'btn btn-primary' : 'btn btn-outline';
+      drawCurrentSlide();
+    }
+
+    function renderSlideList() {
+      document.getElementById('slideList').innerHTML = slidesData.map((s, i) => `
+        <button type="button" class="slide-list-btn ${i === currentSlideIdx ? 'active' : ''}" onclick="selectSlide(${i})">
+          اسلاید ${toFa(s.num)}: ${s.badge}
+        </button>
+      `).join('');
+    }
+
+    function selectSlide(idx) {
+      currentSlideIdx = idx;
+      renderSlideList();
+      drawCurrentSlide();
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawWrapped(ctx, text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '', curY = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, curY);
+          line = words[i];
+          curY += lineH;
+        } else {
+          line = test;
+        }
+      }
+      if (line) {
+        ctx.fillText(line, x, curY);
+        curY += lineH;
+      }
+      return curY;
+    }
+
+    function drawSlide(idx) {
+      const canvas = document.getElementById('slideCanvas');
+      const W = 1080;
+      const H = canvasRatio === '4:5' ? 1350 : 1920;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      const st = getComputedStyle(document.documentElement);
+      const darkBg = st.getPropertyValue('--dark-1').trim() || '#0B2545';
+      const gold = st.getPropertyValue('--gold').trim() || '#D4AF37';
+      const goldLight = st.getPropertyValue('--gold-light').trim() || '#FDE68A';
+      const softBg = st.getPropertyValue('--soft-bg').trim() || '#EFF6FF';
+      const heading = st.getPropertyValue('--heading').trim() || '#0B2545';
+
+      const uiFont = '"Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif';
+      const arFont = '"Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif';
+      const sl = slidesData[idx];
+
+      ctx.direction = 'rtl';
+      ctx.fillStyle = darkBg;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = gold;
+      ctx.lineWidth = 6;
+      drawRoundRect(ctx, 28, 28, W - 56, H - 56, 30);
+      ctx.stroke();
+
+      const pad = 74;
+
+      ctx.fillStyle = goldLight;
+      ctx.font = `800 26px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText(sl.badge, W - pad, 102);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillText(`${toFa(sl.num)} / ۶`, pad, 102);
+
+      // نوار تهیه و تنظیم (روشن با متن تیره)
+      ctx.fillStyle = '#FFFBEB';
+      drawRoundRect(ctx, pad, 126, W - pad * 2, 50, 12);
+      ctx.fill();
+      ctx.strokeStyle = gold;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = '#0F172A';
+      ctx.font = `800 22px ${uiFont}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 159);
+
+      // عنوان اسلاید (سفید روی پس‌زمینۀ تیره)
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `900 ${canvasRatio === '4:5' ? 40 : 46}px ${uiFont}`;
+      let curY = drawWrapped(ctx, sl.title, W - pad, 238, W - pad * 2, canvasRatio === '4:5' ? 60 : 70);
+      curY += 16;
+
+      // کارت‌های سفید با متن تیره (#0F172A)
+      const ptSize = canvasRatio === '4:5' ? 28 : 33;
+      const ptLH = canvasRatio === '4:5' ? 46 : 54;
+      const gap = canvasRatio === '4:5' ? 22 : 30;
+
+      sl.points.forEach(pt => {
+        ctx.font = `700 ${ptSize}px ${uiFont}`;
+        const words = pt.split(' ');
+        let line = '', lines = 1;
+        for (const w of words) {
+          const test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > W - pad * 2 - 70 && line) {
+            lines++;
+            line = w;
+          } else {
+            line = test;
+          }
+        }
+        const boxH = lines * ptLH + 34;
+
+        ctx.fillStyle = '#FFFFFF';
+        drawRoundRect(ctx, pad, curY, W - pad * 2, boxH, 16);
+        ctx.fill();
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = darkBg;
+        ctx.beginPath();
+        ctx.arc(W - pad - 24, curY + 34, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#0F172A';
+        drawWrapped(ctx, pt, W - pad - 46, curY + 46, W - pad * 2 - 70, ptLH);
+        curY += boxH + gap;
+      });
+
+      // کادر نقل‌قول روشن با متن تیره
+      const qY = H - 285;
+      ctx.fillStyle = softBg;
+      drawRoundRect(ctx, pad, qY, W - pad * 2, 122, 16);
+      ctx.fill();
+      ctx.strokeStyle = gold;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = heading;
+      ctx.font = `700 28px ${arFont}`;
+      ctx.textAlign = 'center';
+      drawWrapped(ctx, sl.quote, W / 2, qY + 54, W - pad * 2 - 50, 46);
+
+      // پاورقی اسلاید
+      ctx.strokeStyle = 'rgba(212, 175, 55, 0.55)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(pad, H - 126);
+      ctx.lineTo(W - pad, H - 126);
+      ctx.stroke();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `700 20px ${uiFont}`;
+      ctx.textAlign = 'right';
+      ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W - pad, H - 82);
+
+      ctx.textAlign = 'left';
+      ctx.fillStyle = goldLight;
+      ctx.fillText('کانال دروس خارج آیت‌الله اراکی @doros_araki', pad, H - 82);
+    }
+
+    function drawCurrentSlide() {
+      drawSlide(currentSlideIdx);
+    }
+
+    function downloadCurrentSlide() {
+      drawSlide(currentSlideIdx);
+      const canvas = document.getElementById('slideCanvas');
+      const a = document.createElement('a');
+      a.download = `fiqh-salat-s16-slide-0${currentSlideIdx + 1}-${canvasRatio.replace(':', 'x')}.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+      showToast(`اسلاید ${toFa(currentSlideIdx + 1)} ذخیره شد.`);
+    }
+
+    function downloadAllSlides() {
+      slidesData.forEach((s, i) => {
+        setTimeout(() => {
+          drawSlide(i);
+          const canvas = document.getElementById('slideCanvas');
+          const a = document.createElement('a');
+          a.download = `fiqh-salat-s16-slide-0${s.num}-${canvasRatio.replace(':', 'x')}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+          if (i === slidesData.length - 1) setTimeout(drawCurrentSlide, 300);
+        }, i * 380);
+      });
+      showToast('در حال دانلود یک‌به‌یک هر ۶ اسلاید...');
+    }
+
+    const captionText = [
+      'درس خارج فقه الصلاة آیت‌الله محسن اراکی (دامت برکاته) — جلسه ۱۶',
+      'تاریخ: ۱۴۰۵/۰۹/۲۴ | مسیر بحث: مواقیت الصلاة ◄ وقت صلاة الصبح',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '',
+      'موضوع: پایان وقت نماز صبح در ترازوی صحیحۀ عبدالله بن سنان (وسائل الشیعة؛ کتاب الصلاة، ابواب المواقیت، ب ۲۶، ح ۵)',
+      '',
+      'محورهای کلیدی جلسه:',
+      '۱. دو قول فقهی (مشهور تا طلوع شمس در برابر شیخ طوسی، ابن حمزه و ابن‌ابی‌عقیل تا حمرۀ مشرقیه) و تقریب سه‌فرازی استدلال قدما.',
+      '۲. پاسخ چهاربندی مرحوم آیت‌الله حکیم در «مستمسک» (حمل بر وقت فضیلت و اجزاء، نبود ادات اضراب، استشهاد به سوره بقره: ۲۳۸ و وقت مغرب تا اشتباک نجوم).',
+      '۳. نقد دوگانۀ شیخنا الأستاذ آیت‌الله العظمی وحید (ق): نبود تطابق معنایی میان صغری و کبری و وجود ادات استثنای «وَلَكِنَّهُ».',
+      '',
+      '🔻 کانال دروس خارج آیت‌الله اراکی: @doros_araki',
+      'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+      '#فقه_الصلاة #آیت_الله_اراکی #مواقیت_الصلاة #وقت_نماز_صبح #جلسه_۱۶'
+    ].join('\n');
+
+    document.getElementById('captionArea').value = captionText;
+
+    function copyCaption() {
+      const ta = document.getElementById('captionArea');
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('کپشن کانال کپی شد.');
+      } catch (e) {
+        showToast('امکان کپی خودکار وجود نداشت.');
+      }
+    }
+  </script>
+</body>
+</html>
