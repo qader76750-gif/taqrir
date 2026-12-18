@@ -1,0 +1,2760 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="azure">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج فقه فرهنگ آیت‌الله اراکی (دامت برکاته) — جلسه ۰۹</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ۱. متغیرهای طراحی و ۴ تم رنگی با کنتراست استاندارد
+       ===================================================================== */
+    :root,
+    [data-theme="azure"] {
+      --primary: #0f3d75;
+      --primary-2: #1756a3;
+      --primary-light: #3b82f6;
+      --heading: #0f3d75;
+      --soft-bg: #eff6ff;
+      --soft-border: #93c5fd;
+      --gold: #c9962c;
+      --gold-light: #fde68a;
+      --gold-soft: #fffbeb;
+      --gold-border: #fcd34d;
+      --gold-ink: #78350f;
+      --hero-1: #0c2f5c;
+      --hero-2: #134a8a;
+    }
+
+    [data-theme="purple"] {
+      --primary: #4a1d7a;
+      --primary-2: #6b21a8;
+      --primary-light: #9333ea;
+      --heading: #3b0764;
+      --soft-bg: #f5f3ff;
+      --soft-border: #c4b5fd;
+      --gold: #c9962c;
+      --gold-light: #fde68a;
+      --gold-soft: #fffbeb;
+      --gold-border: #fcd34d;
+      --gold-ink: #78350f;
+      --hero-1: #341159;
+      --hero-2: #581c87;
+    }
+
+    [data-theme="emerald"] {
+      --primary: #064e3b;
+      --primary-2: #0f766e;
+      --primary-light: #10b981;
+      --heading: #064e3b;
+      --soft-bg: #ecfdf5;
+      --soft-border: #6ee7b7;
+      --gold: #c59b38;
+      --gold-light: #fde68a;
+      --gold-soft: #fffbeb;
+      --gold-border: #fcd34d;
+      --gold-ink: #78350f;
+      --hero-1: #053a30;
+      --hero-2: #0b5c4b;
+    }
+
+    [data-theme="navy"] {
+      --primary: #0f293a;
+      --primary-2: #115e59;
+      --primary-light: #0ea5a4;
+      --heading: #0f293a;
+      --soft-bg: #f0fdfa;
+      --soft-border: #5eead4;
+      --gold: #d4a02a;
+      --gold-light: #fde68a;
+      --gold-soft: #fffbeb;
+      --gold-border: #fcd34d;
+      --gold-ink: #78350f;
+      --hero-1: #0c1f2e;
+      --hero-2: #143d52;
+    }
+
+    :root {
+      --bg-page: #f5f7fb;
+      --bg-card: #ffffff;
+      --bg-soft: #f8fafc;
+      --bg-slate: #f1f5f9;
+      --bg-ok: #ecfdf5;
+      --border-ok: #6ee7b7;
+      --ink-ok: #065f46;
+      --bg-bad: #fff1f2;
+      --border-bad: #fda4af;
+      --ink-bad: #9f1239;
+      --ink-title: #0f172a;
+      --ink-body: #1e293b;
+      --ink-muted: #475569;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ۲. بازنشانی و تایپوگرافی فارسی/عربی
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      font-family: 'Vazirmatn', 'IRANSans', 'Segoe UI', Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink-body);
+      line-height: 1.9;
+      overflow-x: hidden;
+    }
+
+    .arabic {
+      font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', serif;
+      font-weight: 700;
+      line-height: 2.15;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* =====================================================================
+       ۳. نوار بالای چسبان دو‌ردیفه
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 16px rgba(15, 23, 42, 0.07);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--border-soft);
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(to left, var(--primary), var(--gold));
+      transition: width 0.12s linear;
+    }
+
+    .header-row-1 {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 0.9rem;
+      font-weight: 900;
+      color: var(--heading);
+      line-height: 1.35;
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--gold-ink);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill-graphic {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .btn-studio {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 11px;
+      background: var(--bg-slate);
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+
+    .btn-studio:hover {
+      background: var(--soft-bg);
+      border-color: var(--primary);
+      color: var(--heading);
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 8px;
+      border-radius: 12px;
+      background: var(--bg-slate);
+      border: 1px solid var(--border);
+    }
+
+    .theme-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease;
+    }
+
+    .theme-dot:hover {
+      transform: scale(1.14);
+    }
+
+    .theme-dot.active {
+      box-shadow: 0 0 0 2px var(--ink-title);
+    }
+
+    .font-btn {
+      padding: 2px 7px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--ink-title);
+    }
+
+    .font-btn:hover {
+      background: #ffffff;
+    }
+
+    .header-row-2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .sec-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .sec-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--bg-slate);
+      color: var(--ink-title);
+      border: 1px solid var(--border-soft);
+      font-size: 0.78rem;
+      font-weight: 800;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      background: var(--soft-bg);
+      color: var(--heading);
+      border-color: var(--soft-border);
+    }
+
+    .nav-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .focus-toggle {
+      padding: 5px 11px;
+      border-radius: 9px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--ink-title);
+      font-size: 0.75rem;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .focus-toggle.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold-ink);
+    }
+
+    /* =====================================================================
+       ۴. هیرو بنر تیره با ۳ کارت مشخصات و ۳ کارت سفید خلاصه
+       ===================================================================== */
+    main {
+      padding: 22px 0 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(253, 230, 138, 0.16) 0%, transparent 40%),
+        radial-gradient(circle at 86% 80%, rgba(255, 255, 255, 0.08) 0%, transparent 38%),
+        linear-gradient(135deg, var(--hero-1), var(--hero-2));
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 26px 22px;
+      border: 2px solid var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: 36px;
+      }
+    }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      color: #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb .sep {
+      color: var(--gold-light);
+      font-weight: 900;
+    }
+
+    .breadcrumb .cur {
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill-dark {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .pill-gold {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--gold-light);
+      color: #0f172a;
+      font-size: 0.76rem;
+      font-weight: 900;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.42rem, 2.8vw, 2.1rem);
+      font-weight: 900;
+      line-height: 1.55;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero-lead {
+      font-size: 0.92rem;
+      color: #f1f5f9;
+      max-width: 920px;
+      margin-bottom: 20px;
+      line-height: 1.9;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero-meta-card {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(253, 230, 138, 0.32);
+      border-radius: 14px;
+      padding: 12px 15px;
+    }
+
+    .hero-meta-label {
+      font-size: 0.72rem;
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+
+    .hero-meta-val {
+      font-size: 0.9rem;
+      color: #ffffff;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-axes {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .axis-card {
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 16px;
+      padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.16s ease;
+      display: block;
+    }
+
+    .axis-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .axis-card h3 {
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: var(--heading);
+      margin-bottom: 5px;
+    }
+
+    .axis-card p {
+      font-size: 0.81rem;
+      color: #334155;
+      line-height: 1.75;
+    }
+
+    /* =====================================================================
+       ۵. کارت بخش‌ها، جعبه‌ها و اجزای تعاملی
+       ===================================================================== */
+    .sec-card {
+      background: var(--bg-card);
+      color: var(--ink-body);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+      scroll-margin-top: 132px;
+    }
+
+    @media (min-width: 768px) {
+      .sec-card {
+        padding: 30px;
+      }
+    }
+
+    .sec-head {
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: var(--soft-bg);
+      color: var(--heading);
+      border: 1px solid var(--soft-border);
+      margin-bottom: 8px;
+    }
+
+    .badge-gold {
+      background: var(--gold-soft);
+      color: var(--gold-ink);
+      border-color: var(--gold-border);
+    }
+
+    .badge-ok {
+      background: var(--bg-ok);
+      color: var(--ink-ok);
+      border-color: var(--border-ok);
+    }
+
+    .badge-bad {
+      background: var(--bg-bad);
+      color: var(--ink-bad);
+      border-color: var(--border-bad);
+    }
+
+    .sec-title {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--heading);
+      line-height: 1.48;
+    }
+
+    .sec-desc {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .box-white {
+      background: #ffffff;
+      color: var(--ink-body);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .box-soft {
+      background: var(--bg-soft);
+      color: var(--ink-body);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .box-ok {
+      background: var(--bg-ok);
+      color: #064e3b;
+      border: 2px solid var(--border-ok);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .box-bad {
+      background: var(--bg-bad);
+      color: #881337;
+      border: 2px solid var(--border-bad);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .box-warn {
+      background: var(--gold-soft);
+      color: var(--ink-title);
+      border: 2px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .box-dark {
+      background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+      color: #ffffff;
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-dark h3 {
+      color: var(--gold-light);
+    }
+
+    .box-dark p {
+      color: #f1f5f9;
+    }
+
+    .verse-box {
+      background: #ffffff;
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 15px;
+      margin-top: 10px;
+      font-weight: 700;
+    }
+
+    .ref-tag {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold-ink);
+      border: 1px solid var(--gold-border);
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+
+    h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--ink-title);
+      margin-bottom: 6px;
+    }
+
+    p, li {
+      font-size: 0.9rem;
+      color: var(--ink-body);
+    }
+
+    .muted {
+      color: var(--ink-muted);
+    }
+
+    /* آرم رسمی ایتا و تاریخ RTL */
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+
+    .eitaa-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      display: block;
+      border-radius: 5px;
+    }
+
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    /* نمایشگاه تب‌بندی‌شدهٔ آیات و روایات */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .ev-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+
+    .ev-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .ev-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      background: #ffffff;
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+      font-size: 0.81rem;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+
+    .ev-tab:hover {
+      background: var(--soft-bg);
+      border-color: var(--primary-light);
+      color: var(--heading);
+    }
+
+    .ev-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+    }
+
+    .ev-tab-kind {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--gold-ink);
+      border: 1px solid var(--gold-border);
+    }
+
+    .ev-tab.active .ev-tab-kind {
+      background: var(--gold-light);
+      color: #0f172a;
+      border-color: var(--gold-light);
+    }
+
+    .ev-card {
+      background: #ffffff;
+      color: var(--ink-title);
+      border: 2px solid var(--border);
+      outline: 1.5px solid var(--gold-border);
+      outline-offset: -7px;
+      border-radius: 20px;
+      padding: 26px 24px;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-md);
+      animation: evFadeIn 0.24s ease;
+    }
+
+    @media (max-width: 640px) {
+      .ev-card {
+        min-height: 310px;
+        padding: 22px 18px;
+      }
+    }
+
+    @keyframes evFadeIn {
+      from { opacity: 0.2; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .ev-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .ev-arabic {
+      font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', serif;
+      font-size: clamp(1.38rem, 2.5vw, 1.78rem);
+      line-height: 2.25;
+      font-weight: 700;
+      color: #0f172a;
+      text-align: center;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-soft);
+      border-right: 5px solid var(--gold);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin: 6px 0 14px;
+    }
+
+    .ev-meta {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .ev-note {
+      font-size: 0.92rem;
+      color: var(--ink-body);
+      text-align: center;
+      line-height: 1.9;
+    }
+
+    .ev-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .ev-counter {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--heading);
+    }
+
+    /* آکاردئون */
+    .acc-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 14px;
+      margin-top: 12px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      color: var(--gold-ink);
+      border: 1.5px solid var(--gold-border);
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-align: right;
+    }
+
+    .acc-sym {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--gold-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .acc-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+    }
+
+    .acc-body.open {
+      max-height: 520px;
+    }
+
+    .acc-inner {
+      margin-top: 8px;
+      padding: 14px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      font-size: 0.87rem;
+      color: var(--ink-body);
+    }
+
+    /* تمثیل قفل و کلید */
+    .lock-flow {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .lock-flow {
+        grid-template-columns: 1fr auto 1fr auto 1fr;
+      }
+    }
+
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--gold-ink);
+    }
+
+    /* دکمه‌ها */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: 2px solid var(--primary);
+    }
+
+    .btn-gold {
+      background: var(--gold-light);
+      color: #0f172a;
+      border: 2px solid var(--gold);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background: var(--soft-bg);
+      border-color: var(--primary-light);
+    }
+
+    .btn-outline.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* خط‌زمان بنی‌قریظه */
+    .timeline-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .t-step {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 12px;
+      border-radius: 13px;
+      background: #ffffff;
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+      text-align: right;
+      font-size: 0.81rem;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+
+    .t-step.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .t-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--soft-bg);
+      color: var(--heading);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .t-step.active .t-num {
+      background: var(--gold-light);
+      color: #0f172a;
+    }
+
+    /* سناریو و واژه‌نامه و آزمونک */
+    .search-input {
+      width: 100%;
+      max-width: 380px;
+      padding: 9px 13px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.86rem;
+      color: var(--ink-title);
+      background: #ffffff;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .gloss-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--primary);
+      border-radius: 14px;
+      padding: 13px 15px;
+    }
+
+    .opt-btn {
+      width: 100%;
+      text-align: right;
+      padding: 10px 13px;
+      border-radius: 11px;
+      background: #ffffff;
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--soft-bg);
+    }
+
+    .opt-btn.correct {
+      background: var(--bg-ok);
+      color: var(--ink-ok);
+      border-color: #10b981;
+    }
+
+    .opt-btn.wrong {
+      background: var(--bg-bad);
+      color: var(--ink-bad);
+      border-color: #e11d48;
+    }
+
+    /* مودال استودیوی تصویر */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 1040px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #ffffff;
+      border-radius: 24px;
+      border: 2px solid var(--gold);
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) {
+      .studio-grid {
+        grid-template-columns: 310px 1fr;
+      }
+    }
+
+    .slide-btn {
+      width: 100%;
+      text-align: right;
+      padding: 9px 12px;
+      margin-bottom: 7px;
+      border-radius: 11px;
+      background: var(--bg-slate);
+      color: var(--ink-title);
+      border: 1.5px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .slide-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .canvas-stage {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    #slideCanvas {
+      width: 100%;
+      max-width: 410px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .caption-area {
+      width: 100%;
+      min-height: 140px;
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.82rem;
+      line-height: 1.75;
+      color: var(--ink-title);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 390px;
+      z-index: 350;
+      background: var(--primary);
+      color: #ffffff;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 11px 16px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    footer {
+      background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+      color: #ffffff;
+      border-top: 3px solid var(--gold);
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 0.86rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- ==================== هدر چسبان دو‌ردیفه ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-row-1">
+        <!-- راست: نام درس و تهیه و تنظیم -->
+        <div class="brand">
+          <div class="brand-num">۰۹</div>
+          <div>
+            <div class="brand-title">درس خارج فقه فرهنگ آیت‌الله اراکی (دامت برکاته) — جلسه ۰۹</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <!-- چپ / مرکز: ابزارها -->
+        <div class="header-actions">
+          <span class="pill-graphic">قالب گرافیکی</span>
+          <button type="button" id="openStudioBtn" class="btn-studio">استودیوی خروجی تصویر</button>
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:var(--ink-title); font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <div class="tool-group" aria-label="انتخاب تم رنگی">
+            <button type="button" class="theme-dot active" data-theme-btn="azure" style="background:linear-gradient(135deg,#0f3d75 50%,#c9962c 50%)" title="آبی لاجوردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#4a1d7a 50%,#c9962c 50%)" title="بنفش ارغوانی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#064e3b 50%,#c59b38 50%)" title="سبز زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0f293a 50%,#d4a02a 50%)" title="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+
+          <div class="tool-group" aria-label="تنظیم اندازۀ فونت">
+            <button type="button" id="fontDec" class="font-btn" title="کوچک‌تر">-A</button>
+            <button type="button" id="fontReset" class="font-btn" title="اندازۀ پیش‌فرض">A</button>
+            <button type="button" id="fontInc" class="font-btn" title="بزرگ‌تر">+A</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-row-2">
+        <nav class="sec-nav" id="secNav" aria-label="ناوبری بخش‌ها">
+          <a href="#sec1" class="nav-pill active" data-nav="sec1">۱. حرمت هجای کاذب</a>
+          <a href="#sec2" class="nav-pill" data-nav="sec2">۲. قاعدۀ الزام</a>
+          <a href="#sec3" class="nav-pill" data-nav="sec3">۳. جنگ و الحرب خدعة</a>
+          <a href="#sec4" class="nav-pill" data-nav="sec4">۴. فقه مسئولیت</a>
+          <a href="#sec5" class="nav-pill" data-nav="sec5">۵. آزمایشگاه و واژه‌نامه</a>
+          <a href="#sec6" class="nav-pill" data-nav="sec6">۶. آزمونک مرور (۸ پرسش)</a>
+        </nav>
+        <button type="button" id="focusToggle" class="focus-toggle">حالت تمرکز</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== هیرو بنر ==================== -->
+    <section class="hero" id="top">
+      <div class="breadcrumb">
+        <span>قسم هشتم فقه گفتارها: «فقه بیان هجائی»</span>
+        <span class="sep">◄</span>
+        <span>فقه فرهنگ گفتارها: بررسی اقسام هجا و احکام آن (بخش اول)</span>
+        <span class="sep">◄</span>
+        <span class="cur">حرمت هجای کاذب غیرمؤمن و دو استثنای آن</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="pill-dark">درس خارج فقه فرهنگ آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="pill-gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="pill-dark">جلسه ۰۹ | <span class="date-rtl" dir="rtl"><span>۲۶</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></span>
+        <span class="pill-dark eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1>حرمت <span>هجای کاذب غیرمؤمن</span>، دو استثنای فقهی و ضرورت «فقه مسئولیت»</h1>
+      <p class="hero-lead">
+        تبیین عمومات قرآنی و روایی حرمت مطلق کذب و عدم جواز هجای کاذب حتی نسبت به غیرمؤمن، بررسی حکومت قاعدۀ الزام در احکام احترامی، جواز کذب نیرنگی در جنگ («الحرب خدعة» و سیرۀ بنی‌قریظه)، نقد رویکردهای روشنفکرانه و تعمیم قاعدۀ «الفقه ثمّ المتجر» بر مسئولیت‌های نظامی، امنیتی و قانون‌گذاری.
+      </p>
+
+      <div class="hero-meta">
+        <div class="hero-meta-card">
+          <div class="hero-meta-label">استاد درس خارج</div>
+          <div class="hero-meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="hero-meta-card">
+          <div class="hero-meta-label">تهیه و تنظیم</div>
+          <div class="hero-meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="hero-meta-card">
+          <div class="hero-meta-label">مشخصات جلسه</div>
+          <div class="hero-meta-val">جلسه ۰۹ — <span class="date-rtl" dir="rtl"><span>۲۶</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero-axes">
+        <a href="#sec1" class="axis-card">
+          <h3>۱. حرمت هجای کاذب غیرمؤمن</h3>
+          <p>استناد به عمومات قرآنی (مائده/۸، نحل/۱۰۵، بقره/۱۰، زمر/۳ با اشکال انصراف) و سه روایت صحیح در حرمت مطلق کذب حتی در هزل، همراه با تعریف دقیق مؤمن.</p>
+        </a>
+        <a href="#sec2" class="axis-card">
+          <h3>۲. استثنای اول: قاعدۀ الزام</h3>
+          <p>حکومت «ألزموهم بما ألزموا به أنفسهم» بر ادلۀ اولیۀ احکام، مشروط به «احترامی» بودن حکم نه «ذاتی» بودن (مانند زنا، شرب خمر، قمار و سرقت).</p>
+        </a>
+        <a href="#sec3" class="axis-card">
+          <h3>۳. استثنای دوم: جنگ و فقه مسئولیت</h3>
+          <p>جواز کذب نیرنگی در جنگ («الحرب خدعة» و ماجرای ابوسفیان و بنی‌قریظه)، تفکیک مخاطب دشمن از مردم خودی، و تعمیم «الفقه ثمّ المتجر» بر مسئولین و نمایندگان مجلس.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۱ ==================== -->
+    <section class="sec-card" id="sec1">
+      <div class="sec-head">
+        <span class="badge">بخش ۱</span>
+        <h2 class="sec-title">۱. حرمت هجای کاذب غیرمؤمن و ادلۀ قرآنی و روایی</h2>
+        <p class="sec-desc">تقسیم هجای غیرمؤمن به صادق و کاذب، تعریف دقیق «مؤمن» و نمایشگاه تب‌بندی‌شدهٔ ۷ آیه و روایت</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="box-soft">
+          <h3>تقسیم هجای غیرمؤمن و حکم کلی</h3>
+          <p style="margin-bottom:8px;">هجای غیرمؤمن دو نوع است: <strong>هجای صادق</strong> (موضوع جلسۀ بعدی) و <strong>هجای کاذب</strong> (عیب‌جویی با شعر یا بیان نثریِ مؤثر از طریق نسبت دادن عیب‌هایی که در طرف مقابل نیست).</p>
+          <p><strong>حکم کلی:</strong> هجای به کذب — ولو نسبت به غیرمؤمن — <strong>جایز نیست</strong>؛ زیرا عمومات ادلۀ حرمت کذب آن را شامل می‌شود.</p>
+        </div>
+
+        <div class="box-dark">
+          <h3>نکتۀ حاشیه‌ای و تعریف دقیق «مؤمن»</h3>
+          <p style="margin-bottom:6px;">تفکیک سه موضوع: هجای مؤمن (پیش‌تر بحث شد)، هجای غیرمؤمن (موضوع فعلی) و مسلم غیرمؤمن (بحث بعدی).</p>
+          <p><strong>معیار «مؤمن»:</strong> اعتقاد به <strong>همۀ ارکان ایمان (از جمله دوازده امام صلوات‌الله تعالی علیهم)</strong> + <strong>عدم تجاهر به فسق</strong>. بنابراین عنوان «مؤمن» بر فاسق متجاهر به فسق — ولو مسلم باشد — یا منکر برخی اصول ایمان صدق نمی‌کند (مگر آنکه قرینه‌ای در کار باشد).</p>
+        </div>
+      </div>
+
+      <!-- نمایشگاه تب‌بندی‌شدهٔ ۷ آیه و روایت -->
+      <div class="ev-gallery" id="evGallerySec1" tabindex="0" aria-label="نمایشگاه تب‌بندی‌شدهٔ آیات و روایات بخش اول">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+          <h3 style="color:var(--heading); margin:0;">نمایشگاه ادلۀ قرآنی و روایی (هر تب یک آیه یا روایت)</h3>
+          <div class="ev-filters" style="margin-bottom:0;">
+            <button type="button" class="btn btn-outline active" data-evfilter="all">همه (۷)</button>
+            <button type="button" class="btn btn-outline" data-evfilter="ayah">آیات قرآن (۴)</button>
+            <button type="button" class="btn btn-outline" data-evfilter="hadith">روایات شریفه (۳)</button>
+          </div>
+        </div>
+        <div id="evTabsSec1" class="ev-tabs" role="tablist"></div>
+        <div id="evCardSec1"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۲ ==================== -->
+    <section class="sec-card" id="sec2">
+      <div class="sec-head">
+        <span class="badge badge-gold">بخش ۲</span>
+        <h2 class="sec-title">۲. استثنای غیرمسلم بر پایۀ «قاعدۀ الزام» و تفکیک احکام احترامی از ذاتی</h2>
+        <p class="sec-desc">شرط جریان قاعدۀ الزام در هجای کاذب غیرمسلم و مرز میان احکام احترامی و احکام ذاتی</p>
+      </div>
+
+      <div class="box-dark" style="margin-bottom:16px;">
+        <h3>تبیین استثنا و نقش اصولی قاعدۀ الزام</h3>
+        <div class="verse-box arabic" style="text-align:center; font-size:1.35rem; margin:12px 0;">«أَلْزِمُوهُمْ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ»</div>
+        <p>در هجای غیرمسلم، اگر <strong>کفار (مثلاً ساکن کشورهای کافرنشین) در قانون و باور خودشان</strong> کذب و هجای به کذب را جایز بدانند، به استناد قاعدۀ الزام می‌توان حتی هجای به کذب نیز نسبت به آنان انجام داد. این قاعده بر ادلۀ اولیۀ احکام <strong>حکومت</strong> دارد (نه تخصیص صرف) و حرمت اولی را تنها در حوزۀ حقوق و احکام احترامی برمی‌دارد.</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:18px;">
+        <div class="box-ok">
+          <span class="badge badge-ok">دستۀ اول</span>
+          <h3>احکام احترامی</h3>
+          <p>احکامی که برای حفظ حرمت و حریم طرف مقابل تشریع شده‌اند. اگر طرف مقابل خودش برای خود چنین حرمتی قائل نباشد، ما نیز می‌توانیم آن حق و حرمت را برای او قائل نشویم و قاعدۀ الزام جاری می‌شود.</p>
+        </div>
+        <div class="box-bad">
+          <span class="badge badge-bad">دستۀ دوم</span>
+          <h3>احکام ذاتی</h3>
+          <p>احکامی که حرمت آن‌ها فی‌نفسه ثابت است نه برای حفظ حریم طرف مقابل؛ مانند <strong>حرمت زنا، شرب خمر، قمار و سرقت</strong>. قاعدۀ الزام و مقابله به مثل در این موارد جاری نیست (مثلاً اگر کسی مرتکب زنا با مؤمنه‌ای شد، نمی‌توان مقابله به مثل کرد).</p>
+        </div>
+      </div>
+
+      <!-- مسیرسنج ۳ شرطی قاعدۀ الزام -->
+      <div class="box-soft">
+        <span class="badge badge-gold">ابزار تعاملی</span>
+        <h3>مسیرسنج ۳ شرطی قاعدۀ الزام</h3>
+        <p class="muted" style="margin-bottom:12px;">سه وضعیت زیر را تغییر دهید تا حکم فقهی و دلیل آن به صورت زنده محاسبه شود:</p>
+
+        <div class="grid-3" style="margin-bottom:14px;">
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">۱. وضعیت طرف مقابل</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-ilz="c1:kafir">غیرمسلم / کافر</button>
+              <button type="button" class="btn btn-outline" data-ilz="c1:muslim">مسلمان</button>
+            </div>
+          </div>
+
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">۲. قانون و باور خودشان</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-ilz="c2:yes">کذب و هجو را مجاز می‌دانند</button>
+              <button type="button" class="btn btn-outline" data-ilz="c2:no">مجاز نمی‌دانند</button>
+            </div>
+          </div>
+
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">۳. ماهیت حکم شرعی</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-ilz="c3:respect">حکم احترامی</button>
+              <button type="button" class="btn btn-outline" data-ilz="c3:inherent">حکم ذاتی (زنا، شراب، قمار، سرقت)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="ilzamResult"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۳ ==================== -->
+    <section class="sec-card" id="sec3">
+      <div class="sec-head">
+        <span class="badge badge-bad">بخش ۳</span>
+        <h2 class="sec-title">۳. استثنای کذب نیرنگی در جنگ (<span class="arabic">«الْحَرْبُ خُدْعَةٌ»</span>) و نقد رویکردهای غیرفقهی</h2>
+        <p class="sec-desc">حکم کذب حربی، تفکیک مخاطب دشمن از مردم خودی، سیرۀ نبوی در ماجرای بنی‌قریظه و نقد منطق روشنفکری در جنگ</p>
+      </div>
+
+      <!-- کلید تعاملی دوحالته تفکیک مخاطب -->
+      <div class="box-soft" style="margin-bottom:18px;">
+        <span class="badge">کلید تعاملی دوحالته</span>
+        <h3>تفکیک مخاطب در جنگ</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin:10px 0;">
+          <button type="button" class="btn btn-outline active" data-aud="enemy">خطاب به دشمن و سیاست خارجی</button>
+          <button type="button" class="btn btn-outline" data-aud="people">سخن گفتن با مردم خودی</button>
+        </div>
+        <div id="audPanel"></div>
+      </div>
+
+      <!-- تب‌های ۲گانۀ بخش ۳: الحرب خدعة و آیۀ توبه: ۱۱۱ -->
+      <div class="ev-gallery" id="evGallerySec3">
+        <div id="evTabsSec3" class="ev-tabs" role="tablist"></div>
+        <div id="evCardSec3"></div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:18px;">
+        <div class="box-white">
+          <span class="badge">مثال ۱ جنگی</span>
+          <h3>بزرگ‌نمایی مقدار نیرو</h3>
+          <p class="muted">به‌دروغ به دشمن بگوییم در فلان نقطه این مقدار نیرو داریم.</p>
+        </div>
+        <div class="box-white">
+          <span class="badge">مثال ۲ جنگی</span>
+          <h3>فریب جهت حمله</h3>
+          <p class="muted">اعلام اینکه نیروها از سمت چپ آمده‌اند که شما را بزنند.</p>
+        </div>
+        <div class="box-white">
+          <span class="badge">مثال ۳ جنگی</span>
+          <h3>ادعای نفوذ به پشت سر</h3>
+          <p class="muted">گزارش اینکه نیروهای ما توانسته‌اند به پشت سر شما نفوذ کنند.</p>
+        </div>
+      </div>
+
+      <!-- خط‌زمان ۴ گام ماجرای ابوسفیان و بنی‌قریظه -->
+      <div class="box-soft" style="margin-bottom:18px;">
+        <span class="badge badge-gold">سیرۀ نبوی (ص)</span>
+        <h3>خط‌زمان ۴ گام ماجرای ابوسفیان و یهود بنی‌قریظه</h3>
+        <div id="timelineSteps" class="timeline-steps" style="margin-top:10px;"></div>
+        <div id="timelinePanel"></div>
+      </div>
+
+      <!-- نقد سه شاهد رویکردهای غیرفقهی -->
+      <div class="grid-3">
+        <div class="box-bad">
+          <span class="badge badge-bad">شاهد اول</span>
+          <h3>عملیات عین‌الاسد</h3>
+          <p>در انتقام خون حاج قاسم، سیاست‌گذاران آن زمان صریحاً گفتند با عراقی‌ها تماس گرفتیم که به آمریکایی‌ها خبر دهند چون نمی‌خواستیم آدم بکشیم؛ درحالی‌که کار جنگ دشمن‌کشی است (مقصر نیروهای رزمی نبودند).</p>
+        </div>
+        <div class="box-bad">
+          <span class="badge badge-bad">شاهد دوم</span>
+          <h3>ناو آمریکایی و «جرثومۀ مضر»</h3>
+          <p>سخن از انفجار موشک بالای ناو با شعار «ما آدم‌کش نیستیم» رگۀ روشنفکری است؛ سرباز دشمن مانند <strong>جرثومه و میکروب قاتل بشر</strong> است و کشتن او ثوابش از حج و عمره و نماز شب بیشتر است.</p>
+        </div>
+        <div class="box-bad">
+          <span class="badge badge-bad">شاهد سوم</span>
+          <h3>دانشگاه و حقوق بشر دوگانه</h3>
+          <p>وقتی دشمن دانشگاه ما را زد، یکی از رؤسای دانشگاه تهران گفت «دانشگاه را نباید زد!» با آنکه از دانشگاهشان علیه ما استفاده می‌کنند؛ حقوق بشر فقط علیه ما به کار می‌رود.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۴ ==================== -->
+    <section class="sec-card" id="sec4">
+      <div class="sec-head">
+        <span class="badge badge-ok">بخش ۴</span>
+        <h2 class="sec-title">۴. تعمیم قاعدۀ <span class="arabic">«الْفِقْهُ ثُمَّ الْمَتْجَرُ»</span> (فقه مسئولیت) و قانون‌گذاری در مجلس</h2>
+        <p class="sec-desc">این قاعده تنها مخصوص تجارت نیست؛ هرکس در جامعۀ اسلامی مسئولیتی می‌گیرد باید یک دورۀ فقه آن مسئولیت را بیاموزد</p>
+      </div>
+
+      <div class="box-white" style="text-align:center; border-right:5px solid var(--gold); margin-bottom:16px; padding:18px;">
+        <span class="badge badge-gold">قاعدۀ کلیدی فقه مسئولیت</span>
+        <div class="arabic" style="font-size:1.55rem; color:var(--heading);">«الْفِقْهُ ثُمَّ الْمَتْجَرُ»</div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:18px;">
+        <div class="box-soft">
+          <span class="badge">عرصۀ نظامی</span>
+          <h3>اول فقه، بعد کار نظامی</h3>
+          <p class="muted">کسی که می‌خواهد در عرصۀ نظامی مسئولیت بگیرد باید احکام و فقه جنگ را بیاموزد.</p>
+        </div>
+        <div class="box-soft">
+          <span class="badge">مسائل امنیتی</span>
+          <h3>اول فقه امنیت</h3>
+          <p class="muted">فعالیت در حوزۀ امنیتی نیازمند گذراندن دورۀ فقهی مرتبط با امنیت است.</p>
+        </div>
+        <div class="box-soft">
+          <span class="badge badge-ok">نمایندگی مجلس</span>
+          <h3>دورۀ فقهی اجمالی</h3>
+          <p class="muted">لازم نیست نماینده فقیه شود، اما باید یک دورۀ فقهی اجمالی مربوط به <strong>تجارت، امنیت و سیاست</strong> را طی کند.</p>
+        </div>
+      </div>
+
+      <!-- مقایسه‌گر تعاملی شورای نگهبان -->
+      <div class="box-soft" style="margin-bottom:14px;">
+        <span class="badge badge-gold">مقایسه‌گر تعاملی</span>
+        <h3>تفکیک کارکرد صحیح شورای نگهبان از تصویب عمدی قانون خلاف شرع</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin:10px 0;">
+          <button type="button" class="btn btn-outline active" data-gc="mistake">حالت الف: اشتباه غیرعمدی (وظیفۀ اصلی شورای نگهبان)</button>
+          <button type="button" class="btn btn-outline" data-gc="intentional">حالت ب: تصویب عمدی خلاف شرع به اتکای ردّ شورا</button>
+        </div>
+        <div id="gcPanel"></div>
+      </div>
+
+      <div class="box-warn">
+        <strong>چشم‌انداز جلسۀ آینده:</strong> پس از پایان مبحث هجای کاذب غیرمؤمن، بحث بعدی استاد پیرامون <strong>«هجای صادق غیرمؤمن»</strong> خواهد بود.
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۵ ==================== -->
+    <section class="sec-card" id="sec5">
+      <div class="sec-head">
+        <span class="badge">بخش ۵</span>
+        <h2 class="sec-title">۵. آزمایشگاه تطبیق ۸ سناریو و واژه‌نامۀ ۱۴ مدخلی</h2>
+        <p class="sec-desc">تمرین عملی تشخيص حکم در سناریوهای واقعی و جستجوی زنده در اصطلاحات، قواعد و ارجاعات جلسه</p>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+        <h3 style="margin:0;">آزمایشگاه تطبیق ۸ سناریوی واقعی</h3>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="scScore" class="badge badge-gold" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="scReset" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="scGrid" class="grid-2" style="margin-bottom:24px;"></div>
+
+      <div style="border-top:2px solid var(--border-soft); padding-top:20px;">
+        <h3>واژه‌نامۀ ۱۴ مدخلی جلسه (با جستجوی زنده و فیلتر موضوعی)</h3>
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin:12px 0;">
+          <input type="text" id="glossSearch" class="search-input" placeholder="جستجو در عنوان یا تعریف (مثلاً الزام، انصراف، بنی‌قریظه)..." />
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="btn btn-outline active" data-gcat="all">همه</button>
+            <button type="button" class="btn btn-outline" data-gcat="اصطلاح فقهی">اصطلاح فقهی</button>
+            <button type="button" class="btn btn-outline" data-gcat="قاعده">قاعده</button>
+            <button type="button" class="btn btn-outline" data-gcat="مفهوم قرآنی">مفهوم قرآنی</button>
+            <button type="button" class="btn btn-outline" data-gcat="موضوع جنگ و سیاست">موضوع جنگ و سیاست</button>
+          </div>
+        </div>
+        <div id="glossGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۶ ==================== -->
+    <section class="sec-card" id="sec6">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="badge badge-ok">بخش ۶</span>
+          <h2 class="sec-title">۶. آزمونک مرور جامع جلسه (۸ پرسش چهارگزینه‌ای)</h2>
+          <p class="sec-desc">ارزیابی نهایی با پاسخ تشریحی فوری و کارنامۀ عملکرد</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="qScore" class="badge badge-gold" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="qReset" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="qGrid" class="grid-2"></div>
+      <div id="qSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+  </main>
+
+  <!-- ==================== مودال استودیوی خروجی تصویر (۷ اسلاید آفلاین) ==================== -->
+  <div id="studioModal" class="modal-bg hidden" role="dialog" aria-modal="true" aria-label="استودیوی خروجی تصویر">
+    <div class="modal-card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; border-bottom:2px solid var(--border-soft); padding-bottom:12px; margin-bottom:16px;">
+        <div>
+          <h3 style="color:var(--heading); margin:0;">استودیوی خروجی تصویر — ۷ اسلاید آفلاین (هماهنگ با تم فعال)</h3>
+          <div class="muted" style="font-size:0.8rem;">پشتیبانی از پست ۴:۵ و استوری ۹:۱۶ با امکان آپلود اختیاری QR Code</div>
+        </div>
+        <button type="button" id="closeStudioBtn" class="btn btn-outline">بستن ✕</button>
+      </div>
+
+      <div class="studio-grid">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:10px;">
+            <button type="button" id="studioRatio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="studioRatio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px;">افزودن اختیاری QR Code (لینک جلسه یا کانال)</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer;">آپلود تصویر QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.75rem; margin-top:4px;">درج نشده (اختیاری)</div>
+          </div>
+
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۷ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <strong style="color:var(--heading);">کپشن آمادۀ کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer>
+    <div><strong>درس خارج فقه فرهنگ آیت‌الله اراکی (دامت برکاته) — جلسه ۰۹ | تاریخ: <span class="date-rtl" dir="rtl"><span>۲۶</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== جاوااسکریپت کاملاً آفلاین و ایمن ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00';
+        rr(ctx, 0, 0, size, size, size * 0.26);
+        ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') {
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fill(new Path2D(EITAA_PATH_D));
+        }
+        ctx.restore();
+      }
+
+      function drawShamsiDateRTL(ctx, day, month, year, rightX, y) {
+        const text = day + ' - ' + month + ' - ' + year;
+        ctx.save();
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.fillText(text, rightX, y);
+        ctx.restore();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lineH) {
+        const words = String(text).split(' ');
+        let line = '';
+        let curY = y;
+        for (let i = 0; i < words.length; i++) {
+          const test = line ? line + ' ' + words[i] : words[i];
+          if (ctx.measureText(test).width > maxW && line) {
+            ctx.fillText(line, x, curY);
+            line = words[i];
+            curY += lineH;
+          } else {
+            line = test;
+          }
+        }
+        if (line) {
+          ctx.fillText(line, x, curY);
+          curY += lineH;
+        }
+        return curY;
+      }
+
+      let toastTimer = null;
+      function toast(msg) {
+        const el = $('#toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+      }
+
+      function safeGet(key, fallback) {
+        try {
+          const v = localStorage.getItem(key);
+          return v !== null ? v : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeSet(key, val) {
+        try {
+          localStorage.setItem(key, val);
+        } catch (e) {
+          /* ignore storage errors */
+        }
+      }
+
+      /* ---------- وضعیت سراسری برنامه ---------- */
+      const state = {
+        theme: 'azure',
+        fontScale: 1,
+        focusMode: false,
+        evFilter: 'all',
+        evIdx1: 0,
+        evIdx3: 0,
+        ilzam: { c1: 'kafir', c2: 'yes', c3: 'respect' },
+        aud: 'enemy',
+        timelineIdx: 0,
+        gcMode: 'mistake',
+        scAnswered: {},
+        scScore: 0,
+        glossCat: 'all',
+        glossQuery: '',
+        qAnswered: {},
+        qScore: 0,
+        studioOpen: false,
+        studioRatio: '4:5',
+        slideIdx: 0,
+        qrImg: null
+      };
+
+      /* ---------- مدیریت تم و اندازه فونت ---------- */
+      function applyTheme(theme) {
+        const valid = ['azure', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(theme) ? theme : 'azure';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.themeBtn === state.theme);
+        });
+        safeSet('ff09_theme', state.theme);
+        if (state.studioOpen) drawCurrentSlide();
+      }
+
+      function applyFont(scale) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(scale) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('ff09_font', String(clamped));
+      }
+
+      /* ---------- حالت تمرکز و Scroll-Spy ---------- */
+      function applyFocusView(targetId) {
+        const sections = $$('main > section.sec-card');
+        if (!state.focusMode) {
+          sections.forEach((s) => s.classList.remove('hidden'));
+          return;
+        }
+        const activeId = targetId || (sections[0] ? sections[0].id : 'sec1');
+        sections.forEach((s) => s.classList.toggle('hidden', s.id !== activeId));
+        $$('.nav-pill').forEach((p) => p.classList.toggle('active', p.dataset.nav === activeId));
+        const target = document.getElementById(activeId);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar');
+          if (!bar) return;
+          const st = window.scrollY;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+        });
+
+        const sections = $$('main > section.sec-card');
+        if (typeof IntersectionObserver !== 'undefined' && sections.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.focusMode) return;
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                $$('.nav-pill').forEach((p) => {
+                  p.classList.toggle('active', p.dataset.nav === entry.target.id);
+                });
+              }
+            });
+          }, { rootMargin: '-25% 0px -60% 0px', threshold: 0.01 });
+          sections.forEach((s) => io.observe(s));
+        }
+
+        $$('.nav-pill').forEach((link) => {
+          link.addEventListener('click', (e) => {
+            const id = link.dataset.nav;
+            if (state.focusMode) {
+              e.preventDefault();
+              applyFocusView(id);
+            }
+          });
+        });
+      }
+
+      /* ---------- نمایشگاه تب‌بندی‌شدهٔ آیات و روایات بخش ۱ و ۳ ---------- */
+      const evSec1 = [
+        {
+          id: 1,
+          kind: 'ayah',
+          kindLabel: 'آیه',
+          tab: 'آیۀ ۱ — مائده: ۸',
+          badge: 'آیۀ ۱ — مداخلۀ یکی از طلاب',
+          arabic: '﴿وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ﴾',
+          ref: 'سورۀ مائده، آیۀ ۸',
+          note: 'مداخلۀ یکی از طلاب؛ پاسخ استاد: «بله، آن آیه نسبت به کلّ عدل است.»'
+        },
+        {
+          id: 2,
+          kind: 'ayah',
+          kindLabel: 'آیه',
+          tab: 'آیۀ ۲ — نحل: ۱۰۵',
+          badge: 'آیۀ ۲ — دلیل عام حرمت کذب',
+          arabic: '﴿إِنَّمَا يَفْتَرِي الْكَذِبَ الَّذِينَ لَا يُؤْمِنُونَ بِآيَاتِ اللَّهِ﴾',
+          ref: 'سورۀ نحل، آیۀ ۱۰۵',
+          note: 'از ادلۀ عامۀ حرمت کذب است که نشان می‌دهد کذب مطلقاً با ایمان قابل جمع نیست.'
+        },
+        {
+          id: 3,
+          kind: 'ayah',
+          kindLabel: 'آیه',
+          tab: 'آیۀ ۳ — بقره: ۱۰',
+          badge: 'آیۀ ۳ — استحقاق عذاب',
+          arabic: '﴿وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ﴾',
+          ref: 'سورۀ بقره، آیۀ ۱۰',
+          note: 'کذب را به‌طور مطلق سبب استحقاق عذاب دردناک می‌داند.'
+        },
+        {
+          id: 4,
+          kind: 'ayah',
+          kindLabel: 'آیه',
+          tab: 'آیۀ ۴ — زمر: ۳',
+          badge: 'آیۀ ۴ — بررسی اشکال انصراف',
+          arabic: '﴿إِنَّ اللَّهَ لَا يَهْدِي مَنْ هُوَ كَاذِبٌ كَفَّارٌ﴾',
+          ref: 'سورۀ زمر، آیۀ ۳',
+          note: 'آیۀ شریفه در کنار سایر عمومات و روایات مورد استشهاد قرار گرفته است.',
+          hasInsiraf: true
+        },
+        {
+          id: 5,
+          kind: 'hadith',
+          kindLabel: 'روایت',
+          tab: 'روایت ۱ — امام باقر (ع)',
+          badge: 'روایت ۱ — صحیحۀ امام باقر (ع)',
+          arabic: '«إِنَّ اللَّهَ عَزَّ وَجَلَّ جَعَلَ لِلشَّرِّ أَقْفَالاً، وَجَعَلَ مَفَاتِيحَ الْأَقْفَالِ فِي الشَّرَابِ، وَالْكَذِبُ شَرٌّ مِنَ الشَّرَابِ»',
+          ref: 'وسائل الشیعة، ابواب احکام العشرة، باب ۱۳۸، حدیث ۲، جلد ۱۲، صفحۀ ۲۴۴ (نقل کلینی به سند صحیح)',
+          note: 'شر، قفل دارد و کلید آن شراب‌خواری است؛ ولی دروغ از شراب‌خواری هم بدتر است!',
+          hasLock: true
+        },
+        {
+          id: 6,
+          kind: 'hadith',
+          kindLabel: 'روایت',
+          tab: 'روایت ۲ — امیرالمؤمنین (ع)',
+          badge: 'روایت ۲ — صحیحۀ امیرالمؤمنین (ع)',
+          arabic: '«لَا يَجِدُ عَبْدٌ طَعْمَ الْإِيمَانِ حَتَّى يَتْرُكَ الْكَذِبَ هَزْلَهُ وَجِدَّهُ»',
+          ref: 'وسائل الشیعة، کتاب الحج، ابواب احکام العشرة، باب ۱۴۰، حدیث ۲',
+          note: 'کسی طعم ایمان را نمی‌چشد مگر آنکه به‌کلی از دروغ چه در شوخی و چه در جدّ دامن برچیند؛ ظهور روشن در حرمت مطلق کذب حتی در هزل.'
+        },
+        {
+          id: 7,
+          kind: 'hadith',
+          kindLabel: 'روایت',
+          tab: 'روایت ۳ — وصیت نبوی',
+          badge: 'روایت ۳ — وصیت نبوی به امیرالمؤمنین (ع)',
+          arabic: '«لَا يَخْرُجَنَّ مِنْ فِيكَ كَذِبَةٌ أَبَداً»',
+          ref: 'وسائل الشیعة، کتاب الجهاد، ابواب جهاد النفس، باب ۴، حدیث ۲',
+          note: 'وصیت خاص رسول خدا (ص) به امیرالمؤمنین (ع) دربارۀ پرهیز مطلق و همیشگی از دروغ.'
+        }
+      ];
+
+      function renderEvSec1() {
+        const tabsBox = $('#evTabsSec1');
+        const cardBox = $('#evCardSec1');
+        if (!tabsBox || !cardBox) return;
+
+        $$('[data-evfilter]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.evfilter === state.evFilter);
+        });
+
+        const filtered = evSec1.filter((item) => state.evFilter === 'all' || item.kind === state.evFilter);
+        if (state.evIdx1 >= filtered.length) state.evIdx1 = 0;
+        const cur = filtered[state.evIdx1];
+
+        tabsBox.innerHTML = filtered.map((item, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx1 ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx1 ? 'active' : '') + '" data-ev1="' + idx + '">' +
+            '<span class="ev-tab-kind">' + item.kindLabel + '</span>' +
+            '<span>' + item.tab + '</span>' +
+          '</button>'
+        ).join('');
+
+        let extraHtml = '';
+        if (cur.hasInsiraf) {
+          extraHtml = '<button type="button" id="insirafBtn" class="acc-btn" aria-expanded="false"><span>اشکال انصراف در آیۀ کاذب کفّار</span><span id="insirafSym" class="acc-sym">+</span></button>' +
+            '<div id="insirafBody" class="acc-body"><div class="acc-inner">عنوان «کاذب» بر کسی که یک یا دو بار دروغ می‌گوید مطلقاً صدق نمی‌کند و منصرف به <strong>کثیرالکذب</strong> است («کاذب کفّار»)، ولی آیات دیگر و روایات در دست است.</div></div>';
+        }
+        if (cur.hasLock) {
+          extraHtml = '<button type="button" id="lockBtn" class="acc-btn" aria-expanded="false"><span>مشاهدۀ تمثیل گرافیکی «قفل و کلید شر»</span><span id="lockSym" class="acc-sym">+</span></button>' +
+            '<div id="lockBody" class="acc-body"><div class="acc-inner" style="background:var(--soft-bg); border-color:var(--soft-border);">' +
+              '<div class="lock-flow" style="margin-top:0;">' +
+                '<div class="box-white" style="text-align:center;"><span class="badge">قفل شر</span><p>همۀ شرها قفل دارند</p></div>' +
+                '<div class="flow-arrow">←</div>' +
+                '<div class="box-warn" style="text-align:center;"><span class="badge badge-gold">کلید آن: شراب</span><p>گشایندۀ درِ همۀ شرها</p></div>' +
+                '<div class="flow-arrow">←</div>' +
+                '<div class="box-bad" style="text-align:center;"><span class="badge badge-bad">کذب: بدتر از شراب</span><p>شرّی بزرگ‌تر از شراب‌خواری!</p></div>' +
+              '</div>' +
+            '</div></div>';
+        }
+
+        cardBox.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top">' +
+                '<span class="badge badge-gold" style="margin:0;">' + cur.badge + '</span>' +
+                '<span class="badge" style="margin:0;">' + cur.kindLabel + '</span>' +
+              '</div>' +
+              '<div class="ev-arabic">' + cur.arabic + '</div>' +
+              '<div class="ev-meta"><span class="ref-tag">' + cur.ref + '</span></div>' +
+              '<p class="ev-note">' + cur.note + '</p>' +
+              extraHtml +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="evPrev1" class="btn btn-outline">→ قبلی</button>' +
+              '<span class="ev-counter">' + toFa(state.evIdx1 + 1) + ' از ' + toFa(filtered.length) + '</span>' +
+              '<button type="button" id="evNext1" class="btn btn-outline">بعدی ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabsBox.querySelectorAll('[data-ev1]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.evIdx1 = Number(b.dataset.ev1);
+            renderEvSec1();
+          });
+        });
+
+        $('#evPrev1')?.addEventListener('click', () => {
+          state.evIdx1 = (state.evIdx1 + filtered.length - 1) % filtered.length;
+          renderEvSec1();
+        });
+        $('#evNext1')?.addEventListener('click', () => {
+          state.evIdx1 = (state.evIdx1 + 1) % filtered.length;
+          renderEvSec1();
+        });
+
+        $('#insirafBtn')?.addEventListener('click', () => {
+          const body = $('#insirafBody');
+          const sym = $('#insirafSym');
+          const btn = $('#insirafBtn');
+          if (!body || !sym || !btn) return;
+          const open = body.classList.toggle('open');
+          sym.textContent = open ? '−' : '+';
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+
+        $('#lockBtn')?.addEventListener('click', () => {
+          const body = $('#lockBody');
+          const sym = $('#lockSym');
+          const btn = $('#lockBtn');
+          if (!body || !sym || !btn) return;
+          const open = body.classList.toggle('open');
+          sym.textContent = open ? '−' : '+';
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+
+      const evSec3 = [
+        {
+          kindLabel: 'قاعده',
+          tab: '۱. قاعدۀ «الْحَرْبُ خُدْعَةٌ»',
+          badge: 'استثنای دوم — قاعدۀ جنگی',
+          arabic: '«الْحَرْبُ خُدْعَةٌ»',
+          ref: 'قاعدۀ فقهی و روایی جواز نیرنگ در جنگ',
+          note: 'در حال جنگ با کافر حربی، از باب مقابله به مثل، نیرنگ و کذب نیرنگی در جنگ جایز است.'
+        },
+        {
+          kindLabel: 'آیه',
+          tab: '۲. آیۀ توبه: ۱۱۱',
+          badge: 'آیۀ توبه: ۱۱۱ — منطق قرآن در جنگ',
+          arabic: '﴿إِنَّ اللَّهَ اشْتَرَىٰ مِنَ الْمُؤْمِنِينَ أَنْفُسَهُمْ وَأَمْوَالَهُمْ بِأَنَّ لَهُمُ الْجَنَّةَ يُقَاتِلُونَ فِي سَبِيلِ اللَّهِ فَيَقْتُلُونَ وَيُقْتَلُونَ﴾',
+          ref: 'سورۀ توبه، آیۀ ۱۱۱',
+          note: 'فلسفۀ جنگ فقط شهید دادن نیست، بلکه هم کشتن دشمن و هم شهید شدن است.'
+        }
+      ];
+
+      function renderEvSec3() {
+        const tabsBox = $('#evTabsSec3');
+        const cardBox = $('#evCardSec3');
+        if (!tabsBox || !cardBox) return;
+        const cur = evSec3[state.evIdx3] || evSec3[0];
+        tabsBox.innerHTML = evSec3.map((item, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx3 ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx3 ? 'active' : '') + '" data-ev3="' + idx + '">' +
+            '<span class="ev-tab-kind">' + item.kindLabel + '</span>' +
+            '<span>' + item.tab + '</span>' +
+          '</button>'
+        ).join('');
+        cardBox.innerHTML =
+          '<div class="ev-card" style="min-height:240px;">' +
+            '<div class="ev-card-top"><span class="badge badge-gold" style="margin:0;">' + cur.badge + '</span><span class="badge" style="margin:0;">' + cur.kindLabel + '</span></div>' +
+            '<div class="ev-arabic">' + cur.arabic + '</div>' +
+            '<div class="ev-meta"><span class="ref-tag">' + cur.ref + '</span></div>' +
+            '<p class="ev-note">' + cur.note + '</p>' +
+          '</div>';
+        tabsBox.querySelectorAll('[data-ev3]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.evIdx3 = Number(b.dataset.ev3);
+            renderEvSec3();
+          });
+        });
+      }
+
+      /* ---------- مسیرسنج ۳ شرطی قاعدۀ الزام ---------- */
+      function renderIlzam() {
+        const out = $('#ilzamResult');
+        if (!out) return;
+        $$('[data-ilz]').forEach((b) => {
+          const [k, v] = b.dataset.ilz.split(':');
+          b.classList.toggle('active', state.ilzam[k] === v);
+        });
+
+        const { c1, c2, c3 } = state.ilzam;
+        let cls = 'box-bad';
+        let badge = 'عدم جریان قاعدۀ الزام — حرام';
+        let title = 'هجای کاذب جایز نیست';
+        let reason = '';
+
+        if (c3 === 'inherent') {
+          reason = 'احکام <strong>ذاتی</strong> (مانند زنا، شرب خمر، قمار و سرقت) فی‌نفسه حرام‌اند و قاعدۀ الزام و مقابله به مثل هرگز در آن‌ها جاری نمی‌شود.';
+        } else if (c1 === 'muslim') {
+          reason = 'این استثنا ناظر به <strong>غیرمسلم/کافر</strong> است؛ نسبت به مسلمان قاعدۀ الزام با این تقریب در هجای کاذب جاری نیست.';
+        } else if (c2 === 'no') {
+          reason = 'چون خودشان در قانون و باورشان کذب و هجای به کذب را مجاز نمی‌دانند، موضوع قاعدۀ «ألزموهم بما ألزموا به أنفسهم» محقق نمی‌شود.';
+        } else {
+          cls = 'box-ok';
+          badge = 'جریان قاعدۀ الزام — جایز (استثنا)';
+          title = 'هجای کاذب نسبت به این غیرمسلم جایز است';
+          reason = 'هر سه شرط محقق است: طرف مقابل غیرمسلم است، در باور و قانون خودش کذب و هجای به کذب را مجاز می‌داند و حکم از سنخ <strong>احکام احترامی</strong> است؛ پس قاعدۀ الزام بر دلیل اولی حکومت دارد.';
+        }
+
+        out.innerHTML =
+          '<div class="' + cls + '">' +
+            '<span class="badge ' + (cls === 'box-ok' ? 'badge-ok' : 'badge-bad') + '">' + badge + '</span>' +
+            '<h3>' + title + '</h3>' +
+            '<p>' + reason + '</p>' +
+          '</div>';
+      }
+
+      /* ---------- کلید مخاطب جنگ ---------- */
+      function renderAud() {
+        const panel = $('#audPanel');
+        if (!panel) return;
+        $$('[data-aud]').forEach((b) => b.classList.toggle('active', b.dataset.aud === state.aud));
+        if (state.aud === 'enemy') {
+          panel.innerHTML =
+            '<div class="box-ok">' +
+              '<span class="badge badge-ok">جواز خدعه و کذب نیرنگی</span>' +
+              '<h3>خطاب به دشمن و سیاست خارجی در حال جنگ</h3>' +
+              '<p>صداقت در جنگ اشتباه است؛ نباید صادقانه بگوییم ضعیفیم یا امکانات نداریم، بلکه باید با اسلوب جنگی بگوییم قوی هستیم، داریم، می‌زنیم و می‌کشیم.</p>' +
+            '</div>';
+        } else {
+          panel.innerHTML =
+            '<div class="box-warn">' +
+              '<span class="badge badge-gold">بحثی مستقل — حفظ اعتماد عمومی</span>' +
+              '<h3>سخن گفتن با مردم خودی</h3>' +
+              '<p>سخن گفتن با مردم خودمان بحث دیگری است که باید به‌گونه‌ای باشد که <strong>اعتماد مردم به نیروهای جنگی سلب نشود</strong>، و تشخیص موارد آن بر عهدۀ مدیران است.</p>' +
+            '</div>';
+        }
+      }
+
+      /* ---------- خط‌زمان ۴ گام بنی‌قریظه ---------- */
+      const timelineData = [
+        { n: 1, short: 'توطئۀ ابوسفیان و بنی‌قریظه', title: 'گام ۱: هماهنگی پنهانی ابوسفیان با یهود بنی‌قریظه', desc: 'ابوسفیان با یهود بنی‌قریظه (که نیروی جنگی خوبی داشتند) هماهنگ کرد تا هنگام نزدیک شدن لشکر قریش و مشرکین به مدینه، به مشرکین بپیوندند و ریشۀ مسلمین را برکنند.' },
+        { n: 2, short: 'خطبۀ نیرنگی پیامبر (ص)', title: 'گام ۲: خطبۀ هوشمندانه و دروغ جنگی رسول اکرم (ص)', desc: 'خبر به رسول خدا (ص) رسید. حضرت خطبه‌ای خواندند و فرمودند ما با بنی‌قریظه پیمان بسته‌ایم که هر وقت مشرکین نزدیک شدند به ما بپیوندند و کار مشرکین را بسازیم؛ درحالی‌که چنین پیمانی در کار نبود.' },
+        { n: 3, short: 'تردید و انصراف ابوسفیان', title: 'گام ۳: فروپاشی اعتماد دشمن و انصراف از حمله', desc: 'این خبر به ابوسفیان رسید و او گفت: ببینید بنی‌قریظه چقدر خبیث‌اند که از یک سو با ما قرارداد می‌بندند و از سوی دیگر با محمد! همین باعث شد از حمله به مدینه منصرف شوند.' },
+        { n: 4, short: 'خنثی‌سازی بنی‌قریظه', title: 'گام ۴: یکسره کردن کار بنی‌قریظه', desc: 'پس از انصراف مشرکین، رسول خدا (ص) رفتند و کار بنی‌قریظه را هم ساختند. این همان «دروغ جنگی» و مصداق بارز «الحرب خدعة» در سیرۀ نبوی است.' }
+      ];
+
+      function renderTimeline() {
+        const steps = $('#timelineSteps');
+        const panel = $('#timelinePanel');
+        if (!steps || !panel) return;
+        steps.innerHTML = timelineData.map((t, i) =>
+          '<button type="button" class="t-step ' + (i === state.timelineIdx ? 'active' : '') + '" data-tstep="' + i + '">' +
+            '<span class="t-num">' + toFa(t.n) + '</span>' +
+            '<span>' + t.short + '</span>' +
+          '</button>'
+        ).join('');
+        const cur = timelineData[state.timelineIdx];
+        panel.innerHTML = '<div class="box-white"><h3>' + cur.title + '</h3><p>' + cur.desc + '</p></div>';
+        steps.querySelectorAll('[data-tstep]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.timelineIdx = Number(b.dataset.tstep);
+            renderTimeline();
+          });
+        });
+      }
+
+      /* ---------- مقایسه‌گر شورای نگهبان ---------- */
+      function renderGC() {
+        const panel = $('#gcPanel');
+        if (!panel) return;
+        $$('[data-gc]').forEach((b) => b.classList.toggle('active', b.dataset.gc === state.gcMode));
+        if (state.gcMode === 'mistake') {
+          panel.innerHTML =
+            '<div class="box-ok">' +
+              '<span class="badge badge-ok">نقش صحیح و قانونی شورای نگهبان</span>' +
+              '<h3>اشتباه غیرعمدی و اعتقاد به شرعی بودن قانون</h3>' +
+              '<p>نقش شورای نگهبان برای مواردی است که نمایندگان در نتیجۀ <strong>اشتباه</strong> گمان می‌کنند قانونی شرعی است و بعد معلوم می‌شود خلاف شرع بوده است.</p>' +
+            '</div>';
+        } else {
+          panel.innerHTML =
+            '<div class="box-bad">' +
+              '<span class="badge badge-bad">بسیار زشت و حرام</span>' +
+              '<h3>تصویب عمدی قانون خلاف شرع به اتکای ردّ شورا</h3>' +
+              '<p>بسیار زشت است که از میان مثلاً ۱۰ قانون مجلس (به‌طور حدسی) ۵ مورد به دلیل مخالفت با شرع رد شود. اینکه نمایندگان خودشان بدانند قانونی شرعی نیست و بگویند «تصویب می‌کنیم تا شورای نگهبان رد کند»، <strong>خود این کار حرام است</strong>.</p>' +
+            '</div>';
+        }
+      }
+
+      /* ---------- آزمایشگاه ۸ سناریویی ---------- */
+      const scenarios = [
+        { q: '۱. هجای کاذب یک فرد غیرمؤمنِ مسلمان در فضای مجازی (بدون شرایط جنگ یا الزام).', ans: 'haram', basis: 'عمومات حرمت کذب (نحل/۱۰۵، بقره/۱۰ و روایات صحیح)', exp: 'هجای به کذب — ولو نسبت به غیرمؤمن — به استناد عمومات حرمت کذب حرام است.' },
+        { q: '۲. هجای کاذب نسبت به کافری که کشور و قانون او کذب و هجای کاذب را مجاز می‌داند.', ans: 'jayez', basis: 'قاعدۀ الزام («ألزموهم بما ألزموا به أنفسهم»)', exp: 'چون حکم احترامی است و طرف مقابل خودش آن را مجاز می‌داند، قاعدۀ الزام بر دلیل اولی حکومت دارد.' },
+        { q: '۳. ارتکاب زنا یا سرقت به تلافی عمل مشابه کافران (مقابله به مثل در محرمات ذاتی).', ans: 'haram', basis: 'عدم جریان قاعدۀ الزام در احکام ذاتی', exp: 'زنا، شرب خمر، قمار و سرقت احکام ذاتی‌اند و قاعدۀ الزام هرگز در آن‌ها جاری نمی‌شود.' },
+        { q: '۴. دروغ نیرنگی به دشمن حربی دربارۀ مقدار نیرو یا نفوذ به پشت جبهه.', ans: 'jayez', basis: 'قاعدۀ «الحرب خدعة» و سیرۀ نبوی در بنی‌قریظه', exp: 'در حال جنگ با کافر حربی، خدعه و کذب نیرنگی جایز است.' },
+        { q: '۵. گفتن دروغ به شوخی (هزل) دربارۀ یک فرد غیرمؤمن.', ans: 'haram', basis: 'صحیحۀ امیرالمؤمنین (ع) (وسائل، کتاب الحج، ب ۱۴۰، ح ۲)', exp: 'طبق روایت «حتى يترك الكذب هزله وجدّه»، حتی دروغ به شوخی نیز حرام است.' },
+        { q: '۶. اعلام صادقانۀ ضعف و نبود امکانات دفاعی خطاب به دشمن در شرایط جنگ.', ans: 'haram', basis: 'منطق جنگی «الحرب خدعة» (صداقت در جنگ اشتباه است)', exp: 'به فرمودۀ استاد، صداقت با دشمن در جنگ اشتباه است و باید اسلوب جنگی به کار برده شود.' },
+        { q: '۷. تصویب عمدی یک قانون خلاف شرع در مجلس با این توجیه که شورای نگهبان رد می‌کند.', ans: 'haram', basis: 'تعمیم «الفقه ثمّ المتجر» و حرمت تشریع خلاف شرع', exp: 'تصویب عمدی حکم خلاف شرع به اتکای ردّ شورای نگهبان، خود حرام است.' },
+        { q: '۸. بیان خبر فریبنده خطاب به ابوسفیان در ماجرای بنی‌قریظه برای شکستن اتحاد دشمن.', ans: 'jayez', basis: 'سیرۀ رسول خدا (ص) و قاعدۀ «الحرب خدعة»', exp: 'این اقدام مصداق بارز دروغ جنگی مشروع برای دفع خطر از مدینه بود.' }
+      ];
+
+      function renderScenarios() {
+        const grid = $('#scGrid');
+        const scoreEl = $('#scScore');
+        if (!grid || !scoreEl) return;
+        scoreEl.textContent = 'امتیاز: ' + toFa(state.scScore) + ' از ۸';
+        grid.innerHTML = scenarios.map((sc, i) => {
+          const picked = state.scAnswered[i];
+          const isDone = Boolean(picked);
+          const isRight = picked === sc.ans;
+          return '<div class="box-soft">' +
+            '<div style="font-weight:800; color:var(--ink-title); margin-bottom:10px;">' + sc.q + '</div>' +
+            '<div style="display:flex; gap:8px; margin-bottom:8px;">' +
+              '<button type="button" class="btn ' + (isDone && sc.ans === 'haram' ? 'btn-primary' : 'btn-outline') + '" style="flex:1;" ' + (isDone ? 'disabled' : '') + ' data-sc="' + i + ':haram">حرام</button>' +
+              '<button type="button" class="btn ' + (isDone && sc.ans === 'jayez' ? 'btn-primary' : 'btn-outline') + '" style="flex:1;" ' + (isDone ? 'disabled' : '') + ' data-sc="' + i + ':jayez">جایز (استثنا)</button>' +
+            '</div>' +
+            (isDone
+              ? '<div class="' + (isRight ? 'box-ok' : 'box-bad') + '" style="padding:10px 12px; font-size:0.83rem;">' +
+                  '<strong>' + (isRight ? 'صحیح!' : 'نادرست.') + '</strong> ' + sc.exp +
+                  '<div style="margin-top:4px; font-size:0.78rem;"><strong>مستند:</strong> ' + sc.basis + '</div>' +
+                '</div>'
+              : '') +
+          '</div>';
+        }).join('');
+
+        grid.querySelectorAll('[data-sc]').forEach((b) => {
+          b.addEventListener('click', () => {
+            const [idxStr, choice] = b.dataset.sc.split(':');
+            const idx = Number(idxStr);
+            if (state.scAnswered[idx]) return;
+            state.scAnswered[idx] = choice;
+            if (choice === scenarios[idx].ans) state.scScore++;
+            renderScenarios();
+          });
+        });
+      }
+
+      /* ---------- واژه‌نامۀ ۱۴ مدخلی ---------- */
+      const glossary = [
+        { term: 'هجای صادق', cat: 'اصطلاح فقهی', def: 'عیب‌جویی با شعر یا بیان نثری مؤثر از عیب‌هایی که واقعاً در طرف مقابل هست (موضوع جلسۀ بعد).' },
+        { term: 'هجای کاذب', cat: 'اصطلاح فقهی', def: 'نسبت دادن عیب‌هایی به طرف مقابل با شعر یا نثر مؤثر که در او وجود ندارد؛ مطلقاً حرام است مگر با استثنا.' },
+        { term: 'مؤمن', cat: 'اصطلاح فقهی', def: 'معتقد به همۀ ارکان ایمان (از جمله دوازده امام صلوات‌الله تعالی علیهم) که متجاهر به فسق نباشد.' },
+        { term: 'فاسق متجاهر', cat: 'اصطلاح فقهی', def: 'مسلمانی که آشکارا گناه می‌کند؛ عنوان «مؤمن» بر او صدق نمی‌کند.' },
+        { term: 'اشکال انصراف (کاذب کفّار)', cat: 'مفهوم قرآنی', def: 'احتمال انصراف واژۀ «کاذب» در سورۀ زمر: ۳ به کثیرالکذب، نه کسی که یک یا دو بار دروغ می‌گوید.' },
+        { term: 'کذب در جدّ و هزل', cat: 'اصطلاح فقهی', def: 'ترک دروغ هم در سخن جدی و هم در شوخی؛ شرط چشیدن طعم ایمان در صحیحۀ امیرالمؤمنین (ع).' },
+        { term: 'قاعدۀ الزام', cat: 'قاعده', def: '«أَلْزِمُوهُمْ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ»؛ حاکم بر ادلۀ اولیۀ احکام در محدودۀ احکام احترامی.' },
+        { term: 'حکومت (قاعدۀ الزام)', cat: 'اصطلاح فقهی', def: 'نحوه ورود قاعدۀ الزام بر ادلۀ اولیۀ احکام و برداشتن حرمت اولی در حوزۀ حقوق و احترام.' },
+        { term: 'احکام احترامی', cat: 'اصطلاح فقهی', def: 'احکامی که برای حفظ حرمت و حریم طرف مقابل تشریع شده‌اند و مشمول قاعدۀ الزام می‌شوند.' },
+        { term: 'احکام ذاتی', cat: 'اصطلاح فقهی', def: 'احکامی که حرمتشان فی‌نفسه ثابت است (زنا، شرب خمر، قمار، سرقت) و مشمول قاعدۀ الزام نیستند.' },
+        { term: 'الحرب خدعة', cat: 'قاعده', def: 'قاعدۀ جواز نیرنگ و کذب حربی در تقابل با دشمن جنگی از باب مقابله به مثل.' },
+        { term: 'بنی‌قریظه و ابوسفیان', cat: 'موضوع جنگ و سیاست', def: 'نمونۀ عملی دروغ جنگی در سیرۀ پیامبر (ص) برای ایجاد تردید میان مشرکین و هم‌پیمانشان.' },
+        { term: 'جرثومۀ مضر', cat: 'موضوع جنگ و سیاست', def: 'تعبیر استاد در نقد شعار روشنفکرانۀ «ما آدم‌کش نیستیم» دربارۀ سرباز دشمنی که برای کشتن بشر آمده است.' },
+        { term: 'الفقه ثمّ المتجر', cat: 'قاعده', def: 'تعمیم یادگیری فقه پیش از ورود به هر مسئولیت (نظامی، امنیتی، سیاسی و قانون‌گذاری در مجلس).' }
+      ];
+
+      function renderGlossary() {
+        const grid = $('#glossGrid');
+        if (!grid) return;
+        $$('[data-gcat]').forEach((b) => b.classList.toggle('active', b.dataset.gcat === state.glossCat));
+        const q = state.glossQuery.trim().toLowerCase();
+        const filtered = glossary.filter((g) => {
+          const catOk = state.glossCat === 'all' || g.cat === state.glossCat;
+          const qOk = !q || g.term.toLowerCase().includes(q) || g.def.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+        if (!filtered.length) {
+          grid.innerHTML = '<div class="box-soft muted" style="grid-column:1 / -1; text-align:center;">مدخلی مطابق جستجوی شما یافت نشد.</div>';
+          return;
+        }
+        grid.innerHTML = filtered.map((g) =>
+          '<div class="gloss-item">' +
+            '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">' +
+              '<strong style="color:var(--heading);">' + g.term + '</strong>' +
+              '<span class="badge" style="margin:0;">' + g.cat + '</span>' +
+            '</div>' +
+            '<p class="muted" style="font-size:0.84rem;">' + g.def + '</p>' +
+          '</div>'
+        ).join('');
+      }
+
+      /* ---------- آزمونک ۸ پرسشی ---------- */
+      const quizData = [
+        { q: '۱. معیار صدق عنوان «مؤمن» در بحث فقه بیان هجائی چیست؟', opts: ['صرف گفتن شهادتین', 'اعتقاد به همۀ ارکان ایمان (از جمله دوازده امام ع) و عدم تجاهر به فسق', 'عدم ارتکاب گناه صغیره', 'تنها سکونت در جامعۀ اسلامی'], c: 1, exp: 'عنوان مؤمن بر فاسق متجاهر به فسق (ولو مسلم باشد) و منکر برخی اصول ایمان صدق نمی‌کند.' },
+        { q: '۲. چه اشکالی ممکن است بر استدلال به آیۀ «إِنَّ اللَّهَ لَا يَهْدِي مَنْ هُوَ كَاذِبٌ كَفَّارٌ» (زمر: ۳) وارد شود؟', opts: ['نسخ آیه توسط سورۀ توبه', 'انصراف عنوان «کاذب» به کثیرالکذب، نه کسی که یک یا دو بار دروغ گفته است', 'ضعف سند آیه', 'اختصاص آیه به کافر حربی'], c: 1, exp: 'عنوان کاذب منصرف به کسی است که کارش کذب است («کاذب کفّار»)، ولی آیات و روایات دیگر در دست است.' },
+        { q: '۳. در صحیحۀ امام باقر (ع) در وسائل الشیعة، باب ۱۳۸، حدیث ۲، «دروغ» با چه چیزی مقایسه شده است؟', opts: ['با غیبت و بهتان', 'با کلید قفل شرها (شراب‌خواری) و بدتر از شراب دانسته شده است', 'با کم‌فروشی', 'با ربا'], c: 1, exp: '«جَعَلَ لِلشَّرِّ أَقْفَالاً وَجَعَلَ مَفَاتِيحَ الْأَقْفَالِ فِي الشَّرَابِ وَالْكَذِبُ شَرٌّ مِنَ الشَّرَابِ».' },
+        { q: '۴. نسبت اصولی قاعدۀ الزام («ألزموهم بما ألزموا به أنفسهم») با ادلۀ اولیۀ احکام چیست؟', opts: ['تخصیص', 'تخصص', 'حکومت بر ادلۀ احکام در حوزۀ احکام احترامی', 'نسخ'], c: 2, exp: 'قاعدۀ الزام حاکم بر ادلۀ احکام است و حرمت اولی را صرفاً در احکام احترامی برمی‌دارد.' },
+        { q: '۵. کدام دسته از احکام مشمول قاعدۀ الزام و مقابله به مثل نمی‌شوند؟', opts: ['احکام احترامی', 'احکام ذاتی مانند زنا، شرب خمر، قمار و سرقت', 'حقوق مالی کفار', 'هجای کاذب کافر قائل به جواز آن'], c: 1, exp: 'احکام ذاتی فی‌نفسه حرام‌اند و قاعدۀ الزام در آن‌ها جاری نیست.' },
+        { q: '۶. در ماجرای بنی‌قریظه و ابوسفیان، نتیجۀ خطبۀ فریبندۀ پیامبر (ص) چه شد؟', opts: ['جنگ فوری قریش با مدینه', 'انصراف ابوسفیان از حمله به مدینه و خنثی‌سازی بنی‌قریظه', 'عقد پیمان جدید با ابوسفیان', 'عقب‌نشینی مسلمین'], c: 1, exp: 'ابوسفیان گمان کرد بنی‌قریظه با پیامبر هم پیمان بسته‌اند؛ لذا منصرف شد.' },
+        { q: '۷. سخن گفتن با مردم خودی در شرایط جنگی چه ضابطه‌ای دارد؟', opts: ['همان حکم کذب با دشمن را دارد', 'بحثی مستقل است و باید به‌گونه‌ای باشد که اعتماد مردم به نیروهای جنگی سلب نشود', 'نیازی به مدیریت ندارد', 'همواره ممنوع است'], c: 1, exp: 'باید اعتماد مردم به نیروهای جنگی حفظ شود و تشخیص موارد بر عهدۀ مدیران است.' },
+        { q: '۸. حکم تصویب عمدی قانون خلاف شرع در مجلس با اتکای به اینکه شورای نگهبان آن را رد می‌کند چیست؟', opts: ['جایز است', 'مکروه است', 'بسیار زشت و خود این کار حرام است', 'تنها وظیفۀ شورای نگهبان را سنگین می‌کند'], c: 2, exp: 'نقش شورای نگهبان برای موارد اشتباه غیرعمدی است؛ تصویب عمدی خلاف شرع حرام است.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#qGrid');
+        const scoreEl = $('#qScore');
+        const sumEl = $('#qSummary');
+        if (!grid || !scoreEl || !sumEl) return;
+        scoreEl.textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+
+        grid.innerHTML = quizData.map((item, idx) => {
+          const picked = state.qAnswered[idx];
+          const done = picked !== undefined;
+          const isRight = done && picked === item.c;
+          return '<div class="box-soft">' +
+            '<div style="font-weight:800; color:var(--ink-title); margin-bottom:10px;">' + item.q + '</div>' +
+            '<div style="display:flex; flex-direction:column; gap:7px;">' +
+              item.opts.map((opt, oIdx) => {
+                let cls = 'opt-btn';
+                if (done) {
+                  if (oIdx === item.c) cls += ' correct';
+                  else if (oIdx === picked) cls += ' wrong';
+                }
+                return '<button type="button" class="' + cls + '" ' + (done ? 'disabled' : '') + ' data-q="' + idx + ':' + oIdx + '">' + opt + '</button>';
+              }).join('') +
+            '</div>' +
+            (done
+              ? '<div class="' + (isRight ? 'box-ok' : 'box-bad') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (isRight ? 'صحیح!' : 'نادرست.') + '</strong> ' + item.exp + '</div>'
+              : '') +
+          '</div>';
+        }).join('');
+
+        grid.querySelectorAll('[data-q]').forEach((b) => {
+          b.addEventListener('click', () => {
+            const [qi, oi] = b.dataset.q.split(':').map(Number);
+            if (state.qAnswered[qi] !== undefined) return;
+            state.qAnswered[qi] = oi;
+            if (oi === quizData[qi].c) state.qScore++;
+            renderQuiz();
+          });
+        });
+
+        const totalAnswered = Object.keys(state.qAnswered).length;
+        if (totalAnswered === quizData.length) {
+          const msg = state.qScore >= 7 ? 'عالی! تسلط کامل بر تمامی مباحث جلسه دارید.' : (state.qScore >= 5 ? 'خوب! مرور بخش‌های توضیحی تسلط شما را کامل‌تر می‌کند.' : 'پیشنهاد می‌شود بخش‌های اصلی جلسه را دوباره مرور نمایید.');
+          sumEl.innerHTML = '<strong>کارنامۀ نهایی:</strong> امتیاز شما <strong>' + toFa(state.qScore) + ' از ۸</strong> — ' + msg;
+          sumEl.classList.remove('hidden');
+        } else {
+          sumEl.classList.add('hidden');
+        }
+      }
+
+      /* ---------- استودیوی ۷ اسلایده (Canvas 2D + QR Code اختیاری) ---------- */
+      const slides = [
+        { b: 'اسلاید ۱ — کاور', t: 'درس خارج فقه فرهنگ — جلسه ۰۹', pts: ['استاد: آیت‌الله اراکی (دامت برکاته)', 'تاریخ: ۲۶ - ۰۹ - ۱۴۰۵', 'حرمت هجای کاذب غیرمؤمن و دو استثنای قاعدۀ الزام و الحرب خدعة'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' },
+        { b: 'اسلاید ۲ — ادلۀ حرمت کذب', t: 'حرمت هجای کاذب و معیار مؤمن', pts: ['عمومات قرآنی: مائده/۸، نحل/۱۰۵، بقره/۱۰ و زمر/۳ (اشکال انصراف).', 'مؤمن: معتقد به همۀ ارکان ایمان (از جمله دوازده امام ع) و غیرمتجاهر به فسق.', 'روایات: وسائل الشیعة، ب ۱۳۸ ح ۲ | ب ۱۴۰ ح ۲ | جهاد النفس ب ۴ ح ۲.'], q: '«وَالْكَذِبُ شَرٌّ مِنَ الشَّرَابِ»' },
+        { b: 'اسلاید ۳ — قاعدۀ الزام', t: 'تفکیک احکام احترامی از ذاتی', pts: ['قاعدۀ «ألزموهم بما ألزموا به أنفسهم» حاکم بر ادلۀ اولیۀ احکام است.', 'احکام احترامی: مشمول قاعدۀ الزام در فرض جواز کذب نزد خود کفار.', 'احکام ذاتی: زنا، شراب، قمار و سرقت — قاعدۀ الزام هرگز جاری نیست.'], q: '«أَلْزِمُوهُمْ بِمَا أَلْزَمُوا بِهِ أَنْفُسَهُمْ»' },
+        { b: 'اسلاید ۴ — الحرب خدعة', t: 'کذب نیرنگی در جنگ و سیرۀ بنی‌قریظه', pts: ['جواز نیرنگ جنگی: مقدار نیرو، حمله از سمت چپ، نفوذ به پشت سر دشمن.', 'سیرۀ نبوی: اعلام پیمان فرضی با بنی‌قریظه و انصراف ابوسفیان از حمله.', 'تفکیک مخاطب: در سخن با مردم خودی باید اعتماد عمومی حفظ شود.'], q: '«الْحَرْبُ خُدْعَةٌ»' },
+        { b: 'اسلاید ۵ — منطق قرآنی جنگ', t: 'نقد رویکردهای روشنفکرانه و حقوق بشر دوگانه', pts: ['عین‌الاسد و ناو آمریکایی: خطای شعار «ما آدم‌کش نیستیم» در جنگ.', 'سرباز دشمن مانند جرثومه و میکروب قاتل بشر است.', 'دانشگاه و استاندارد دوگانۀ حقوق بشر که صرفاً علیه ما به کار می‌رود.'], q: '﴿يُقَاتِلُونَ فِي سَبِيلِ اللَّهِ فَيَقْتُلُونَ وَيُقْتَلُونَ﴾ (توبه: ۱۱۱)' },
+        { b: 'اسلاید ۶ — فقه مسئولیت', t: 'تعمیم قاعدۀ «الفقه ثمّ المتجر»', pts: ['هرکس مسئولیتی می‌گیرد باید یک دورۀ فقه آن مسئولیت را بیاموزد.', 'عرصۀ نظامی: اول فقه، بعد نظامی | امنیت: اول فقه امنیت | مجلس: تجارت، امنیت و سیاست.', 'تصویب عمدی قانون خلاف شرع به اتکای ردّ شورای نگهبان حرام است.'], q: '«الْفِقْهُ ثُمَّ الْمَتْجَرُ»' },
+        { b: 'اسلاید ۷ — جمع‌بندی', t: 'خلاصۀ نهایی جلسۀ ۰۹', pts: ['۱. هجای کاذب غیرمؤمن حرام است مگر با قاعدۀ الزام یا خدعۀ جنگی.', '۲. تفکیک دقیق احکام احترامی از ذاتی و دشمن حربی از مردم خودی.', '۳. بحث بعدی: «هجای صادق غیرمؤمن».'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList');
+        if (!box) return;
+        box.innerHTML = slides.map((s, i) =>
+          '<button type="button" class="slide-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>'
+        ).join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.slideIdx = Number(b.dataset.sl);
+            renderSlideList();
+            drawCurrentSlide();
+          });
+        });
+      }
+
+      function drawSlide(idx) {
+        const canvas = $('#slideCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const W = 1080;
+        const H = state.studioRatio === '4:5' ? 1350 : 1920;
+        canvas.width = W;
+        canvas.height = H;
+
+        const st = getComputedStyle(document.documentElement);
+        const dark1 = st.getPropertyValue('--hero-1').trim() || '#0c2f5c';
+        const dark2 = st.getPropertyValue('--hero-2').trim() || '#134a8a';
+        const gold = st.getPropertyValue('--gold').trim() || '#c9962c';
+        const soft = st.getPropertyValue('--soft-bg').trim() || '#eff6ff';
+        const heading = st.getPropertyValue('--heading').trim() || '#0f3d75';
+        const ui = '"Vazirmatn", "Segoe UI", Tahoma, Arial, sans-serif';
+        const ar = '"Amiri", "Traditional Arabic", "Geeza Pro", serif';
+        const sl = slides[idx];
+
+        const grad = ctx.createLinearGradient(0, 0, W, H);
+        grad.addColorStop(0, dark1);
+        grad.addColorStop(1, dark2);
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 6;
+        rr(ctx, 28, 28, W - 56, H - 56, 30);
+        ctx.stroke();
+
+        const pad = 74;
+        ctx.direction = 'rtl';
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = '800 25px ' + ui;
+        ctx.textAlign = 'right';
+        ctx.fillText(sl.b, W - pad, 96);
+
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText(toFa(idx + 1) + ' / ۷', pad, 96);
+
+        ctx.fillStyle = '#fffbeb';
+        rr(ctx, pad, 120, W - pad * 2, 50, 12);
+        ctx.fill();
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '800 22px ' + ui;
+        ctx.textAlign = 'center';
+        ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 153);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '900 ' + (state.studioRatio === '4:5' ? 42 : 48) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 238, W - pad * 2, state.studioRatio === '4:5' ? 62 : 72) + 18;
+
+        const ptSize = state.studioRatio === '4:5' ? 28 : 33;
+        const ptLH = state.studioRatio === '4:5' ? 46 : 54;
+        sl.pts.forEach((pt) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const words = pt.split(' ');
+          let line = '';
+          let lines = 1;
+          words.forEach((w) => {
+            const test = line ? line + ' ' + w : w;
+            if (ctx.measureText(test).width > W - pad * 2 - 70 && line) {
+              lines++;
+              line = w;
+            } else {
+              line = test;
+            }
+          });
+          const boxH = lines * ptLH + 34;
+
+          ctx.fillStyle = '#ffffff';
+          rr(ctx, pad, y, W - pad * 2, boxH, 16);
+          ctx.fill();
+          ctx.strokeStyle = gold;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.fillStyle = dark1;
+          ctx.beginPath();
+          ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#0f172a';
+          wrapRTL(ctx, pt, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.studioRatio === '4:5' ? 20 : 28);
+        });
+
+        const hasQR = Boolean(state.qrImg);
+        const qY = H - 280;
+        const qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2);
+        const qX = hasQR ? (pad + 156) : pad;
+
+        ctx.fillStyle = soft;
+        rr(ctx, qX, qY, qW, 118, 16);
+        ctx.fill();
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = heading;
+        ctx.font = '700 28px ' + ar;
+        ctx.textAlign = 'center';
+        wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 44);
+
+        if (hasQR) {
+          ctx.fillStyle = '#ffffff';
+          rr(ctx, pad, qY - 10, 138, 138, 14);
+          ctx.fill();
+          ctx.strokeStyle = gold;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          ctx.drawImage(state.qrImg, pad + 8, qY - 2, 122, 122);
+        }
+
+        ctx.strokeStyle = 'rgba(253,230,138,0.5)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(pad, H - 114);
+        ctx.lineTo(W - pad, H - 114);
+        ctx.stroke();
+
+        // تاریخ RTL در سمت راست فوتر اسلاید
+        ctx.fillStyle = '#fde68a';
+        ctx.font = '800 21px ' + ui;
+        drawShamsiDateRTL(ctx, '۲۶', '۰۹', '۱۴۰۵', W - pad, H - 70);
+
+        // آرم دقیق ایتا قبل از @doros_araki در سمت چپ فوتر اسلاید
+        const iconSize = 28;
+        const handleText = '@doros_araki';
+        ctx.font = '800 22px ' + ui;
+        const handleW = ctx.measureText(handleText).width;
+        drawEitaaBadgeCanvas(ctx, pad + handleW + 10, H - 90, iconSize);
+        ctx.save();
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#fde68a';
+        ctx.fillText(handleText, pad, H - 70);
+        ctx.restore();
+      }
+
+      function drawCurrentSlide() {
+        drawSlide(state.slideIdx);
+      }
+
+      function downloadCurrent() {
+        drawSlide(state.slideIdx);
+        const canvas = $('#slideCanvas');
+        if (!canvas) return;
+        const a = document.createElement('a');
+        a.download = 'fiqh-farhang-s09-slide-0' + (state.slideIdx + 1) + '-' + state.studioRatio.replace(':', 'x') + '.png';
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+        toast('اسلاید ' + toFa(state.slideIdx + 1) + ' دانلود شد.');
+      }
+
+      function downloadAll() {
+        slides.forEach((s, i) => {
+          setTimeout(() => {
+            drawSlide(i);
+            const canvas = $('#slideCanvas');
+            if (!canvas) return;
+            const a = document.createElement('a');
+            a.download = 'fiqh-farhang-s09-slide-0' + (i + 1) + '-' + state.studioRatio.replace(':', 'x') + '.png';
+            a.href = canvas.toDataURL('image/png');
+            a.click();
+            if (i === slides.length - 1) setTimeout(drawCurrentSlide, 260);
+          }, i * 380);
+        });
+        toast('در حال دانلود یک‌به‌یک هر ۷ اسلاید...');
+      }
+
+      const captionText = [
+        'درس خارج فقه فرهنگ آیت‌الله اراکی (دامت برکاته) — جلسه ۰۹',
+        'تاریخ: ۲۶ - ۰۹ - ۱۴۰۵',
+        'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+        '',
+        'موضوع: حرمت هجای کاذب غیرمؤمن و دو استثنای «قاعدۀ الزام» و «الحرب خدعة»',
+        '• ادلۀ قرآنی: مائده/۸، نحل/۱۰۵، بقره/۱۰، زمر/۳ (اشکال انصراف به کثیرالکذب) و توبه/۱۱۱',
+        '• ادلۀ روایی: وسائل الشیعة، ابواب احکام العشرة، ب ۱۳۸، ح ۲، ج ۱۲، ص ۲۴۴ | کتاب الحج، ب ۱۴۰، ح ۲ | کتاب الجهاد، ب ۴، ح ۲',
+        '• استثنای اول: حکومت قاعدۀ الزام بر احکام احترامی (نه احکام ذاتی مانند زنا، شراب، قمار و سرقت)',
+        '• استثنای دوم: «الحرب خدعة»، سیرۀ بنی‌قریظه و نقد منطق غیرفقهی در جنگ',
+        '• فقه مسئولیت: تعمیم «الفقه ثمّ المتجر» و حرمت تصویب عمدی قانون خلاف شرع به اتکای شورای نگهبان',
+        '',
+        'کانال رسمی ایتا: \u200E@doros_araki\u200E',
+        'تهیه و تنظیم: حجت‌الاسلام قادر بریسم'
+      ].join('\n');
+
+      /* ---------- راه‌اندازی و اتصال امن رویدادها ---------- */
+      function init() {
+        try {
+          applyTheme(safeGet('ff09_theme', 'azure'));
+          applyFont(parseFloat(safeGet('ff09_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => {
+            b.addEventListener('click', () => applyTheme(b.dataset.themeBtn));
+          });
+
+          $('#fontDec')?.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          $('#fontReset')?.addEventListener('click', () => applyFont(1));
+          $('#fontInc')?.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+
+          $('#focusToggle')?.addEventListener('click', () => {
+            state.focusMode = !state.focusMode;
+            const btn = $('#focusToggle');
+            if (btn) {
+              btn.classList.toggle('active', state.focusMode);
+              btn.textContent = state.focusMode ? 'نمایش پیوستۀ همه' : 'حالت تمرکز';
+            }
+            applyFocusView('sec1');
+          });
+
+          setupScrollSpy();
+
+          // نمایشگاه آیات و روایات بخش ۱ و ۳
+          renderEvSec1();
+          $$('[data-evfilter]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.evFilter = b.dataset.evfilter;
+              state.evIdx1 = 0;
+              renderEvSec1();
+            });
+          });
+          $('#evGallerySec1')?.addEventListener('keydown', (e) => {
+            const filtered = evSec1.filter((item) => state.evFilter === 'all' || item.kind === state.evFilter);
+            if (!filtered.length) return;
+            if (e.key === 'ArrowLeft') {
+              state.evIdx1 = (state.evIdx1 + 1) % filtered.length;
+              renderEvSec1();
+            } else if (e.key === 'ArrowRight') {
+              state.evIdx1 = (state.evIdx1 + filtered.length - 1) % filtered.length;
+              renderEvSec1();
+            }
+          });
+          renderEvSec3();
+
+          // مسیرسنج قاعدۀ الزام
+          $$('[data-ilz]').forEach((b) => {
+            b.addEventListener('click', () => {
+              const [k, v] = b.dataset.ilz.split(':');
+              state.ilzam[k] = v;
+              renderIlzam();
+            });
+          });
+          renderIlzam();
+
+          // کلید مخاطب جنگ
+          $$('[data-aud]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.aud = b.dataset.aud;
+              renderAud();
+            });
+          });
+          renderAud();
+
+          // خط‌زمان بنی‌قریظه
+          renderTimeline();
+
+          // مقایسه‌گر شورای نگهبان
+          $$('[data-gc]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.gcMode = b.dataset.gc;
+              renderGC();
+            });
+          });
+          renderGC();
+
+          // آزمایشگاه ۸ سناریویی
+          renderScenarios();
+          $('#scReset')?.addEventListener('click', () => {
+            state.scAnswered = {};
+            state.scScore = 0;
+            renderScenarios();
+            toast('آزمایشگاه سناریوها بازنشانی شد.');
+          });
+
+          // واژه‌نامه
+          $('#glossSearch')?.addEventListener('input', (e) => {
+            state.glossQuery = e.target.value;
+            renderGlossary();
+          });
+          $$('[data-gcat]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.glossCat = b.dataset.gcat;
+              renderGlossary();
+            });
+          });
+          renderGlossary();
+
+          // آزمونک
+          renderQuiz();
+          $('#qReset')?.addEventListener('click', () => {
+            state.qAnswered = {};
+            state.qScore = 0;
+            renderQuiz();
+            toast('آزمونک بازنشانی شد.');
+          });
+
+          // استودیو
+          const capArea = $('#captionArea');
+          if (capArea) capArea.value = captionText;
+
+          $('#openStudioBtn')?.addEventListener('click', () => {
+            state.studioOpen = true;
+            $('#studioModal')?.classList.remove('hidden');
+            renderSlideList();
+            drawCurrentSlide();
+          });
+          $('#closeStudioBtn')?.addEventListener('click', () => {
+            state.studioOpen = false;
+            $('#studioModal')?.classList.add('hidden');
+          });
+          $('#studioModal')?.addEventListener('click', (e) => {
+            if (e.target && e.target.id === 'studioModal') {
+              state.studioOpen = false;
+              $('#studioModal')?.classList.add('hidden');
+            }
+          });
+
+          $('#studioRatio45')?.addEventListener('click', () => {
+            state.studioRatio = '4:5';
+            const b45 = $('#studioRatio45');
+            const b916 = $('#studioRatio916');
+            if (b45) b45.className = 'btn btn-primary';
+            if (b916) b916.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#studioRatio916')?.addEventListener('click', () => {
+            state.studioRatio = '9:16';
+            const b45 = $('#studioRatio45');
+            const b916 = $('#studioRatio916');
+            if (b916) b916.className = 'btn btn-primary';
+            if (b45) b45.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+
+          $('#qrInput')?.addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              const img = new Image();
+              img.onload = () => {
+                state.qrImg = img;
+                const st = $('#qrStatus');
+                if (st) st.textContent = 'QR Code بارگذاری شد: ' + file.name;
+                $('#qrClearBtn')?.classList.remove('hidden');
+                drawCurrentSlide();
+              };
+              img.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+          });
+
+          $('#qrClearBtn')?.addEventListener('click', () => {
+            state.qrImg = null;
+            const inp = $('#qrInput');
+            if (inp) inp.value = '';
+            const st = $('#qrStatus');
+            if (st) st.textContent = 'درج نشده (اختیاری)';
+            $('#qrClearBtn')?.classList.add('hidden');
+            drawCurrentSlide();
+          });
+
+          $('#dlCurrentBtn')?.addEventListener('click', downloadCurrent);
+          $('#dlAllBtn')?.addEventListener('click', downloadAll);
+          $('#copyCapBtn')?.addEventListener('click', () => {
+            const ta = $('#captionArea');
+            if (!ta) return;
+            ta.select();
+            try {
+              document.execCommand('copy');
+              toast('کپشن کانال کپی شد.');
+            } catch (err) {
+              toast('امکان کپی خودکار وجود نداشت.');
+            }
+          });
+        } catch (err) {
+          console.error('Initialization error:', err);
+          toast('خطایی در راه‌اندازی رخ داد.');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
