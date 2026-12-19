@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root, [data-theme="sapphire"] {
+      --dark-1: #0B2545; --dark-2: #134074; --dark-hover: #081B33;
+      --gold: #D4AF37; --gold-light: #FDE68A; --gold-dark: #78350F;
+      --soft-bg: #EFF6FF; --soft-border: #93C5FD; --heading: #0B2545; --bg-page: #F4F7FB;
+    }
+    [data-theme="purple"] {
+      --dark-1: #2E1065; --dark-2: #4C1D95; --dark-hover: #1E0A45;
+      --gold: #D4AF37; --gold-light: #FDE68A; --gold-dark: #78350F;
+      --soft-bg: #F5F3FF; --soft-border: #C4B5FD; --heading: #2E1065; --bg-page: #F7F5FC;
+    }
+    [data-theme="emerald"] {
+      --dark-1: #053A30; --dark-2: #0D5C4B; --dark-hover: #032922;
+      --gold: #D4AF37; --gold-light: #FDE68A; --gold-dark: #78350F;
+      --soft-bg: #ECFDF5; --soft-border: #6EE7B7; --heading: #053A30; --bg-page: #F4F8F6;
+    }
+    [data-theme="navy"] {
+      --dark-1: #0F172A; --dark-2: #1E293B; --dark-hover: #070B14;
+      --gold: #EAB308; --gold-light: #FDE68A; --gold-dark: #78350F;
+      --soft-bg: #F0F9FF; --soft-border: #7DD3FC; --heading: #0F172A; --bg-page: #F5F8FA;
+    }
+    :root {
+      --bg-card: #FFFFFF; --bg-soft: #F8FAFC; --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB; --bg-danger: #FFF1F2;
+      --text-primary: #0F172A; --text-body: #1E293B; --text-muted: #334155; --text-danger: #9F1239;
+      --border: #CBD5E1; --border-amber: #FCD34D; --border-danger: #FDA4AF;
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: calc(16px * var(--font-scale)); }
+    body { font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif; background: var(--bg-page); color: var(--text-body); line-height: 1.9; overflow-x: hidden; }
+    .arabic { font-family: "Amiri", "Traditional Arabic", Tahoma, serif; font-size: 1.2em; line-height: 2.15; font-weight: 700; }
+    .math-ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; font-variant-numeric: tabular-nums; font-weight: 800; padding: 0 3px; }
+    .date-rtl { display: inline-flex; align-items: center; gap: 4px; direction: rtl; unicode-bidi: isolate; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .eitaa-badge { display: inline-flex; align-items: center; gap: 6px; direction: rtl; vertical-align: middle; font-weight: 800; }
+    .eitaa-icon { width: 20px; height: 20px; flex-shrink: 0; display: block; border-radius: 5px; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 120; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); box-shadow: 0 3px 14px rgba(15,23,42,0.07); }
+    .progress-track { width: 100%; height: 4px; background: #E2E8F0; }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--dark-1), var(--gold)); }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon { width: 42px; height: 42px; border-radius: 12px; background: var(--dark-1); color: #FFF; display: flex; align-items: center; justify-content: center; font-weight: 900; border: 2px solid var(--gold); flex-shrink: 0; }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--heading); line-height: 1.35; }
+    .brand-sub { font-size: 0.76rem; font-weight: 700; color: var(--gold-dark); }
+    .mode-switcher { display: inline-flex; background: var(--bg-slate); border: 1px solid var(--border); border-radius: 14px; padding: 4px; gap: 4px; }
+    .mode-btn { padding: 7px 14px; border-radius: 10px; font-size: 0.82rem; font-weight: 800; color: var(--text-body); }
+    .mode-btn.active { background: var(--dark-1); color: #FFF; }
+    .header-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-group { display: inline-flex; align-items: center; gap: 5px; background: var(--bg-slate); border: 1px solid var(--border); border-radius: 12px; padding: 4px 8px; }
+    .theme-dot { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #FFF; box-shadow: 0 1px 4px rgba(0,0,0,0.28); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.1); }
+    .font-btn { padding: 3px 8px; border-radius: 7px; font-size: 0.78rem; font-weight: 800; color: var(--text-primary); }
+    .sub-nav { display: flex; align-items: center; gap: 6px; overflow-x: auto; padding: 8px 0 10px; border-top: 1px solid #E2E8F0; scrollbar-width: none; }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a { font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px; background: var(--bg-slate); color: var(--text-primary); border: 1px solid #E2E8F0; white-space: nowrap; }
+    .sub-nav a.active { background: var(--dark-1); color: #FFF; border-color: var(--dark-1); }
+
+    /* Hero & Sections */
+    main { padding: 24px 0 52px; display: flex; flex-direction: column; gap: 24px; }
+    .hero-card { background: linear-gradient(135deg, var(--dark-1), var(--dark-2)); color: #FFF; border-radius: 26px; padding: 28px 24px; box-shadow: var(--shadow-md); border: 2px solid var(--gold); }
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.78rem; color: #E2E8F0; margin-bottom: 12px; }
+    .breadcrumb .sep, .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .hero-pill { font-size: 0.76rem; font-weight: 800; padding: 5px 13px; border-radius: 999px; background: rgba(255,255,255,0.14); color: #FFF; border: 1px solid rgba(255,255,255,0.28); }
+    .hero-pill.gold { background: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .hero-h1 { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 900; line-height: 1.55; margin-bottom: 10px; }
+    .hero-h1 span { color: var(--gold-light); }
+    .hero-lead { font-size: 0.92rem; color: #F1F5F9; margin-bottom: 18px; }
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .meta-card { background: rgba(255,255,255,0.11); border: 1px solid rgba(253,230,138,0.32); border-radius: 14px; padding: 12px 14px; }
+    .meta-label { font-size: 0.72rem; color: var(--gold-light); font-weight: 800; }
+    .meta-val { font-size: 0.88rem; color: #FFF; font-weight: 800; }
+    .hero-axes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .hero-axis-card { background: #FFF; color: #0F172A; border-radius: 16px; padding: 15px; border-top: 4px solid var(--gold); }
+    .hero-axis-card h3 { font-size: 0.94rem; font-weight: 900; color: var(--heading); margin-bottom: 4px; }
+    .hero-axis-card p { font-size: 0.82rem; color: #334155; }
+
+    .card-section { background: var(--bg-card); border: 1px solid var(--border); border-radius: 24px; padding: 24px; box-shadow: var(--shadow-md); scroll-margin-top: 132px; }
+    .sec-head { border-bottom: 2px solid #E2E8F0; padding-bottom: 12px; margin-bottom: 18px; }
+    .sec-badge { display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; background: var(--soft-bg); color: var(--heading); border: 1px solid var(--soft-border); margin-bottom: 6px; }
+    .sec-badge.amber { background: var(--bg-amber); color: var(--gold-dark); border-color: var(--border-amber); }
+    .sec-badge.danger { background: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); }
+    .sec-title { font-size: 1.28rem; font-weight: 900; color: var(--heading); }
+    .sec-desc { font-size: 0.86rem; color: var(--text-muted); margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .box-white { background: #FFF; border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+    .box-soft { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+    .box-theme { background: var(--soft-bg); border: 2px solid var(--dark-2); border-radius: 16px; padding: 16px; color: #0F172A; }
+    .box-amber { background: var(--bg-amber); border: 2px solid var(--border-amber); border-radius: 16px; padding: 16px; color: #0F172A; }
+    .box-danger { background: var(--bg-danger); border: 2px solid #E11D48; border-radius: 16px; padding: 16px; color: #0F172A; }
+    .quote-box { background: #FFF; color: var(--heading); border: 1px solid var(--border); border-right: 4px solid var(--gold); border-radius: 12px; padding: 12px 16px; margin-top: 10px; font-weight: 700; }
+    .ref-pill { display: inline-block; margin-top: 6px; font-family: "Vazirmatn", Tahoma, sans-serif; font-size: 0.74rem; font-weight: 800; color: var(--gold-dark); background: var(--bg-amber); border: 1px solid var(--border-amber); padding: 2px 10px; border-radius: 999px; }
+
+    /* Interactive Tabs & Clauses */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn { padding: 8px 14px; border-radius: 12px; font-size: 0.82rem; font-weight: 800; background: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); }
+    .tab-btn.active { background: var(--dark-1); color: #FFF; border-color: var(--dark-1); }
+    .clause { display: inline; cursor: pointer; padding: 2px 6px; border-radius: 8px; }
+    .clause.active { background: var(--dark-1); color: #FFF; }
+
+    /* Simulator */
+    .sim-num { min-width: 66px; height: 50px; padding: 0 12px; border-radius: 14px; background: var(--dark-1); color: #FFF; font-size: 1.35rem; font-weight: 900; display: flex; align-items: center; justify-content: center; border: 2px solid var(--gold); }
+    .sim-input { width: 82px; height: 40px; text-align: center; font-family: inherit; font-size: 1rem; font-weight: 800; border-radius: 10px; border: 1.5px solid var(--border); }
+    .camel-slider { width: 100%; accent-color: var(--dark-1); margin: 12px 0; cursor: pointer; }
+    .jump-btn { padding: 5px 10px; border-radius: 10px; font-size: 0.78rem; font-weight: 800; background: #FFF; border: 1.5px solid var(--border); }
+    .jump-btn.special { border-color: var(--gold); color: var(--gold-dark); background: var(--bg-amber); }
+    .jump-btn.active { background: var(--dark-1); color: #FFF; border-color: var(--dark-1); }
+
+    /* Tables */
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: 16px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 0.85rem; }
+    th { background: var(--dark-1); color: #FFF; font-weight: 800; padding: 11px 12px; text-align: right; }
+    td { background: #FFF; color: #0F172A; padding: 10px 12px; text-align: right; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
+    tr:nth-child(even) td { background: #F8FAFC; }
+    tr.row-warn td { background: #FFF1F2; font-weight: 700; }
+    tr.row-ok td { background: #FFFBEB; font-weight: 700; }
+    .st-pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; white-space: nowrap; border: 1px solid transparent; }
+    .st-ok { background: #ECFDF5; color: #065F46; border-color: #6EE7B7; }
+    .st-bad { background: #FFF1F2; color: #9F1239; border-color: #FDA4AF; }
+    .st-warn { background: #FFFBEB; color: #92400E; border-color: #FCD34D; }
+    .st-info { background: #EFF6FF; color: #1E3A8A; border-color: #93C5FD; }
+    .source-card { background: #FFF; border: 1px solid var(--border); border-right: 4px solid var(--gold); border-radius: 14px; padding: 14px; }
+
+    /* Buttons & Quiz */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 15px; border-radius: 12px; font-size: 0.83rem; font-weight: 800; }
+    .btn-primary { background: var(--dark-1); color: #FFF; border: 2px solid var(--dark-1); }
+    .btn-gold { background: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-outline { background: #FFF; color: #0F172A; border: 2px solid var(--border); }
+    .quiz-opt { width: 100%; text-align: right; padding: 10px 13px; border-radius: 12px; background: #FFF; color: #0F172A; border: 2px solid var(--border); font-size: 0.84rem; font-weight: 700; }
+    .quiz-opt.correct { background: var(--dark-1); color: #FFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* Studio */
+    .studio-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; align-items: start; }
+    .slide-btn { width: 100%; text-align: right; padding: 10px 12px; margin-bottom: 7px; border-radius: 12px; background: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); font-size: 0.82rem; font-weight: 800; }
+    .slide-btn.active { background: var(--dark-1); color: #FFF; border-color: var(--dark-1); }
+    .canvas-stage { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 16px; text-align: center; }
+    #slideCanvas { width: 100%; max-width: 420px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .caption-area { width: 100%; min-height: 160px; margin-top: 8px; padding: 12px; border-radius: 12px; border: 1px solid var(--border); font-family: inherit; font-size: 0.83rem; line-height: 1.8; }
+    .studio-input { width: 100%; padding: 8px 10px; border-radius: 10px; border: 1.5px solid var(--border); font-family: inherit; margin-top: 4px; }
+
+    .toast { position: fixed; bottom: 18px; left: 18px; z-index: 999; background: var(--dark-1); color: #FFF; border: 2px solid var(--gold); border-radius: 14px; padding: 10px 16px; font-size: 0.84rem; font-weight: 800; }
+    footer { background: var(--dark-1); color: #FFF; border-top: 3px solid var(--gold); padding: 22px 16px; text-align: center; font-size: 0.86rem; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۲۷</div>
+          <div>
+            <div class="brand-title">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۷</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+        <div class="mode-switcher">
+          <button type="button" id="btnViewInfo" class="mode-btn active">قالب گرافیکی</button>
+          <button type="button" id="btnViewStudio" class="mode-btn">استودیوی خروجی تصویر</button>
+        </div>
+        <div class="header-tools">
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); font-size:0.78rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="eitaa-icon"><rect width="100" height="100" rx="26" fill="#EE7A00"/><path fill="#FFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/></svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+          <div class="tool-group">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای"></button>
+          </div>
+          <div class="tool-group">
+            <button type="button" id="fontDec" class="font-btn">A-</button>
+            <button type="button" id="fontReset" class="font-btn">A</button>
+            <button type="button" id="fontInc" class="font-btn">A+</button>
+          </div>
+        </div>
+      </div>
+      <nav id="subNav" class="sub-nav">
+        <a href="#sec1" class="active">۱. دو مبنا</a>
+        <a href="#sec2">۲. مستمسک و سکوت معصوم</a>
+        <a href="#sec3">۳. نصاب ۱۳۰</a>
+        <a href="#sec4">۴. شبیه‌ساز ۱۲۰–۴۰۰</a>
+        <a href="#sec5">۵. مسئلۀ ۱ عروه</a>
+        <a href="#sec6">۶. دو جدول و منابع</a>
+        <a href="#sec7">۷. آزمونک (۸ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="viewInfo" class="container">
+    <!-- Hero -->
+    <section class="hero-card">
+      <div class="breadcrumb">
+        <span>فقه الزکاة الخاص</span><span class="sep">◄</span>
+        <span>زکات الأموال</span><span class="sep">◄</span>
+        <span>نصاب إبل</span><span class="sep">◄</span>
+        <span class="cur">مستمسک، نصاب ۱۳۰ و مسئلۀ اول عروه</span>
+      </div>
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۲۷ | <span class="date-rtl"><span>۲۸</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></span>
+      </div>
+      <h1 class="hero-h1">نقد <span>«سکوت معصوم»</span> در مستمسک، وجه عدم اعتبار نصاب ۱۳۰ و بررسی مسئلۀ اول <span>«العروة الوثقی»</span></h1>
+      <p class="hero-lead">بازخوانی دو مبنای نصاب دوازدهم (وسائل الشیعة، ب ۲، ح ۱)، نقد استناد به سکوت معصوم در مستمسک (ج ۹، ص ۶۸–۶۹)، تبیین حفظ «حقّتان» در ردّ نصاب ۱۳۰، تحلیل مسئلۀ اول عروه (ج ۲، ص ۲۷۵) و ارائۀ کامل دو جدول تفکیکی پایانی.</p>
+      <div class="meta-grid">
+        <div class="meta-card"><div class="meta-label">استاد درس خارج</div><div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div></div>
+        <div class="meta-card"><div class="meta-label">تهیه و تنظیم</div><div class="meta-val">حجت‌الاسلام قادر بریسم</div></div>
+        <div class="meta-card"><div class="meta-label">تاریخ جلسه</div><div class="meta-val"><span class="date-rtl"><span>۲۸</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></div></div>
+      </div>
+      <div class="hero-axes">
+        <div class="hero-axis-card"><h3>۱. نقد مستمسک</h3><p>اثبات قضیۀ حقیقیه بودن «فی کل أربعین... وفی کل خمسین...» و انطباق قهری در ۱۵۰ و ۲۴۰ بدون نیاز به سکوت معصوم.</p></div>
+        <div class="hero-axis-card"><h3>۲. عدم اعتبار نصاب ۱۳۰</h3><p>در ۱۳۰ ترکیب ۲ بنت لبون + ۱ حقّه، «حقّتان» نصاب ۹۱–۱۲۰ را کاهش می‌دهد؛ لذا نصاب تلفیقی حقّه‌ای از ۱۴۰ آغاز می‌شود.</p></div>
+        <div class="hero-axis-card"><h3>۳. مسئلۀ ۱ عروه (۲۶ شتر)</h3><p>قبول ترتیب میان بنت مخاض و ابن لبون، و ردّ تخییر اختیاری و تخییر در خرید (مگر هنگام عجز مالی).</p></div>
+      </div>
+    </section>
+
+    <!-- Section 1 -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۱</span>
+        <h2 class="sec-title">۱. مرور دو مبنا در نصاب دوازدهم و ضابطۀ استیعاب دوگانه</h2>
+        <p class="sec-desc"><span class="arabic">«فَإِنْ زَادَتْ وَاحِدَةٌ عَلَى عِشْرِينَ وَ مِائَةٍ فَفِي كُلِّ خَمْسِينَ حِقَّةٌ وَ فِي كُلِّ أَرْبَعِينَ ابْنَةُ لَبُونٍ»</span> <span class="ref-pill" style="margin-top:0;">وسائل الشیعة، أبواب زکاة الأنعام، ب ۲، ح ۱</span></p>
+      </div>
+      <div class="grid-2">
+        <div class="box-danger">
+          <span class="sec-badge danger">مبنای اول — صاحب عروه (مردود)</span>
+          <h3>تخییر مطلق میان ۴۰تایی و ۵۰تایی</h3>
+          <p>مالک مطلقاً مخیر است ۴۰تایی یا ۵۰تایی حساب کند ولو ۲۰ یا ۳۰ شتر عفو شود.</p>
+        </div>
+        <div class="box-theme">
+          <span class="sec-badge">مبنای دوم — مختار استاد</span>
+          <h3>وجوب استیعاب و انحصار تخییر در استیعاب دوگانه</h3>
+          <p>هر کدام (۴۰، ۵۰ یا ترکیب هر دو) پوشش کامل داد متعین است. تنها در مواردی چون <strong>۲۰۰</strong> (<span class="math-ltr">5×40</span> یا <span class="math-ltr">4×50</span>) تخییر است؛ زیرا دو زکات در یک سال بر یک مال باطل است (<em>«وهذا باطل من الخارج»</em>).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۲</span>
+        <h2 class="sec-title">۲. بررسی بیان مرحوم آیت‌الله حکیم در «مستمسک» و نقد «سکوت معصوم»</h2>
+        <p class="sec-desc">روی هر فراز از نص مستمسک (ج ۹، ص ۶۸–۶۹) کلیک کنید تا توضیح و نقد استاد نمایش داده شود:</p>
+      </div>
+      <div class="box-white" style="margin-bottom:12px;">
+        <div class="arabic" id="mustamsakClauses">
+          <span class="clause active" data-mc="1">«إِنَّمَا الْإِشْكَالُ فِي أَنَّ الْمَالِكَ مُخَيَّرٌ... بَيْنَ إِعْطَاءِ الْحِقَقِ... أَوْ بَنَاتِ اللَّبُونِ،</span>
+          <span class="clause" data-mc="2">أَوْ أَنَّهُ غَيْرُ مُخَيَّرٍ بَلْ يَتَعَيَّنُ عَلَيْهِ إِعْطَاءُ فَرِيضَةِ مَا يَسْتَوْفِي الْعَدَدَ الْمَمْلُوكَ وَلَا يَبْقَى لَهُ عَفْوٌ،</span>
+          <span class="clause" data-mc="3">وَالْكَلَامُ الْمَذْكُورُ خَالٍ عَنِ التَّعَرُّضِ لِذَٰلِكَ...</span>
+          <span class="clause" data-mc="4">سُكُوتُ الْمَعْصُومِ (ع)... يَقْتَضِي إِيكَالَ ذَٰلِكَ إِلَى حَالِ الْعَدَدِ الْمَمْلُوكِ نَفْسِهِ.»</span>
+        </div>
+        <div style="margin-top:8px;"><span class="ref-pill">مستمسک العروة الوثقی، ج ۹، ص ۶۸–۶۹</span> <span class="sec-badge" style="margin:0;">ضبط: «لا يَبْقى» (ظاهرتر از «لا يُبْقي»)</span></div>
+      </div>
+      <div id="mustamsakExplain" class="box-amber" style="margin-bottom:14px;"></div>
+      <div class="grid-3">
+        <div class="box-soft"><h3>تشبیهات استاد (قضیۀ حقیقیه)</h3><p>همچون <strong>«أكرم كلّ عالم»</strong>، <strong>«في كلّ يوم»</strong> و <strong>«في كلّ شهر رمضان»</strong>؛ انطباق کبری بر صغری قهری است نه سکوت.</p></div>
+        <div class="box-soft"><h3>تطبیق بر ۱۵۰ شتر</h3><p>سه ۵۰تایی (۳ حقّه) قهراً منطبق است و ۳ بنت لبون (۱۲۰) ۳۰ شتر را بی‌وجه رها می‌کند.</p></div>
+        <div class="box-soft"><h3>تطبیق بر ۲۴۰ شتر</h3><p>یا ۶ بنت لبون (<span class="math-ltr">6×40</span>) یا ۴ حقّه + ۱ بنت لبون (<span class="math-ltr">200+40</span>)؛ ۴۰ تای اضافی مشمول «کل أربعین» است.</p></div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge danger">بخش ۳</span>
+        <h2 class="sec-title">۳. بررسی نصاب ۱۳۰ و وجه عدم اعتبار آن (حفظ «حقّتان»)</h2>
+      </div>
+      <div class="grid-2">
+        <div class="box-danger">
+          <span class="sec-badge danger">دیدگاه سید مرتضی (مخالف مشهور)</span>
+          <h3>اعتبار ۱۳۰ به عنوان نصاب مستقل</h3>
+          <p>بر اساس ترکیب <span class="math-ltr">2×40 + 1×50 = 130</span>، دو بنت لبون و یک حقّه؛ اما این کار فرض <strong>«حقّتان»</strong> ثابت در نصاب ۹۱–۱۲۰ را به یک حقّه کاهش می‌دهد و با نص تعبدی <span class="arabic">«فَإِنْ زَادَتْ وَاحِدَةً فَحِقَّتَانِ»</span> <span class="ref-pill" style="margin-top:0;">پاورقی: یعنی یکی بر ۹۰ اگر اضافه شد</span> ناسازگار است.</p>
+        </div>
+        <div class="box-theme">
+          <span class="sec-badge">دیدگاه مشهور فقها</span>
+          <h3>آغاز نصاب تلفیقی حقّه‌ای از ۱۴۰</h3>
+          <p>تا ۱۲۰ (حتی در خود ۱۲۰) حقّتان ثابت است و از ۱۲۱ به بالا قاعدۀ اربعین و خمسین جاری می‌شود. اگر بنت‌لبونی حساب کند ۳ بنت لبون در ۱۳۰ و ۴ بنت لبون در ۱۶۰ بی‌اشکال است، اما در احتساب حقّه‌ای از ۱۴۰ به بالا (<span class="math-ltr">2×50+40</span>) حقّتان محفوظ می‌ماند.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Simulator -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۴ — شبیه‌ساز</span>
+        <h2 class="sec-title">۴. محاسبه‌گر تعاملی ۱۲۰ تا ۴۰۰ شتر</h2>
+      </div>
+      <div class="box-soft" style="margin-bottom:14px;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div id="simDisplayNum" class="sim-num">۱۳۰</div>
+            <strong id="simSubLabel" style="color:var(--heading);">نقطۀ حساس نصاب ۱۳۰</strong>
+          </div>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <button type="button" class="btn btn-outline" id="stepM10">۱۰-</button>
+            <input type="number" id="camelInput" class="sim-input" min="120" max="400" value="130" />
+            <button type="button" class="btn btn-outline" id="stepP10">۱۰+</button>
+          </div>
+        </div>
+        <input type="range" id="camelSlider" class="camel-slider" min="120" max="400" value="130" />
+        <div id="quickJumps" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+      </div>
+      <div id="simOutput"></div>
+    </section>
+
+    <!-- Section 5: Mas'ala 1 Urwah -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۵</span>
+        <h2 class="sec-title">۵. مسئلۀ اول «العروة الوثقی» — نصاب ششم (۲۶ شتر)</h2>
+        <p class="sec-desc">العروة الوثقی، ج ۲، ص ۲۷۵ | وسائل الشیعة، کتاب الزکاة، أبواب زکاة الأنعام، ب ۲، ح ۱</p>
+      </div>
+      <div class="quote-box arabic" style="margin-bottom:14px;">«فِي النِّصَابِ السَّادِسِ إِذَا لَمْ يَكُنْ عِنْدَهُ بِنْتُ مَخَاضٍ يُجْزِي عَنْهَا ابْنُ اللَّبُونِ، بَلْ لَا يَبْعُدُ إِجْزَاؤُهُ عَنْهَا اخْتِيَاراً أَيْضاً، وَإِذَا لَمْ يَكُونَا مَعاً عِنْدَهُ تَخَيَّرَ فِي شِرَاءِ أَيِّهِمَا شَاءَ.»</div>
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-m1="onlyIbn">فقط ابن لبون دارد</button>
+        <button type="button" class="tab-btn" data-m1="both">هر دو را دارد</button>
+        <button type="button" class="tab-btn" data-m1="noneRich">هیچ‌کدام ندارد (توان خرید دارد)</button>
+        <button type="button" class="tab-btn" data-m1="nonePoor">فقط پول ابن لبون دارد</button>
+      </div>
+      <div id="m1Output"></div>
+    </section>
+
+    <!-- Section 6: Two Full Tables & Sources -->
+    <section id="sec6" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۶ — جداول تفکیکی و منابع دقیق</span>
+        <h2 class="sec-title">۶. دو جدول تفکیکی پایانی جلسه و فهرست دقیق منابع</h2>
+      </div>
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-tblview="all">نمایش هر دو جدول</button>
+        <button type="button" class="tab-btn" data-tblview="t1">فقط جدول ۱</button>
+        <button type="button" class="tab-btn" data-tblview="t2">فقط جدول ۲</button>
+      </div>
+
+      <div id="wrapTable1" style="margin-bottom:22px;">
+        <h3 style="color:var(--heading); margin-bottom:8px;">جدول ۱: مقایسۀ مبانی فقهی در نصاب دوازدهم (پس از ۱۲۰ شتر) و بررسی وضعیت عدد ۱۳۰</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>ردیف</th><th>محور / دیدگاه</th><th>حکم و نتیجۀ فقهی</th><th>ملاک و دلیل استدلالی</th><th>موضع استاد</th><th>توضیح و نقد استاد</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>۱</strong></td><td><strong>قول اول (صاحب عروه و پیروان)</strong></td><td>تخییر مطلق مالک میان احتساب ۴۰تایی و ۵۰تایی (چه مستوعب چه با عفو زیاد)</td><td>اطلاق واو عطف در «في كلّ خمسين حقّة وفي كلّ أربعين بنت لبون»</td><td><span class="st-pill st-bad">مردود</span></td><td>خلاف سیاق و ظهور روایت است؛ به عفو بی‌وجه می‌انجامد (۳۰ شتر در ۱۵۰ و ۴۰ شتر در ۲۴۰).</td></tr>
+              <tr><td><strong>۲</strong></td><td><strong>قول دوم (آیت‌الله حکیم؛ مستمسک، ج ۹، ص ۶۸–۶۹)</strong></td><td>تعیّن حساب مستوعب (۴۰تایی، ۵۰تایی یا تلفیق) و تخییر در استیعاب دوگانه</td><td>سکوت معصوم (ع) در مقام بیان از کیفیت تطبیق کبری بر صغری و واگذاری به حال عدد مملوک</td><td><span class="st-pill st-warn">موافق در حکم؛ منتقد در توجیه</span></td><td>سکوتی در کار نیست؛ خود روایت بیان دو قضیۀ حقیقیه است و نیازی به قرینۀ خارجی ندارد.</td></tr>
+              <tr class="row-ok"><td><strong>۳</strong></td><td><strong>قول دوم (مختار استاد)</strong></td><td>وجوب استیعاب عدد؛ تخییر صرفاً در فروض استیعاب دوگانه (۲۰۰ و ۲۴۰)</td><td>ظهور مستقیم کلام به عنوان دو قضیۀ حقیقیه (همچون «أكرم كلّ عالم») و انطباق قهری + عدم تکرار زکات</td><td><span class="st-pill st-ok">مبنای مختار</span></td><td>در ۱۵۰ سه ۵۰تایی و در ۲۴۰ یا ۶ بنت لبون یا ۴ حقّه و ۱ بنت لبون قهراً منطبق است.</td></tr>
+              <tr class="row-warn"><td><strong>۴</strong></td><td><strong>وضعیت عدد ۱۳۰ (سید مرتضی)</strong></td><td>اعتبار ۱۳۰ به عنوان نصاب مستقل (۲ بنت لبون و ۱ حقّه)</td><td>انطباق ظاهری قاعدۀ تلفیقی دو ۴۰تایی (۸۰) و یک ۵۰تایی (۵۰) بر عدد ۱۳۰</td><td><span class="st-pill st-bad">مخالف مشهور</span></td><td>فقها نپذیرفته‌اند؛ زیرا «دو حقّۀ» ثابت در نصاب ۹۱ تا ۱۲۰ را به یک حقّه کاهش می‌دهد.</td></tr>
+              <tr><td><strong>۵</strong></td><td><strong>وضعیت عدد ۱۳۰ (مشهور فقها)</strong></td><td>نبود نصاب مستقل میان ۱۲۱ و ۱۴۰ (آغاز نصاب تلفیقی حقّه‌ای از ۱۴۰)</td><td>حفظ نصّ «فإن زادت على التسعين واحدة فحقّتان» و منع کاهش فرض نصاب پیشین</td><td><span class="st-pill st-info">تبیین‌شدۀ استاد</span></td><td>در احتساب حقّه‌ای نباید از «حقّتان» کمتر شود (تعبدی است مگر بنت‌لبونی حساب کند)؛ از ۱۴۰ محفوظ است.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="wrapTable2" style="margin-bottom:20px;">
+        <h3 style="color:var(--heading); margin-bottom:8px;">جدول ۲: بررسی فروع سه‌گانۀ مسألۀ اول «العروة الوثقی» (ج ۲، ص ۲۷۵) در نصاب ششم (۲۶ شتر)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>ردیف</th><th>عنوان فرع</th><th>فرض مسأله</th><th>دیدگاه صاحب عروه</th><th>موضع مختار استاد</th><th>دلیل و توضیح حکم</th></tr>
+            </thead>
+            <tbody>
+              <tr class="row-ok"><td><strong>۱</strong></td><td><strong>مطلب اول</strong></td><td>نبود بنت مخاض و وجود ابن لبون نزد مالک در ۲۶ شتر</td><td>اجزای ابن لبون به جای بنت مخاض (ترتیب)</td><td><span class="st-pill st-ok">موافق (مسلّم)</span></td><td>تصریح صحاح زراره (اولی و ثانیه) و ابی‌بصیر: «فإن لم يكن عنده ابنة مخاض فابن لبون ذكر» (وسائل الشیعة، ب ۲، ح ۱).</td></tr>
+              <tr class="row-warn"><td><strong>۲</strong></td><td><strong>مطلب دوم</strong></td><td>وجود هر دو (بنت مخاض و ابن لبون) در حال اختیار</td><td>«لا يبعد» اجزای ابن لبون در حال اختیار (تخییر ابتدایی)</td><td><span class="st-pill st-bad">مخالف (لا وجه له)</span></td><td>از عبارت روایت صرفاً «ترتیب» استفاده می‌شود نه تخییر؛ با وجود بنت مخاض، پرداخت همان متعیّن است.</td></tr>
+              <tr class="row-warn"><td><strong>۳</strong></td><td><strong>مطلب سوم</strong></td><td>نبود هیچ‌یک و نیاز به خرید</td><td>تخییر مالک در خرید هر یک از بنت مخاض یا ابن لبون</td><td><span class="st-pill st-bad">مخالف (ليس بصحيح)</span></td><td>با تمکن مالی خرید بنت مخاض واجب است و تنها اگر پول بنت مخاض نداشته باشد می‌تواند ابن لبون بخرد.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="box-soft">
+        <span class="sec-badge amber">فهرست دقیق منابع و پاورقی‌های جلسه ۲۷</span>
+        <div class="grid-3" style="margin-top:8px;">
+          <div class="source-card"><h3>۱. وسائل الشیعة</h3><p style="font-size:0.84rem;">کتاب الزکاة، أبواب زکاة الأنعام، ب ۲، ح ۱ (صحاح زرارۀ اولی و ثانیه و صحیحۀ ابی‌بصیر).</p></div>
+          <div class="source-card"><h3>۲. مستمسک العروة الوثقی</h3><p style="font-size:0.84rem;">جلد ۹، صفحۀ ۶۸ و ۶۹ — نقد «سکوت معصوم (ع)» با نکتۀ ضبط «لا يَبْقى / لا يُبْقي».</p></div>
+          <div class="source-card"><h3>۳. العروة الوثقی</h3><p style="font-size:0.84rem;">جلد ۲، صفحۀ ۲۷۵ — مسألۀ اول در فروع نصاب ششم (۲۶ شتر).</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Quiz -->
+    <section id="sec7" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="sec-badge">بخش ۷</span>
+          <h2 class="sec-title">۷. آزمونک مرور جامع جلسه (۸ پرسش)</h2>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-theme hidden" style="margin-top:14px;"></div>
+    </section>
+  </main>
+
+  <!-- Studio View -->
+  <section id="viewStudio" class="container hidden" style="padding:24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">استودیوی آفلاین</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۸ اسلاید (۴:۵ و ۹:۱۶)</h2>
+      </div>
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:10px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+          <div id="slideList"></div>
+          <div class="box-soft" style="padding:10px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800;">تاریخ شمسی (روز - ماه - سال):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="۲۸ - ۰۹ - ۱۴۰۵" />
+          </div>
+          <div class="box-soft" style="padding:10px; margin:10px 0;">
+            <label for="qrInput" class="btn btn-outline" style="cursor:pointer; width:100%;">آپلود اختیاری QR Code</label>
+            <input type="file" id="qrInput" accept="image/*" class="hidden" />
+            <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="width:100%; margin-top:6px;">حذف QR</button>
+          </div>
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۸ اسلاید</button>
+        </div>
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:12px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong>کپشن کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><strong>درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۷ | تاریخ: <span class="date-rtl"><span>۲۸</span> - <span>۰۹</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div class="eitaa-badge" style="color:var(--gold-light);">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="eitaa-icon"><rect width="100" height="100" rx="26" fill="#EE7A00"/><path fill="#FFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/></svg>
+      <span dir="ltr">@doros_araki</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      const EITAA_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = { theme: 'sapphire', fontScale: 1, view: 'info', mc: 1, m1: 'onlyIbn', tblView: 'all', qAns: {}, qScore: 0, ratio: '4:5', slideIdx: 0, qrImg: null, date: '۲۸ - ۰۹ - ۱۴۰۵' };
+
+      function toast(m) {
+        const el = $('#toast'); if (!el) return;
+        el.textContent = m; el.classList.remove('hidden');
+        setTimeout(() => el.classList.add('hidden'), 2600);
+      }
+      function applyTheme(t) {
+        state.theme = t; document.documentElement.setAttribute('data-theme', t);
+        $$('[data-theme-btn]').forEach((b) => b.classList.toggle('active', b.dataset.themeBtn === t));
+        try { localStorage.setItem('fz27_theme', t); } catch (e) {}
+        if (state.view === 'studio') drawSlide(state.slideIdx);
+      }
+      function applyFont(s) {
+        state.fontScale = Math.max(0.85, Math.min(1.25, s));
+        document.documentElement.style.setProperty('--font-scale', String(state.fontScale));
+        try { localStorage.setItem('fz27_font', String(state.fontScale)); } catch (e) {}
+      }
+      function switchView(v) {
+        state.view = v;
+        $('#btnViewInfo').classList.toggle('active', v === 'info');
+        $('#btnViewStudio').classList.toggle('active', v === 'studio');
+        $('#viewInfo').classList.toggle('hidden', v !== 'info');
+        $('#viewStudio').classList.toggle('hidden', v !== 'studio');
+        $('#subNav').classList.toggle('hidden', v !== 'info');
+        if (v === 'studio') { renderSlideList(); drawSlide(state.slideIdx); }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Section 2: Mustamsak Clauses
+      const mcNotes = {
+        1: '<strong>فراز ۱:</strong> طرح نزاع میان تخییر مطلق (بین حقّه‌های ۵۰تایی و بنت‌لبون‌های ۴۰تایی) و تعیّن استیعاب.',
+        2: '<strong>فراز ۲:</strong> مبنای دوم (مختار آیت‌الله حکیم): تعیّن حساب مستوفی و نبود عفو («ولا يبقى له عفو»؛ ظاهرتر از «لا يُبقي»).',
+        3: '<strong>فراز ۳:</strong> ادعای خالی بودن روایت از بیان نحوۀ تطبیق کبری بر صغری (نیاز به قرینۀ زائد).',
+        4: '<strong>فراز ۴ (مورد نقد استاد):</strong> تمسک به «سکوت معصوم (ع)»؛ نقد استاد: خود «فی کل...» بیان دو قضیۀ حقیقیه است و انطباق آن قهری است.'
+      };
+      function renderMC() {
+        $$('[data-mc]').forEach((c) => c.classList.toggle('active', Number(c.dataset.mc) === state.mc));
+        $('#mustamsakExplain').innerHTML = mcNotes[state.mc];
+      }
+
+      // Section 4: Simulator
+      const quickNums = [120, 121, 130, 140, 150, 160, 200, 240, 250, 400];
+      function calcAll(n) {
+        if (n <= 120) return '<div class="box-theme"><strong>۲ حقّه</strong> (نصاب یازدهم: ۹۱ تا ۱۲۰؛ هنوز وارد نصاب دوازدهم نشده‌ایم).</div>';
+        if (n <= 129) return '<div class="box-theme"><strong>۳ بنت لبون</strong> (<span class="math-ltr">3×40=120</span>) | نیّف/کسور معفو: ' + toFa(n - 120) + ' شتر.</div>';
+        const base = Math.floor(n / 10) * 10, rem = n - base;
+        if (base === 130) {
+          return '<div class="box-danger"><strong>هشدار نصاب ۱۳۰:</strong> ترکیب <span class="math-ltr">2×40+1×50</span> (۲ بنت لبون + ۱ حقّه) «حقّتان» نصاب ۹۱–۱۲۰ را کاهش می‌دهد! لذا ۱۳۰ نصاب مستقل نیست (برخلاف سید مرتضی). اگر از ابتدا بنت‌لبونی حساب شود ۳ بنت لبون است.</div>';
+        }
+        const sols = [];
+        for (let b = 0; b * 50 <= base; b++) {
+          const left = base - b * 50;
+          if (left % 40 === 0) sols.push((b ? toFa(b) + ' حقّه' : '') + (b && left ? ' + ' : '') + (left ? toFa(left / 40) + ' بنت لبون' : ''));
+        }
+        return '<div class="box-theme"><strong>' + (sols.length > 1 ? 'تخییر میان ' + toFa(sols.length) + ' صورتِ مستوعب: ' : 'حساب متعیّن مستوعب: ') + '</strong>' + sols.join(' یا ') + (rem ? ' | معفو: ' + toFa(rem) : ' (پوشش کامل)') + '</div>';
+      }
+      function updateSim(v) {
+        const n = Math.max(120, Math.min(400, parseInt(v, 10) || 120));
+        $('#camelSlider').value = n; $('#camelInput').value = n; $('#simDisplayNum').textContent = toFa(n);
+        $('#simOutput').innerHTML = calcAll(n);
+        $$('#quickJumps .jump-btn').forEach((b) => b.classList.toggle('active', Number(b.dataset.n) === n));
+      }
+
+      // Section 5: Mas'ala 1
+      const m1Map = {
+        onlyIbn: '<div class="box-theme"><strong>جایز و مسلّم ✔:</strong> به استناد صحاح زراره و ابی‌بصیر (وسائل الشیعة، ب ۲، ح ۱) عند نبود بنت مخاض، ابن لبون مجزی است.</div>',
+        both: '<div class="box-danger"><strong>مردود («لا وجه له») ✖:</strong> روایت ترتیب است نه تخییر؛ با وجود بنت مخاض، پرداخت همان متعیّن است.</div>',
+        noneRich: '<div class="box-danger"><strong>مردود («لیس بصحيح») ✖:</strong> با تمکن مالی، خرید بنت مخاض واجب است و تخییر در خرید ندارد.</div>',
+        nonePoor: '<div class="box-amber"><strong>مجزی ✔:</strong> تنها اگر توان مالی خرید بنت مخاض نداشته باشد و پول ابن لبون داشته باشد، می‌تواند ابن لبون بخرد.</div>'
+      };
+      function renderM1() {
+        $$('[data-m1]').forEach((b) => b.classList.toggle('active', b.dataset.m1 === state.m1));
+        $('#m1Output').innerHTML = m1Map[state.m1];
+      }
+
+      // Section 6: Tables Filter
+      function renderTables() {
+        $$('[data-tblview]').forEach((b) => b.classList.toggle('active', b.dataset.tblview === state.tblView));
+        $('#wrapTable1').classList.toggle('hidden', state.tblView === 't2');
+        $('#wrapTable2').classList.toggle('hidden', state.tblView === 't1');
+      }
+
+      // Section 7: 8-Question Quiz
+      const quizData = [
+        { q: '۱. در مبنای مختار استاد، تخییر در نصاب دوازدهم منحصر به کدام فروض است؟', opts: ['همۀ اعداد', 'استیعاب دوگانه (مانند ۲۰۰ و ۲۴۰)', 'اعداد دارای عفو ۳۰ شتر', 'فقط عدد ۱۳۰'], c: 1, exp: 'به دلیل بطلان دو زکات در یک سال بر یک مال، تخییر تنها در استیعاب دوگانه است.' },
+        { q: '۲. مستند آیت‌الله حکیم در مستمسک (ج ۹، ص ۶۸–۶۹) برای تعیّن حساب مستوعب چیست؟', opts: ['تقیه', 'سکوت معصوم (ع) و واگذاری به حال عدد مملوک', 'اجماع منقول', 'استصحاب'], c: 1, exp: 'ایشان سکوت معصوم در مقام بیان را قرینۀ ایکال به حال عدد مملوک دانسته‌اند.' },
+        { q: '۳. اشکال استاد بر استناد مستمسک به «سکوت معصوم» چیست؟', opts: ['روایت ضعیف است', 'تعبیر «فی کل...» بیان دو قضیۀ حقیقیه است و انطباق قهری دارد', 'آیت‌الله حکیم قائل به تخییر مطلق بوده‌اند', 'عدد مملوک اهمیتی ندارد'], c: 1, exp: 'همچون «أكرم كلّ عالم»، انطباق قضیۀ حقیقیه قهری است و سکوتی در کار نیست.' },
+        { q: '۴. در ۲۴۰ شتر بر اساس نظر استاد چه حکمی جاری است؟', opts: ['فقط ۴ حقّه', '۶ بنت لبون یا ۴ حقّه + ۱ بنت لبون', '۳ حقّه', 'تخییر مطلق با عفو ۴۰ شتر'], c: 1, exp: '۴۰ تای اضافی بالای ۲۰۰ مشمول «کل أربعین» است.' },
+        { q: '۵. چرا فقها عدد ۱۳۰ را (برخلاف سید مرتضی) نصاب مستقل ندانسته‌اند؟', opts: ['چون کمتر از ۱۲۰ است', 'چون ۱ حقّه + ۲ بنت لبون، «حقّتان» نصاب ۹۱–۱۲۰ را کاهش می‌دهد', 'چون روایت ندارد', 'چون زکات ندارد'], c: 1, exp: 'فرض نصاب پیشین نباید در نصاب بعدی کم شود؛ از ۱۴۰ حقّتان محفوظ است.' },
+        { q: '۶. ضبط ظاهرتر عبارت مستمسک دربارۀ عفو چیست؟', opts: ['«وَلَا يَبْقَى لَهُ عَفْوٌ»', '«وَلَا يُبْقِي لَهُ عَفْوٌ»', '«وَلَا عَفْوَ فِي الْمَالِ»', '«فَيَعْفُو عَنِ الْكُلِّ»'], c: 0, exp: 'استاد تذکر دادند که ظاهرتر «لا يَبْقَى» است.' },
+        { q: '۷. نظر استاد دربارۀ سه حکم مسئلۀ اول «العروة الوثقی» (۲۶ شتر) چیست؟', opts: ['قبول هر سه', 'قبول اول (ترتیب) و ردّ دوم و سوم مگر هنگام عجز مالی', 'ردّ هر سه', 'قبول دومی فقط'], c: 1, exp: 'از روایت ترتیب استفاده می‌شود نه تخییر ابتدایی یا تخییر در خرید.' },
+        { q: '۸. کدام مجموعه دقیقاً مطابق منابع اصلی جلسۀ ۲۷ است؟', opts: ['وسائل الشیعة (ب ۲، ح ۱) | مستمسک (ج ۹، ص ۶۸–۶۹) | العروة الوثقی (ج ۲، ص ۲۷۵)', 'وسائل الشیعة (ب ۲۶، ح ۵) | جواهر (ج ۱۵، ص ۸۱)', 'الکافی (ح ۳) | الاختصاص (ص ۳۴۱)', 'نهج‌البلاغه (نامه ۴۵) | أمالی صدوق'], c: 0, exp: 'منابع دقیق این جلسه همین سه مرجع است.' }
+      ];
+      function renderQuiz() {
+        $('#quizScore').textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+        $('#quizContainer').innerHTML = quizData.map((it, i) => {
+          const p = state.qAns[i], done = p !== undefined, ok = done && p === it.c;
+          return '<div class="box-soft"><div style="font-weight:800; margin-bottom:8px;">' + it.q + '</div><div style="display:flex; flex-direction:column; gap:6px;">' +
+            it.opts.map((o, oi) => '<button type="button" class="quiz-opt ' + (done ? (oi === it.c ? 'correct' : (oi === p ? 'wrong' : '')) : '') + '" ' + (done ? 'disabled' : '') + ' data-q="' + i + ':' + oi + '">' + o + '</button>').join('') +
+            '</div>' + (done ? '<div class="' + (ok ? 'box-theme' : 'box-danger') + '" style="margin-top:8px; padding:8px 10px; font-size:0.82rem;"><strong>' + (ok ? 'صحیح!' : 'نادرست.') + '</strong> ' + it.exp + '</div>' : '') + '</div>';
+        }).join('');
+        $$('[data-q]').forEach((b) => b.addEventListener('click', () => {
+          const [qi, oi] = b.dataset.q.split(':').map(Number);
+          if (state.qAns[qi] !== undefined) return;
+          state.qAns[qi] = oi; if (oi === quizData[qi].c) state.qScore++;
+          renderQuiz();
+        }));
+        const sum = $('#quizSummary');
+        if (Object.keys(state.qAns).length === quizData.length) {
+          sum.innerHTML = '<strong>کارنامۀ نهایی:</strong> ' + toFa(state.qScore) + ' از ۸.';
+          sum.classList.remove('hidden');
+        } else sum.classList.add('hidden');
+      }
+
+      // Studio (8 Slides)
+      const slides = [
+        { b: 'اسلاید ۱ — جلد', t: 'نصاب دوازدهم شتر، مستمسک، ۱۳۰ و مسئلۀ ۱ عروه', pts: ['درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۷', 'نقد «سکوت معصوم» در مستمسک و اثبات ظهور انطباق قهری', 'همراه با دو جدول تفکیکی پایانی و فهرست دقیق منابع'], q: 'وسائل الشیعة؛ أبواب زکاة الأنعام، ب ۲، ح ۱' },
+        { b: 'اسلاید ۲ — دو مبنا', t: 'تخییر مطلق در برابر وجوب استیعاب', pts: ['صاحب عروه: تخییر مطلق ولو با عفو زیاد (مردود).', 'مختار استاد: تعیّن حساب مستوعب و انحصار تخییر در ۲۰۰ و ۲۴۰.', 'قاعده: به یک مال در یک سال دو زکات تعلق نمی‌گیرد.'], q: '«وهذا باطل من الخارج»' },
+        { b: 'اسلاید ۳ — مستمسک', t: 'تقریر آیت‌الله حکیم و «سکوت معصوم»', pts: ['مستمسک (ج ۹، ص ۶۸–۶۹): تعیّن حساب مستوفی («لا يَبْقى»).', 'استناد به سکوت معصوم (ع) و واگذاری به حال عدد مملوک.'], q: 'مستمسک العروة الوثقی، ج ۹، ص ۶۸–۶۹' },
+        { b: 'اسلاید ۴ — نقد استاد', t: 'قضیۀ حقیقیه و انطباق قهری در ۱۵۰ و ۲۴۰', pts: ['تعبیر «فی کل أربعین... وفی کل خمسین» بیان است نه سکوت.', 'در ۱۵۰ سه حقّه متعیّن است؛ در ۲۴۰: ۶ بنت لبون یا ۴ حقّه + ۱ بنت لبون.'], q: 'همچون «أكرم كلّ عالم» و «في كلّ يوم»' },
+        { b: 'اسلاید ۵ — نصاب ۱۳۰', t: 'چرا ۱۳۰ نصاب مستقل نیست؟', pts: ['برخلاف سید مرتضی، ترکیب ۱ حقّه + ۲ بنت لبون «حقّتان» را کم می‌کند.', 'از ۱۴۰ به بالا در احتساب حقّه‌ای همیشه حقّتان محفوظ می‌ماند.'], q: '«فإن زادت على التسعين واحدة فحقّتان»' },
+        { b: 'اسلاید ۶ — عروه (۲۶ شتر)', t: 'مسألۀ اول نصاب ششم: ترتیب نه تخییر', pts: ['نبود بنت مخاض ← اجزای ابن لبون (مسلّم).', 'تخییر اختیاری («لا وجه له») و تخییر در خرید («لیس بصحيح») مردودند.'], q: 'العروة الوثقی، ج ۲، ص ۲۷۵' },
+        { b: 'اسلاید ۷ — دو جدول', t: 'خلاصۀ جدول ۱ و جدول ۲', pts: ['جدول ۱: عروه (مردود) | مستمسک (منتقد در توجیه) | ۱۳۰ (مخالف مشهور).', 'جدول ۲: مطلب ۱ (موافق مسلّم) | مطلب ۲ و ۳ (مخالف).'], q: 'جمع‌بندی جداول تفکیکی جلسۀ ۲۷' },
+        { b: 'اسلاید ۸ — منابع', t: 'منابع دقیق علمی جلسۀ ۲۷', pts: ['۱. وسائل الشیعة؛ کتاب الزکاة، أبواب زکاة الأنعام، ب ۲، ح ۱.', '۲. مستمسک العروة الوثقی؛ ج ۹، ص ۶۸–۶۹.', '۳. العروة الوثقی؛ ج ۲، ص ۲۷۵.'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' }
+      ];
+      function rr(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x+r,y); ctx.lineTo(x+w-r,y); ctx.quadraticCurveTo(x+w,y,x+w,y+r); ctx.lineTo(x+w,y+h-r); ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h); ctx.lineTo(x+r,y+h); ctx.quadraticCurveTo(x,y+h,x,y+h-r); ctx.lineTo(x,y+r); ctx.quadraticCurveTo(x,y,x+r,y); ctx.closePath(); }
+      function wrap(ctx, txt, x, y, maxW, lh) {
+        const ws = String(txt).split(' '); let line = '', cy = y;
+        for (let i = 0; i < ws.length; i++) {
+          const t = line ? line + ' ' + ws[i] : ws[i];
+          if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = ws[i]; cy += lh; } else line = t;
+        }
+        if (line) { ctx.fillText(line, x, cy); cy += lh; } return cy;
+      }
+      function renderSlideList() {
+        $('#slideList').innerHTML = slides.map((s, i) => '<button type="button" class="slide-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>').join('');
+        $$('[data-sl]').forEach((b) => b.addEventListener('click', () => { state.slideIdx = Number(b.dataset.sl); renderSlideList(); drawSlide(state.slideIdx); }));
+      }
+      function drawSlide(idx) {
+        const cv = $('#slideCanvas'); if (!cv) return;
+        const ctx = cv.getContext('2d'), W = 1080, H = state.ratio === '4:5' ? 1350 : 1920;
+        cv.width = W; cv.height = H;
+        const cs = getComputedStyle(document.documentElement);
+        const d1 = cs.getPropertyValue('--dark-1').trim(), d2 = cs.getPropertyValue('--dark-2').trim(), gold = cs.getPropertyValue('--gold').trim(), soft = cs.getPropertyValue('--soft-bg').trim(), hd = cs.getPropertyValue('--heading').trim();
+        const ui = '"Vazirmatn", Tahoma, sans-serif', ar = '"Amiri", Tahoma, serif', sl = slides[idx], pad = 74;
+        const g = ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,d1); g.addColorStop(1,d2); ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+        ctx.strokeStyle = gold; ctx.lineWidth = 6; rr(ctx,28,28,W-56,H-56,30); ctx.stroke();
+        ctx.direction = 'rtl'; ctx.fillStyle = '#FDE68A'; ctx.font = '800 25px ' + ui; ctx.textAlign = 'right'; ctx.fillText(sl.b, W-pad, 98);
+        ctx.textAlign = 'left'; ctx.fillStyle = '#FFF'; ctx.fillText(toFa(idx+1) + ' / ۸', pad, 98);
+        ctx.fillStyle = '#FFFBEB'; rr(ctx,pad,122,W-pad*2,50,12); ctx.fill(); ctx.fillStyle = '#0F172A'; ctx.font = '800 22px ' + ui; ctx.textAlign = 'center'; ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W/2, 155);
+        ctx.textAlign = 'right'; ctx.fillStyle = '#FFF'; ctx.font = '900 40px ' + ui; let y = wrap(ctx, sl.t, W-pad, 240, W-pad*2, 60) + 18;
+        sl.pts.forEach((p) => {
+          ctx.fillStyle = '#FFF'; rr(ctx,pad,y,W-pad*2,110,16); ctx.fill(); ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = '#0F172A'; ctx.font = '700 27px ' + ui; wrap(ctx, p, W-pad-26, y+46, W-pad*2-52, 42); y += 130;
+        });
+        const qY = H - 270, qW = state.qrImg ? W-pad*2-150 : W-pad*2, qX = state.qrImg ? pad+150 : pad;
+        ctx.fillStyle = soft; rr(ctx,qX,qY,qW,115,16); ctx.fill(); ctx.fillStyle = hd; ctx.font = '700 26px ' + ar; ctx.textAlign = 'center'; wrap(ctx, sl.q, qX+qW/2, qY+52, qW-40, 40);
+        if (state.qrImg) { ctx.fillStyle = '#FFF'; rr(ctx,pad,qY-5,126,126,12); ctx.fill(); ctx.drawImage(state.qrImg,pad+6,qY+1,114,114); }
+        ctx.fillStyle = '#FDE68A'; ctx.font = '800 21px ' + ui; ctx.textAlign = 'right'; ctx.fillText('فقه الزکاة — جلسه ۲۷ | ' + state.date, W-pad, H-70);
+        const hTxt = '@doros_araki', hW = ctx.measureText(hTxt).width;
+        ctx.save(); ctx.translate(pad+hW+10, H-90); ctx.fillStyle = '#EE7A00'; rr(ctx,0,0,28,28,7); ctx.fill(); ctx.scale(0.28,0.28); if (typeof Path2D !== 'undefined') { ctx.fillStyle = '#FFF'; ctx.fill(new Path2D(EITAA_D)); } ctx.restore();
+        ctx.save(); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = '#FDE68A'; ctx.fillText(hTxt, pad, H-70); ctx.restore();
+      }
+      function buildCaption() {
+        $('#captionArea').value = 'درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۷\nتاریخ: ' + state.date + '\nتهیه و تنظیم: حجت‌الاسلام قادر بریسم\n\nموضوع: نقد «سکوت معصوم» در مستمسک، نصاب ۱۳۰ و مسئلۀ اول «العروة الوثقی»\nمنابع: وسائل الشیعة (ب ۲، ح ۱) | مستمسک (ج ۹، ص ۶۸–۶۹) | العروة الوثقی (ج ۲، ص ۲۷۵)\nکانال رسمی ایتا: \u200E@doros_araki\u200E';
+      }
+
+      // Init
+      function init() {
+        try {
+          const savedTheme = localStorage.getItem('fz27_theme');
+          if (savedTheme) applyTheme(savedTheme);
+          const savedFont = parseFloat(localStorage.getItem('fz27_font'));
+          if (!isNaN(savedFont)) applyFont(savedFont);
+        } catch (e) {}
+        window.addEventListener('scroll', () => {
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          $('#progressBar').style.width = (dh > 0 ? (window.scrollY / dh) * 100 : 0) + '%';
+        });
+        $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeBtn)));
+        $('#fontDec').addEventListener('click', () => applyFont(state.fontScale - 0.08));
+        $('#fontReset').addEventListener('click', () => applyFont(1));
+        $('#fontInc').addEventListener('click', () => applyFont(state.fontScale + 0.08));
+        $('#btnViewInfo').addEventListener('click', () => switchView('info'));
+        $('#btnViewStudio').addEventListener('click', () => switchView('studio'));
+
+        $$('[data-mc]').forEach((c) => c.addEventListener('click', () => { state.mc = Number(c.dataset.mc); renderMC(); }));
+        renderMC();
+
+        $('#quickJumps').innerHTML = quickNums.map((n) => '<button type="button" class="jump-btn ' + ([130,200,240].includes(n) ? 'special' : '') + '" data-n="' + n + '">' + toFa(n) + '</button>').join('');
+        $$('#quickJumps .jump-btn').forEach((b) => b.addEventListener('click', () => updateSim(b.dataset.n)));
+        $('#camelSlider').addEventListener('input', (e) => updateSim(e.target.value));
+        $('#camelInput').addEventListener('input', (e) => updateSim(e.target.value));
+        $('#stepM10').addEventListener('click', () => updateSim(Number($('#camelInput').value) - 10));
+        $('#stepP10').addEventListener('click', () => updateSim(Number($('#camelInput').value) + 10));
+        updateSim(130);
+
+        $$('[data-m1]').forEach((b) => b.addEventListener('click', () => { state.m1 = b.dataset.m1; renderM1(); }));
+        renderM1();
+
+        $$('[data-tblview]').forEach((b) => b.addEventListener('click', () => { state.tblView = b.dataset.tblview; renderTables(); }));
+        renderTables();
+
+        renderQuiz();
+        $('#quizResetBtn').addEventListener('click', () => { state.qAns = {}; state.qScore = 0; renderQuiz(); toast('آزمونک بازنشانی شد.'); });
+
+        buildCaption();
+        $('#studioDateInput').addEventListener('input', (e) => { state.date = e.target.value; buildCaption(); if (state.view === 'studio') drawSlide(state.slideIdx); });
+        $('#ratio45').addEventListener('click', () => { state.ratio = '4:5'; $('#ratio45').className = 'btn btn-primary'; $('#ratio916').className = 'btn btn-outline'; drawSlide(state.slideIdx); });
+        $('#ratio916').addEventListener('click', () => { state.ratio = '9:16'; $('#ratio916').className = 'btn btn-primary'; $('#ratio45').className = 'btn btn-outline'; drawSlide(state.slideIdx); });
+        $('#qrInput').addEventListener('change', (e) => {
+          const f = e.target.files && e.target.files[0]; if (!f) return;
+          const r = new FileReader(); r.onload = (ev) => { const im = new Image(); im.onload = () => { state.qrImg = im; $('#qrClearBtn').classList.remove('hidden'); drawSlide(state.slideIdx); }; im.src = ev.target.result; }; r.readAsDataURL(f);
+        });
+        $('#qrClearBtn').addEventListener('click', () => { state.qrImg = null; $('#qrInput').value = ''; $('#qrClearBtn').classList.add('hidden'); drawSlide(state.slideIdx); });
+        $('#dlCurrentBtn').addEventListener('click', () => { drawSlide(state.slideIdx); const a = document.createElement('a'); a.download = 'fiqh-zakat-s27-slide-' + (state.slideIdx+1) + '.png'; a.href = $('#slideCanvas').toDataURL('image/png'); a.click(); toast('اسلاید دانلود شد.'); });
+        $('#dlAllBtn').addEventListener('click', () => { slides.forEach((s, i) => setTimeout(() => { drawSlide(i); const a = document.createElement('a'); a.download = 'fiqh-zakat-s27-slide-' + (i+1) + '.png'; a.href = $('#slideCanvas').toDataURL('image/png'); a.click(); }, i * 350)); toast('در حال دانلود ۸ اسلاید...'); });
+        $('#copyCapBtn').addEventListener('click', () => { $('#captionArea').select(); try { document.execCommand('copy'); toast('کپشن کپی شد.'); } catch (e) {} });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    })();
+  </script>
+</body>
+</html>

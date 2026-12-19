@@ -1,0 +1,2473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>العرض البصري — المحاضرة ٣٣ في علم الأصول | آية الله الشيخ محسن الأراكي (دام ظلّه)</title>
+  <!-- خطوط عربية قياسية مع بدائل محلية كاملة للعمل دون إنترنت -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ١. متغيّرات التصميم والسمات الأربع عالية التباين
+       - نصّ داكن (#0F172A, #1E293B, #334155) صريحاً على كلّ البطاقات الفاتحة
+       - نصّ أبيض (#FFFFFF) وذهبي فاتح (#FDE68A) حصراً على الخلفيات الداكنة
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --accent: #1D4ED8;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --accent: #6D28D9;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --accent: #0F766E;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --accent: #0E7490;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-ok: #ECFDF5;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-ok: #065F46;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --border-amber: #FCD34D;
+      --border-ok: #6EE7B7;
+      --border-danger: #FDA4AF;
+
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ٢. التهيئة العامة والخطوط العربية
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      font-family: "Vazirmatn", "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.92;
+      overflow-x: hidden;
+    }
+
+    .classical {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.2em;
+      line-height: 2.15;
+      font-weight: 700;
+    }
+
+    /* عرض التاريخ الشمسي من اليمين إلى اليسار: يوم - شهر - سنة */
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    /* شعار إيتا الرسمي */
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+
+    .eitaa-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      display: block;
+      border-radius: 5px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       ٣. الشريط العلوي الثابت (صفّان، مطابق للنمط المعتمد)
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background-color: var(--border-soft);
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(to left, var(--dark-1), var(--gold));
+      transition: width 0.14s linear;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.08rem;
+      flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+
+    .brand-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1.4;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-top: 2px;
+    }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-body);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .mode-btn:hover {
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+    }
+
+    .mode-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px 8px;
+    }
+
+    .theme-dot {
+      width: 23px;
+      height: 23px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .theme-dot:hover { transform: scale(1.14); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.08); }
+
+    .font-btn {
+      padding: 3px 8px;
+      border-radius: 7px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 0 10px;
+      border-top: 1px solid var(--border-soft);
+      scrollbar-width: none;
+    }
+
+    .sub-nav::-webkit-scrollbar { display: none; }
+
+    .sub-nav a {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background-color: var(--bg-slate);
+      color: var(--text-primary);
+      border: 1px solid var(--border-soft);
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .sub-nav a:hover {
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border-color: var(--soft-border);
+    }
+
+    .sub-nav a.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+    }
+
+    /* =====================================================================
+       ٤. الواجهة الرئيسية (Hero) بنقش هندسي لطيف
+       ===================================================================== */
+    main {
+      padding: 24px 0 52px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: #E2E8F0;
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb .sep { color: var(--gold-light); font-weight: 900; }
+    .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hero-pill {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .hero-pill.gold {
+      background-color: var(--gold-light);
+      color: #0F172A;
+      border-color: var(--gold-light);
+    }
+
+    .hero-h1 {
+      font-size: 1.46rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.58;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 768px) { .hero-h1 { font-size: 1.98rem; } }
+    .hero-h1 span { color: var(--gold-light); }
+
+    .hero-lead {
+      font-size: 0.92rem;
+      color: #F1F5F9;
+      max-width: 920px;
+      margin-bottom: 20px;
+      line-height: 1.92;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .meta-card {
+      background-color: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(253, 230, 138, 0.32);
+      border-radius: 14px;
+      padding: 12px 15px;
+    }
+
+    .meta-label {
+      font-size: 0.74rem;
+      color: var(--gold-light);
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .meta-val {
+      font-size: 0.88rem;
+      color: #FFFFFF;
+      font-weight: 800;
+    }
+
+    .hero-axes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+
+    .hero-axis-card {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border-radius: 16px;
+      padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+
+    .hero-axis-card:hover { transform: translateY(-2px); }
+
+    .hero-axis-card h3 {
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: var(--heading);
+      margin-bottom: 6px;
+    }
+
+    .hero-axis-card p {
+      font-size: 0.82rem;
+      color: #334155;
+      line-height: 1.78;
+    }
+
+    /* =====================================================================
+       ٥. الأقسام والبطاقات والعناصر التفاعلية
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card);
+      color: var(--text-body);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+      scroll-margin-top: 138px;
+    }
+
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-header {
+      border-bottom: 2px solid var(--border-soft);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .sec-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border: 1px solid var(--soft-border);
+      margin-bottom: 8px;
+    }
+
+    .sec-badge.amber {
+      background-color: var(--bg-amber);
+      color: var(--gold-dark);
+      border-color: var(--border-amber);
+    }
+
+    .sec-badge.ok {
+      background-color: var(--bg-ok);
+      color: var(--text-ok);
+      border-color: var(--border-ok);
+    }
+
+    .sec-badge.danger {
+      background-color: var(--bg-danger);
+      color: var(--text-danger);
+      border-color: var(--border-danger);
+    }
+
+    .sec-title {
+      font-size: 1.32rem;
+      font-weight: 900;
+      color: var(--heading);
+      line-height: 1.48;
+    }
+
+    .sec-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white {
+      background-color: #FFFFFF;
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-soft {
+      background-color: var(--bg-soft);
+      color: #1E293B;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-theme {
+      background-color: var(--soft-bg);
+      color: #0F172A;
+      border: 2px solid var(--dark-2);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-ok {
+      background-color: var(--bg-ok);
+      color: #064E3B;
+      border: 2px solid var(--border-ok);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-amber {
+      background-color: var(--bg-amber);
+      color: #0F172A;
+      border: 2px solid var(--border-amber);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-danger {
+      background-color: var(--bg-danger);
+      color: #0F172A;
+      border: 2px solid #E11D48;
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-dark {
+      background: linear-gradient(135deg, var(--dark-1), var(--dark-2));
+      color: #FFFFFF;
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .box-dark h3 { color: var(--gold-light); }
+    .box-dark p { color: #F1F5F9; }
+
+    .quote-box {
+      background-color: #FFFFFF;
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      font-weight: 700;
+    }
+
+    .ref-pill {
+      display: inline-block;
+      margin-top: 6px;
+      font-family: "Vazirmatn", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--gold-dark);
+      background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* معرض الآيات بالتبويبات (بطاقة مستقلة لكل آية) */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .ev-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .ev-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 1.5px solid var(--border);
+      font-size: 0.81rem;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+
+    .ev-tab:hover {
+      background: var(--soft-bg);
+      border-color: var(--dark-2);
+      color: var(--heading);
+    }
+
+    .ev-tab.active {
+      background: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+    }
+
+    .ev-card {
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 2px solid var(--border);
+      outline: 1.5px solid var(--border-amber);
+      outline-offset: -7px;
+      border-radius: 20px;
+      padding: 24px 22px;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-md);
+      animation: evFadeIn 0.22s ease;
+    }
+
+    @keyframes evFadeIn {
+      from { opacity: 0.2; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .ev-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .ev-summary {
+      font-size: 1.05rem;
+      line-height: 2;
+      font-weight: 700;
+      color: #0F172A;
+      text-align: center;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-soft);
+      border-right: 5px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px 18px;
+      margin: 6px 0 12px;
+    }
+
+    .ev-arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: clamp(1.32rem, 2.3vw, 1.68rem);
+      line-height: 2.25;
+      font-weight: 700;
+      color: #0F172A;
+      text-align: center;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-soft);
+      border-right: 5px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 6px 0 12px;
+    }
+
+    .ev-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    /* التبويبات العامة */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.81rem;
+      font-weight: 800;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      background-color: var(--soft-bg);
+      color: var(--heading);
+      border-color: var(--dark-2);
+    }
+
+    .tab-btn.active {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-color: var(--dark-1);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+    }
+
+    /* مخطّط التدفق والشجرة */
+    .tree-root {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 14px 20px;
+      text-align: center;
+      font-weight: 800;
+      max-width: 680px;
+      margin: 0 auto 10px;
+    }
+
+    .tree-root span { color: var(--gold-light); }
+
+    .tree-arrow {
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+    }
+
+    .flow-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      align-items: center;
+      margin: 12px 0;
+    }
+
+    @media (min-width: 768px) {
+      .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; }
+    }
+
+    .flow-arrow {
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--gold-dark);
+    }
+
+    /* الجداول */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 0.86rem;
+    }
+
+    th {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      font-weight: 800;
+      padding: 11px 13px;
+      text-align: right;
+    }
+
+    td {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      padding: 10px 13px;
+      text-align: right;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td { background-color: #F8FAFC; }
+    td.cell-warn { background-color: #FFF1F2 !important; color: #9F1239; font-weight: 700; }
+
+    /* الأزرار */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      transition: all 0.18s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+    .btn-outline.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    /* الاختبار */
+    .quiz-opt {
+      width: 100%;
+      text-align: right;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--dark-2);
+      background-color: var(--soft-bg);
+      color: var(--heading);
+    }
+
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* استوديو الصور */
+    .studio-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 330px 1fr; } }
+
+    .slide-list-btn {
+      width: 100%;
+      text-align: right;
+      padding: 10px 13px;
+      margin-bottom: 7px;
+      border-radius: 12px;
+      background-color: var(--bg-slate);
+      color: #0F172A;
+      border: 2px solid var(--border);
+      font-size: 0.81rem;
+      font-weight: 800;
+      transition: all 0.2s ease;
+    }
+
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .studio-input {
+      width: 100%;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.83rem;
+      color: #0F172A;
+      background-color: #FFFFFF;
+      margin-top: 4px;
+    }
+
+    .canvas-stage {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    #slideCanvas {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .caption-area {
+      width: 100%;
+      min-height: 175px;
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: inherit;
+      font-size: 0.84rem;
+      line-height: 1.85;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      max-width: 390px;
+      z-index: 999;
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer {
+      background-color: var(--dark-1);
+      color: #FFFFFF;
+      border-top: 3px solid var(--gold);
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 0.86rem;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      align-items: center;
+    }
+
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- إشعار فوري -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== الشريط العلوي الثابت ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">٣٣</div>
+          <div>
+            <div class="brand-title">دروس البحث الخارج في علم الأصول — آية الله الشيخ محسن الأراكي (دام ظلّه) — المحاضرة ٣٣</div>
+            <div class="brand-sub">إعداد وتنظيم: الشيخ قادر بريسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            العرض البصري
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استوديو الصور
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <!-- شعار إيتا الرسمي مباشرةً قبل اسم القناة -->
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:#0F172A; font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <!-- ٤ سمات لونية (أزرق، بنفسجي، زمردي، كحلي) -->
+          <div class="tool-group" title="تغيير السمة اللونية (٤ سمات)">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="الأزرق اللازوردي"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="البنفسجي الأرجواني"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="الأخضر الزمردي"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="الكحلي الفيروزي"></button>
+          </div>
+
+          <div class="tool-group" title="تغيير حجم الخط">
+            <button type="button" id="fontDec" class="font-btn">أ-</button>
+            <button type="button" id="fontReset" class="font-btn">أ</button>
+            <button type="button" id="fontInc" class="font-btn">أ+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav" aria-label="التنقّل السريع بين المحاور">
+        <a href="#sec1" class="active" data-nav="sec1">١. الكلمة التمهيدية</a>
+        <a href="#sec2" data-nav="sec2">٢. تتمّة نقد التقسيم الأوّل</a>
+        <a href="#sec3" data-nav="sec3">٣. نقد التقسيم الثاني</a>
+        <a href="#sec4" data-nav="sec4">٤. الطريقية والمنجّزية</a>
+        <a href="#sec5" data-nav="sec5">٥. المختبر التفاعلي</a>
+        <a href="#sec6" data-nav="sec6">٦. اختبار المراجعة (٨ أسئلة)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== الوضع الأوّل: العرض البصري ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- الواجهة الرئيسية (Hero) -->
+    <section class="hero-card" id="top">
+      <div class="breadcrumb">
+        <span>المقدّمة السادسة: تقسيم مسائل علم الأصول</span><span class="sep">◄</span>
+        <span>نقد تقسيمَي الشهيد الصدر (قدّس الله روحه)</span><span class="sep">◄</span>
+        <span class="cur">تتمّة الإشكالات الخاصّة بالأوّل، ونقد الثاني، وتحليل المجعول الشرعي</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">دروس البحث الخارج في علم الأصول</span>
+        <span class="hero-pill gold">إعداد وتنظيم: الشيخ قادر بريسم</span>
+        <span class="hero-pill">المحاضرة ٣٣ | <span class="date-rtl"><span>٢٨</span> - <span>٠٩</span> - <span>١٤٠٥</span></span></span>
+        <span class="hero-pill eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">تتمّة الإشكالات على <span>تقسيمَي الشهيد الصدر</span> وتحليل المجعول الشرعي بين <span>الطريقية والمنجّزية والمعذّرية</span></h1>
+      <p class="hero-lead">
+        عرض شامل لمحاور المحاضرة: الكلمة التمهيدية في واجب البيان الشرعي وخطر الخضوع للطاغوت، ثمّ الإشكالات الثلاثة الخاصّة بالتقسيم الأوّل (اللفظية والشرعية، الأصول العقلية، والقطع)، فالإشكال على التقسيم الثاني (حقيقة «ذات الدليل» والآثار الثلاثة)، وختاماً تحليل المجعول الشرعي بين تفسيرَي الكفاية والنائيني.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">أستاذ البحث الخارج</div>
+          <div class="meta-val">آية الله الشيخ محسن الأراكي (دام ظلّه)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">إعداد وتنظيم</div>
+          <div class="meta-val">الشيخ قادر بريسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">موضع البحث والتاريخ</div>
+          <div class="meta-val">المحاضرة ٣٣ — <span class="date-rtl"><span>٢٨</span> - <span>٠٩</span> - <span>١٤٠٥</span></span></div>
+        </div>
+      </div>
+
+      <!-- ٣ بطاقات بيضاء تلخيصية بنصّ داكن صريح -->
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>١. واجب البيان الشرعي وخطر الطاغوت</h3>
+          <p>التأكيد على وجوب إبلاغ الأحكام المتّفق عليها عند الفتن، والإشارة إلى دلالات آية الميثاق وآيتَي الطاغوت، والتحذير من عاقبة الخضوع له وفق السنن الإلهية لا التنبّؤ.</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>٢. الإشكالات الثلاثة الخاصّة بالتقسيم الأوّل</h3>
+          <p>(١) اشتراك اللفظي والشرعي في الجعلية؛ (٢) إخراج الأصول العملية العقلية عن الدليل العقلي؛ (٣) إخراج مباحث القطع رغم ذاتية حجّيته.</p>
+        </a>
+        <a href="#sec3" class="hero-axis-card">
+          <h3>٣. نقد الثاني وتحليل المجعول الشرعي</h3>
+          <p>انتفاء الماهية للأمور الاعتبارية ومأزق الآثار الثلاثة (الدلالة، الدليلية، الحجّية)، وتحرير المجعول الشرعي بين الطريقية والمنجّزية والمعذّرية.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ١: الكلمة التمهيدية ==================== -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">القسم ١ — الكلمة التمهيدية</span>
+        <h2 class="sec-title">١. واجب البيان الشرعي وخطر الخضوع للطاغوت</h2>
+        <p class="sec-desc">مسؤولية إبلاغ الأحكام الإلهية المتّفق عليها عند اشتداد الفتن دون إصدار أوامر أو اجتهادات شخصية</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="box-white">
+          <span class="sec-badge">إبلاغ حكم الله لا رأي فردي</span>
+          <h3>طبيعة البيانات الشرعية عند الفتن</h3>
+          <p class="muted">أكّد الأستاذ انتفاء أيّ عذر للسكوت عن تبيين الأحكام الشرعية حينما يحتاج الناس إليها وحينما يُثار غبار الفتن في وجوههم. وأوضح أنّ البيانات الصادرة ليست أوامر أو نواهي ولا أحكاماً اجتهاديةً قائمةً على رأي فردي أو شخصي، وإنّما هي بيان لحكم الله سبحانه وتعالى الذي لا يختلف فيه اثنان واتّفق عليه الفقهاء، وفي مقدّمته حرمة طاعة الطاغوت الواردة في النصوص الصريحة في الكتاب العزيز زائداً على ما ورد في الروايات.</p>
+        </div>
+
+        <div class="box-danger">
+          <span class="sec-badge danger">قانون السنن الإلهية لا التنبّؤ</span>
+          <h3 style="color: var(--text-danger);">تحذير حول المشهد العراقي وعاقبة السكوت</h3>
+          <p>أوضح الأستاذ أنّ الحاكم الفعلي في العراق حاكمٌ نصبته الولايات المتّحدة خلافاً لخيار الشعب العراقي، وقد أُخذ عليه أن يطيعهم طاعةً مطلقةً. واستناداً إلى القوانين والسنن الإلهية الحاكمة بين الناس والمجتمعات (لا على أساس التنبّؤ)، حذّر من أنّ من يخضع للطاغوت ويستسلم له لن يرعى إلّاً ولا ذمّةً بين المؤمنين، وسينقلب على أولئك الذين سمّوا أنفسهم أعضاءً في الإطار الشيعي متى تمكّن من تنفيذ أوامر الولايات المتّحدة وجلب ثقتها، وسيأتي يوم يندم فيه الساكتون على سكوتهم؛ وختم بالدعاء بتخليص الشعب العراقي والمؤمنين من هذه الغمّة المفروضة عليهم.</p>
+        </div>
+      </div>
+
+      <!-- معرض الشواهد القرآنية الثلاثة بالتبويبات (مع النصّ القرآني الكامل والمصدر) -->
+      <div class="ev-gallery" id="evGalleryIntro" tabindex="0" aria-label="معرض الآيات القرآنية المستشهد بها في الكلمة التمهيدية">
+        <h3 style="color: var(--heading); margin-bottom: 10px;">الآيات القرآنية الثلاث المستشهد بها في التمهيد (كلّ تبويب يعرض آيةً واحدةً بنصّها ومصدرها):</h3>
+        <div id="evTabsIntro" class="ev-tabs" role="tablist"></div>
+        <div id="evCardIntro"></div>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ٢: تتمّة الإشكالات الخاصّة بالتقسيم الأوّل ==================== -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge danger">القسم ٢ — تتمّة نقد التقسيم الأوّل</span>
+        <h2 class="sec-title">٢. الإشكالات الثلاثة الخاصّة بالتقسيم الأوّل للشهيد الصدر (قدّس سرّه)</h2>
+        <p class="sec-desc">يقوم التقسيم الأوّل على <strong>التنوّع في الدليلية</strong> (في مقابل الثاني القائم على التنوّع في ذات الأدلّة)</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-d1="obj1">الإشكال ١: مقابلة اللفظي بالشرعي</button>
+        <button type="button" class="tab-btn" data-d1="obj2">الإشكال ٢: إخراج الأصول العملية العقلية</button>
+        <button type="button" class="tab-btn" data-d1="obj3">الإشكال ٣: إخراج مباحث القطع</button>
+      </div>
+      <div id="d1Panel" class="box-soft" style="margin-bottom: 18px;"></div>
+
+      <div class="grid-3">
+        <div class="box-white">
+          <span class="sec-badge danger">إشكال ١</span>
+          <h3>اشتراك اللفظي والشرعي في الجعلية</h3>
+          <p class="muted">الدلالة اللفظية جاعلها أهل اللغة عرفاً، والشرعية (كخبر الواحد الظنّي) جاعلها الشارع؛ فكلاهما جعليّ مقابل العقلي الذاتي.</p>
+        </div>
+        <div class="box-white">
+          <span class="sec-badge amber">إشكال ٢</span>
+          <h3>تجزئة العقليات دون موجب</h3>
+          <p class="muted">الاستلزامات العقلية والأصول العملية العقلية (كالتخيير والاحتياط) كلتاهما ذاتية غير مجعولة قائمة على البرهان العقلي.</p>
+        </div>
+        <div class="box-white">
+          <span class="sec-badge">إشكال ٣</span>
+          <h3>القطع أظهر دليل غير مجعول</h3>
+          <p class="muted">على مسلك الشيخ الأعظم الأنصاري (قدّس سرّه): حجّية القطع ذاتية لا تقبل الجعل إثباتاً ولا نفياً، فموضعه ضمن غير الجعليات.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ٣: الإشكالات الخاصّة بالتقسيم الثاني ==================== -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">القسم ٣ — نقد التقسيم الثاني</span>
+        <h2 class="sec-title">٣. الإشكالات الخاصّة بالتقسيم الثاني: تحرير المراد بـ«ذات الدليل»</h2>
+        <p class="sec-desc">ترديد المنهج بين إرادة «الماهية الحقيقية» وإرادة «الآثار الأصولية الاعتبارية الثلاثة»</p>
+      </div>
+
+      <div class="tree-root">
+        المعيار المطروح في التقسيم الثاني للشهيد الصدر: <span>«نوع ذات الدليل»</span>
+      </div>
+      <div class="tree-arrow">▼</div>
+
+      <div class="tabs-bar" style="justify-content: center;">
+        <button type="button" class="tab-btn active" data-d2="mahiyyah">الاحتمال الأوّل: «الماهية» الحقيقية (مثال الماء وخبر الواحد)</button>
+        <button type="button" class="tab-btn" data-d2="athar">الاحتمال الثاني: «الآثار الأصولية الثلاثة» ومأزق الإخراج</button>
+      </div>
+      <div id="d2Panel" class="box-soft" style="margin-bottom: 18px;"></div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الأثر الأصولي للدليل</th>
+              <th>حقيقته ومجال بحثه</th>
+              <th>شواهد المحاضرة</th>
+              <th>الإشكال إذا جُعل مناطاً للتقسيم الثاني</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>١. الدلالة</strong></td>
+              <td>ضوابط دلالة الألفاظ على معانيها (مباحث الألفاظ)</td>
+              <td>ظهور الأمر في الوجوب، وظهور النهي في الحرمة</td>
+              <td class="cell-warn">يُخرج مباحث الحجج والأمارات والأصول العملية</td>
+            </tr>
+            <tr>
+              <td><strong>٢. إثبات الدليلية</strong></td>
+              <td>كون الشيء دليلاً على الحكم الشرعي لا مجرّد خبر</td>
+              <td>دليلية خبر الواحد على الحكم الشرعي</td>
+              <td>لا يستوعب مطلق الدليل غير الحجّة عند تجريده عن الجعل</td>
+            </tr>
+            <tr>
+              <td><strong>٣. الحجّية</strong></td>
+              <td>اعتبار الشارع للدليلية وجعله الدليل حجّةً نافذةً</td>
+              <td>مقابل غير الحجّة: القياس الظنّي، طيران الطير، الرؤيا</td>
+              <td class="cell-warn">يُخرج مباحث الألفاظ والدلالة</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ٤: تحليل المجعول الشرعي ==================== -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">القسم ٤ — تحرير حقيقة الحجّية والمجعول الشرعي</span>
+        <h2 class="sec-title">٤. تحليل المجعول الشرعي بين «الطريقية» و«المنجّزية» و«المعذّرية»</h2>
+        <p class="sec-desc">توضيح مراد الشهيد الصدر من اختلاف سنخ المجعول الشرعي في الأمارات والأصول العملية</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <div class="box-white">
+          <span class="sec-badge amber">التفسير الأوّل للحجّية</span>
+          <h3>مسلك صاحب الكفاية (رح)</h3>
+          <p>يرى أنّ حقيقة الحجّية هي <strong>المنجّزية والمعذّرية</strong> نفسهما.</p>
+          <div class="quote-box" style="font-size: 0.86rem;">
+            <strong>تحقيق الأستاذ:</strong> إذا فُسّرت المنجّزية بحكم العقل باستحقاق العقاب عند المخالفة، كانت أثراً عقلياً لا يقبل الجعل الشرعي.
+          </div>
+        </div>
+
+        <div class="box-theme">
+          <span class="sec-badge">التفسير الثاني للحجّية</span>
+          <h3>مسلك المحقّق النائيني (رح)</h3>
+          <p>يرى أنّ حقيقة الحجّية هي <strong>الطريقية</strong>؛ فجعل الحجّية للأمارة يعني اعتبارها طريقاً إلى المؤدّى أو علماً تعبّدياً.</p>
+          <div class="quote-box" style="font-size: 0.86rem;">
+            <strong>تحقيق الأستاذ:</strong> الذي يجعله الشارع في الأمارات هو <strong>الطريقية</strong>، وحينئذٍ يحكم العقل باستحقاق العقاب على المخالفة وعدم استحقاقه على المطابقة.
+          </div>
+        </div>
+      </div>
+
+      <div class="box-soft" style="margin-bottom: 16px;">
+        <h3 style="color: var(--heading); margin-bottom: 8px;">التسلسل التحليلي للمجعول الشرعي والحكم العقلي:</h3>
+        <div class="flow-row">
+          <div class="box-white" style="text-align: center;">
+            <span class="sec-badge">١. فعل الشارع (مجعول شرعي)</span>
+            <p style="font-weight: 800; color: var(--heading);">جعل «الطريقية»</p>
+            <p class="muted" style="font-size: 0.82rem;">اعتبار خبر الواحد طريقاً إلى المؤدّى</p>
+          </div>
+          <div class="flow-arrow">⬅</div>
+          <div class="box-amber" style="text-align: center;">
+            <span class="sec-badge amber">٢. فعل العقل (حكم عقلي)</span>
+            <p style="font-weight: 800; color: var(--gold-dark);">المنجّزية والمعذّرية</p>
+            <p class="muted" style="font-size: 0.82rem;">استحقاق العقاب عند المخالفة وعدمه عند المطابقة</p>
+          </div>
+          <div class="flow-arrow">⇄</div>
+          <div class="box-ok" style="text-align: center;">
+            <span class="sec-badge ok">٣. حال الأصل العملي</span>
+            <p style="font-weight: 800; color: var(--text-ok);">المعذّرية العملية (الوظيفة)</p>
+            <p style="font-size: 0.82rem;">إذنٌ بالارتكاب عند الشكّ بلا عقاب ولو خالف الواقع</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="box-dark">
+        <h3>الخلاصة التحريرية وختام المحاضرة</h3>
+        <p>يلزم عند تقسيم الدليل إلى مجعول وغير مجعول تحرير نوع الأثر المجعول شرعاً بدقّة: ففي <strong>الأمارات</strong> هو الطريقية التي يتنجّز بها الواقع المجهول عقلاً عند مخالفتها؛ وفي <strong>الأصول العملية</strong> كالبراءة الشرعية هو الوظيفة العملية والمعذّرية، أي الترخيص العملي في ارتكاب محتمل الحرمة مع عدم استحقاق العقاب وإن طابق الحرام الواقعي. (مع ملاحظة ورود مداخلة جانبية من أحد الطلاب، وسيُستكمل البحث في الجلسة القادمة إن شاء الله).</p>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ٥: المختبر التفاعلي ==================== -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">القسم ٥ — المختبر التفاعلي التطبيقي</span>
+        <h2 class="sec-title">٥. مصنّف الأدلّة الأصولية ومحاكي الطريقية والمعذّرية</h2>
+        <p class="sec-desc">أداتان تفاعليتان لتثبيت التمييز بين الماهية والاعتبار، وبين الذاتي والجَعلي، وبين الطريقية والمعذّرية</p>
+      </div>
+
+      <!-- الأداة أ: مصنّف الأدلّة والمباحث -->
+      <div class="box-soft" style="margin-bottom: 22px;">
+        <span class="sec-badge amber">الأداة أ — مصنّف الأدلّة والمباحث الأصولية (٦ حالات)</span>
+        <h3>اختر عنصراً أصولياً لمعاينة تشخيصه وفق نقد الأستاذ للتقسيمين:</h3>
+        <div id="clsTabs" class="tabs-bar" style="margin-top: 10px;"></div>
+        <div id="clsOutput"></div>
+      </div>
+
+      <!-- الأداة ب: محاكي الأمارة مقابل الأصل العملي -->
+      <div class="box-soft">
+        <span class="sec-badge">الأداة ب — محاكي استحقاق العقاب (الطريقية مقابل المعذّرية)</span>
+        <h3>غيّر الخيارات الثلاثة لمعرفة النتيجة العملية عند موافقة الواقع أو مخالفته:</h3>
+        <div class="grid-3" style="margin: 12px 0;">
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">١. نوع الحجّة</div>
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-msim="kind:amara">أمارة (خبر واحد على الوجوب)</button>
+              <button type="button" class="btn btn-outline" data-msim="kind:asl">أصل عملي (براءة شرعية عن الحرمة)</button>
+            </div>
+          </div>
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">٢. حال الواقع المجهول</div>
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-msim="reality:match">الواقع مطابق للأمارة / محرّم ضدّ البراءة</button>
+              <button type="button" class="btn btn-outline" data-msim="reality:diff">الواقع مخالف للأمارة / مباح موافق للبراءة</button>
+            </div>
+          </div>
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">٣. عمل المكلّف</div>
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              <button type="button" class="btn btn-outline active" data-msim="act:follow">موافقة الدليل (امتثال / عمل بالبراءة)</button>
+              <button type="button" class="btn btn-outline" data-msim="act:violate">مخالفة الدليل (ترك الواجب / ترك الرخصة)</button>
+            </div>
+          </div>
+        </div>
+        <div id="msimResult"></div>
+      </div>
+    </section>
+
+    <!-- ==================== القسم ٦: اختبار المراجعة (٨ أسئلة) ==================== -->
+    <section id="sec6" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+        <div>
+          <span class="sec-badge ok">القسم ٦ — التقييم الذاتي</span>
+          <h2 class="sec-title">٦. اختبار المراجعة الشامل (٨ أسئلة اختيار من متعدّد)</h2>
+          <p class="sec-desc">تصحيح فوري مع بيان الشرح العلمي وبطاقة نتيجة ختامية</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0; font-size:0.84rem;">النتيجة: ٠ من ٨</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">إعادة الاختبار</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== الوضع الثاني: استوديو الصور أوفلاين ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-header">
+        <span class="sec-badge amber">استوديو محلي بالكامل بدون إنترنت — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استوديو تصدير الصور — ٨ شرائح جاهزة للمنشور (٤:٥) والقصّة (٩:١٦)</h2>
+        <p class="sec-desc">متوافق تلقائياً مع السمات الأربع، مع شعار إيتا الرسمي قبل @doros_araki، وتاريخ اختياري (يوم - شهر - سنة) ورمز QR اختياري.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">٤:٥ (منشور)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">٩:١٦ (قصّة)</button>
+          </div>
+
+          <div id="slideList"></div>
+
+          <!-- تاريخ شمسي اختياري (يوم - شهر - سنة) -->
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800; color:var(--heading);">تاريخ المحاضرة (يوم - شهر - سنة):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="٢٨ - ٠٩ - ١٤٠٥" placeholder="مثال: ٢٨ - ٠٩ - ١٤٠٥" />
+          </div>
+
+          <!-- رمز QR اختياري -->
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px; color:var(--heading);">إضافة اختيارية لرمز QR Code:</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer; padding:7px 12px; font-size:0.79rem;">رفع صورة QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="padding:7px 12px; font-size:0.79rem;">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.74rem; margin-top:5px;">غير مضاف (اختياري)</div>
+          </div>
+
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">تحميل هذه الشريحة (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">تحميل جميع الشرائح الثماني</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color: var(--heading);">النصّ التوضيحي الجاهز لقناة (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">نسخ النصّ</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== التذييل ==================== -->
+  <footer>
+    <div><strong>دروس البحث الخارج في علم الأصول — آية الله الشيخ محسن الأراكي (دام ظلّه) — المحاضرة ٣٣ | التاريخ: <span class="date-rtl"><span>٢٨</span> - <span>٠٩</span> - <span>١٤٠٥</span></span></strong></div>
+    <div>إعداد وتنظيم: الشيخ قادر بريسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== البرمجة التفاعلية الآمنة ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toAr = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+
+      // مسار شعار إيتا البرتقالي الرسمي
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = {
+        theme: 'sapphire',
+        fontScale: 1,
+        view: 'info',
+        introIdx: 0,
+        d1: 'obj1',
+        d2: 'mahiyyah',
+        clsKey: 'khabar',
+        msim: { kind: 'amara', reality: 'match', act: 'follow' },
+        qAnswered: {},
+        qScore: 0,
+        studioRatio: '4:5',
+        slideIdx: 0,
+        qrImg: null,
+        customDate: '٢٨ - ٠٩ - ١٤٠٥'
+      };
+
+      /* ---------- دوال مساعدة آمنة ---------- */
+      let toastTimer = null;
+      function toast(msg) {
+        const el = $('#toast');
+        const txt = $('#toastText');
+        if (!el || !txt) return;
+        txt.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+      }
+
+      function safeGet(k, fb) {
+        try {
+          const v = localStorage.getItem(k);
+          return v !== null ? v : fb;
+        } catch (e) {
+          return fb;
+        }
+      }
+
+      function safeSet(k, v) {
+        try {
+          localStorage.setItem(k, v);
+        } catch (e) {
+          /* ignore storage quota errors */
+        }
+      }
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00';
+        rr(ctx, 0, 0, size, size, size * 0.26);
+        ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') {
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fill(new Path2D(EITAA_PATH_D));
+        }
+        ctx.restore();
+      }
+
+      function drawShamsiDateRTL(ctx, text, rightX, y) {
+        ctx.save();
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.fillText(text, rightX, y);
+        ctx.restore();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lineH) {
+        const words = String(text).split(' ');
+        let line = '';
+        let curY = y;
+        for (let i = 0; i < words.length; i++) {
+          const test = line ? line + ' ' + words[i] : words[i];
+          if (ctx.measureText(test).width > maxW && line) {
+            ctx.fillText(line, x, curY);
+            line = words[i];
+            curY += lineH;
+          } else {
+            line = test;
+          }
+        }
+        if (line) {
+          ctx.fillText(line, x, curY);
+          curY += lineH;
+        }
+        return curY;
+      }
+
+      /* ---------- السمة والخط والتبديل بين الوضعين ---------- */
+      function applyTheme(t) {
+        const valid = ['sapphire', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(t) ? t : 'sapphire';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.themeBtn === state.theme);
+        });
+        safeSet('ua33_theme', state.theme);
+        if (state.view === 'studio') drawCurrentSlide();
+      }
+
+      function applyFont(scale) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(scale) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('ua33_font', String(clamped));
+      }
+
+      function switchView(v) {
+        state.view = v;
+        const info = $('#viewInfo');
+        const studio = $('#viewStudio');
+        const subNav = $('#subNav');
+        const bInfo = $('#btnViewInfo');
+        const bStudio = $('#btnViewStudio');
+        if (bInfo) bInfo.classList.toggle('active', v === 'info');
+        if (bStudio) bStudio.classList.toggle('active', v === 'studio');
+
+        if (v === 'info') {
+          if (info) info.classList.remove('hidden');
+          if (studio) studio.classList.add('hidden');
+          if (subNav) subNav.classList.remove('hidden');
+        } else {
+          if (info) info.classList.add('hidden');
+          if (studio) studio.classList.remove('hidden');
+          if (subNav) subNav.classList.add('hidden');
+          renderSlideList();
+          drawCurrentSlide();
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar');
+          if (!bar) return;
+          const st = window.scrollY;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + '%';
+        });
+
+        const secs = $$('main > section.card-section');
+        if (typeof IntersectionObserver !== 'undefined' && secs.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.view !== 'info') return;
+            entries.forEach((en) => {
+              if (en.isIntersecting) {
+                $$('#subNav a').forEach((a) => {
+                  a.classList.toggle('active', a.dataset.nav === en.target.id);
+                });
+              }
+            });
+          }, { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 });
+          secs.forEach((s) => io.observe(s));
+        }
+      }
+
+      /* ---------- القسم ١: معرض الآيات القرآنية الثلاث بنصّها الكامل ومصادرها ---------- */
+      const introVerses = [
+        {
+          tab: '١. آية الميثاق (آل عمران: ١٨٧)',
+          badge: 'الآية ١ — واجب البيان وعدم الكتمان',
+          ayah: '﴿وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ الَّذِينَ أُوتُوا الْكِتَابَ لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ فَنَبَذُوهُ وَرَاءَ ظُهُورِهِمْ وَاشْتَرَوْا بِهِ ثَمَناً قَلِيلاً فَبِئْسَ مَا يَشْتَرُونَ﴾',
+          ref: 'سورة آل عمران، الآية ١٨٧',
+          note: 'استهلّ بها الأستاذ المحاضرة متسائلاً: «ما الذي يعذرنا أن لا نبيّن الأحكام الشرعية حينما يحتاج الناس إليها، وحينما يُثار غبار الفتن في وجوه الناس؟»'
+        },
+        {
+          tab: '٢. التحاكم إلى الطاغوت (النساء: ٦٠)',
+          badge: 'الآية ٢ — حرمة طاعة الطاغوت',
+          ayah: '﴿أَلَمْ تَرَ إِلَى الَّذِينَ يَزْعُمُونَ أَنَّهُمْ آمَنُوا بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ يُرِيدُونَ أَنْ يَتَحَاكَمُوا إِلَى الطَّاغُوتِ وَقَدْ أُمِرُوا أَنْ يَكْفُرُوا بِهِ...﴾',
+          ref: 'سورة النساء، الآية ٦٠',
+          note: 'علّق الأستاذ مستنكراً الغفلة عن صراحتها: «لمن نزلت هذه الآية؟ نزلت للملائكة أو الجنّ، أم نزلت لنا نحن البشر؟» وهي دليل صريح على حرمة طاعة الطاغوت المتّفق عليها بين الفقهاء.'
+        },
+        {
+          tab: '٣. ولاية الله وولاية الطاغوت (البقرة: ٢٥٧)',
+          badge: 'الآية ٣ — تقابل الولايتين',
+          ayah: '﴿اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُمْ مِنَ الظُّلُمَاتِ إِلَى النُّورِ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُمْ مِنَ النُّورِ إِلَى الظُّلُمَاتِ أُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ﴾',
+          ref: 'سورة البقرة، الآية ٢٥٧',
+          note: 'تؤكّد الآية التباين الجوهري بين ولاية الله وولاية الطاغوت، وهو ما يرتكز عليه تحذير الأستاذ من عاقبة الخضوع والاستسلام للطاغوت وفق السنن الإلهية.'
+        }
+      ];
+
+      function renderIntroGallery() {
+        const tabs = $('#evTabsIntro');
+        const card = $('#evCardIntro');
+        if (!tabs || !card) return;
+        const cur = introVerses[state.introIdx] || introVerses[0];
+
+        tabs.innerHTML = introVerses.map((v, i) =>
+          '<button type="button" role="tab" aria-selected="' + (i === state.introIdx ? 'true' : 'false') + '" class="ev-tab ' + (i === state.introIdx ? 'active' : '') + '" data-iv="' + i + '">' + v.tab + '</button>'
+        ).join('');
+
+        card.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top">' +
+                '<span class="badge sec-badge amber" style="margin:0;">' + cur.badge + '</span>' +
+                '<span class="ref-pill" style="margin:0;">' + cur.ref + '</span>' +
+              '</div>' +
+              '<div class="ev-arabic">' + cur.ayah + '</div>' +
+              '<p class="muted" style="text-align:center; font-size:0.9rem;">' + cur.note + '</p>' +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="ivPrev" class="btn btn-outline">→ السابق</button>' +
+              '<span style="font-weight:800; color:var(--heading); font-size:0.84rem;">' + toAr(state.introIdx + 1) + ' من ' + toAr(introVerses.length) + '</span>' +
+              '<button type="button" id="ivNext" class="btn btn-outline">التالي ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabs.querySelectorAll('[data-iv]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.introIdx = Number(b.dataset.iv);
+            renderIntroGallery();
+          });
+        });
+
+        const prevBtn = $('#ivPrev');
+        const nextBtn = $('#ivNext');
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            state.introIdx = (state.introIdx + introVerses.length - 1) % introVerses.length;
+            renderIntroGallery();
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            state.introIdx = (state.introIdx + 1) % introVerses.length;
+            renderIntroGallery();
+          });
+        }
+      }
+
+      /* ---------- القسم ٢: الإشكالات الثلاثة الخاصّة بالتقسيم الأوّل ---------- */
+      const d1Data = {
+        obj1: {
+          badge: 'الإشكال الأوّل الخاصّ بالتقسيم الأوّل',
+          title: 'عدم تمامية جعل الدليل اللفظي قسيماً للدليل الشرعي',
+          body:
+            '<div class="grid-2" style="margin-top:10px;">' +
+              '<div class="box-white">' +
+                '<span class="sec-badge danger">الشقّ الأوّل: بلحاظ نوع ذات الدليل</span>' +
+                '<p>لو أُريد بالتمييز كون الدليل لفظياً أم غير لفظي، فإنّ الفارق بين الدليل اللفظي والدليل الشرعي غير بيّن؛ لأنّ الغالب في الدليل الشرعي أن يكون لفظاً أيضاً، فلا يصحّ جعل أحدهما قسيماً للآخر.</p>' +
+              '</div>' +
+              '<div class="box-white">' +
+                '<span class="sec-badge amber">الشقّ الثاني: بلحاظ نوع العلاقة السببية (الدليلية)</span>' +
+                '<p>إذا كان مناط التقسيم مقابلة الدليلية <strong>الذاتية العقلية</strong> بـ<strong>الجعلية</strong>، فإنّ الألفاظ (جعل عرف أهل اللغة) والدليل الشرعي كخبر الواحد الظنّي (جعل الشارع، حيث نقطع بحجّيته وجعله فيؤول دليلاً قطعياً) <strong>يشتركان معاً في الجعلية</strong>، فيكون جعلهما قسيمين متقابلين غير منهجي.</p>' +
+              '</div>' +
+            '</div>'
+        },
+        obj2: {
+          badge: 'الإشكال الثاني الخاصّ بالتقسيم الأوّل',
+          title: 'إخراج الأصول العملية العقلية عن قسم الدليل العقلي',
+          body:
+            '<p>فرّق الشهيد الصدر أوّلاً بين «الأدلّة» (مقسَّمة إلى لفظية وشرعية وعقلية) و«الأصول»، ثمّ قسّم الأصول إلى شرعية (كالبراءة) و<strong>عقلية</strong> (كأصل التخيير وأصل الاحتياط العقلي)؛ فخرجت الأصول العقلية من قسم الدليل العقلي!</p>' +
+            '<div class="quote-box" style="margin-top:10px;"><strong>نقد الأستاذ:</strong> إذا كان مناط كون الدليل عقلياً هو ذاتية الدليلية وعدم مجعوليتها، فكما تُعدّ الاستلزامات العقلية أدلّةً عقليةً، كذلك الأصول العملية العقلية أدلّة عقلية؛ لاشتراك المجموعتين في السببية العقلية والبرهان العقلي الذاتي.</div>'
+        },
+        obj3: {
+          badge: 'الإشكال الثالث الخاصّ بالتقسيم الأوّل',
+          title: 'إخراج مباحث القطع إلى «مبادئ الأصول»',
+          body:
+            '<p>أخرج الشهيد الصدر مباحث القطع من مسائل علم الأصول وجعلها من المبادئ؛ والحال أنّ من قطع بتكليفه الشرعي وسُئل عن دليله أجاب بأنّ دليله هو <strong>القطع</strong>، وحتى الدليل القطعي إنّما يستمدّ دليليته من كونه مقطوعاً به.</p>' +
+            '<div class="quote-box" style="margin-top:10px;"><strong>تحقيق الأستاذ (مع الاستشهاد بالشيخ الأنصاري):</strong> بتعبير الشيخ الأعظم الأنصاري (قدّس سرّه)، حجّية القطع ذاتية لا يتعلّق بها الجعل إثباتاً ولا نفياً. فما دام التقسيم قائماً على المجعول وغير المجعول، كان ينبغي إدراج مباحث القطع ضمن الأدلّة غير الجعلية، ثمّ تقسيم الجعلية إلى شرعية ولفظية.</div>'
+        }
+      };
+
+      function renderD1() {
+        const panel = $('#d1Panel');
+        if (!panel) return;
+        $$('[data-d1]').forEach((b) => b.classList.toggle('active', b.dataset.d1 === state.d1));
+        const d = d1Data[state.d1];
+        panel.innerHTML = '<span class="sec-badge danger">' + d.badge + '</span><h3>' + d.title + '</h3>' + d.body;
+      }
+
+      /* ---------- القسم ٣: نقد التقسيم الثاني («ذات الدليل») ---------- */
+      const d2Data = {
+        mahiyyah: {
+          badge: 'الاحتمال الأوّل: إرادة الماهية الحقيقية',
+          title: 'الأمور الاعتبارية ذهنية محضة لا ماهية لها بالمعنى الحقيقي',
+          body:
+            '<div class="grid-2" style="margin-top:10px;">' +
+              '<div class="box-white">' +
+                '<span class="sec-badge">ذوات الموجودات الخارجية (مثال الماء والإنسان والحجر)</span>' +
+                '<p>توجد خارج الذهن قبل تصوّرها؛ وعند تصوّرها نحضر <strong>ماهيتها</strong> في الذهن، فتتّحد الصورة الذهنية مع الماء الخارجي في الماهية وتختلف عنه في الوجود والآثار الخارجية (مثل رفع العطش والسيولة والرطوبة).</p>' +
+              '</div>' +
+              '<div class="box-danger">' +
+                '<span class="sec-badge danger">الأمور الاعتبارية (مثال خبر الواحد الحجّة)</span>' +
+                '<p>الدليلية والحجّية أمران ذهنيان اعتباريان؛ فلا فرق في الوجود الخارجي بين خبر واحدٍ حجّةٍ وخبر واحدٍ ليس بحجّة. وإنّما جاءت الحجّية المنجّزة والمعذّرة من جعل الشارع واعتقادنا به، فليس لها ماهية حقيقية تُراد بلفظ «ذات الدليل».</p>' +
+              '</div>' +
+            '</div>'
+        },
+        athar: {
+          badge: 'الاحتمال الثاني: إرادة الآثار الأصولية الاعتبارية',
+          title: 'مأزق الإخراج عند لحاظ أحد الآثار الثلاثة للدليل',
+          body:
+            '<p>إن أُريد بـ«ذات الدليل» الدليلُ بما يترتّب عليه من أثرٍ أصولي (كخبر الواحد أو ظاهر القرآن بما هما حجّتان)، فإنّ الآثار المهمّة أصولياً ثلاثة: <strong>الدلالة</strong>، و<strong>إثبات الدليلية</strong>، و<strong>الحجّية</strong> (احترازاً عمّا ثبتت دليليته بلا حجّية كالقياس الظنّي وطيران الطير والرؤيا).</p>' +
+            '<div class="grid-2" style="margin-top:10px;">' +
+              '<div class="box-amber"><strong>لوحظ أثر «الدلالة»:</strong> تخرج مباحث الحجج والأمارات والأصول العملية، إذ لا يُبحث فيها عن قوانين الدلالة اللفظية.</div>' +
+              '<div class="box-danger"><strong>لوحظ أثر «الحجّية»:</strong> تخرج مباحث الألفاظ والدلالة، إذ لا يُبحث فيها عن جعل الحجّية.</div>' +
+            '</div>'
+        }
+      };
+
+      function renderD2() {
+        const panel = $('#d2Panel');
+        if (!panel) return;
+        $$('[data-d2]').forEach((b) => b.classList.toggle('active', b.dataset.d2 === state.d2));
+        const d = d2Data[state.d2];
+        panel.innerHTML = '<span class="sec-badge amber">' + d.badge + '</span><h3>' + d.title + '</h3>' + d.body;
+      }
+
+      /* ---------- القسم ٥ (الأداة أ): مصنّف الأدلّة والمباحث ---------- */
+      const clsData = {
+        khabar: {
+          tab: 'خبر الواحد',
+          kind: 'دليل جعلي شرعي (أمارة)',
+          nature: 'ظنّي بذاته لا يفيد القطع، ويصبح قطعياً بحجّيته عبر القطع بجعل الشارع طريقيته إلى المؤدّى.',
+          sadr: 'في التقسيم الأوّل: قُسِّم مع الشرعيات في مقابل اللفظيات. وفي الثاني: من الأمارات.',
+          critique: 'يشترك مع الدليل اللفظي في الجعلية؛ وحجّيته اعتبار ذهني لا ماهية خارجية، ومجعوله الشرعي هو الطريقية لا المنجّزية العقلية.'
+        },
+        lafz: {
+          tab: 'ظهور الأمر والنهي',
+          kind: 'دليل جعلي لغوي عرفي (مبحث دلالة)',
+          nature: 'دليلية وضعية جاعلها عرف أهل اللغة (ظهور الأمر في الوجوب والنهي في الحرمة).',
+          sadr: 'في التقسيم الأوّل: وُضع قسيماً للدليل الشرعي. وفي الثاني: يُعالج ضمن الدليل الشرعي اللفظي.',
+          critique: 'لا يصحّ جعله قسيماً للشرعي مع اشتراكهما في الجعلية؛ ولو قُصد بذات الدليل «الحجّية» لخرجت مباحث الدلالة عنه.'
+        },
+        aql_istilzam: {
+          tab: 'الاستلزامات العقلية',
+          kind: 'دليل عقلي ذاتي غير مجعول',
+          nature: 'دليلية قائمة على البرهان والسببية العقلية الذاتية دون جعل شرعي أو وضعي.',
+          sadr: 'مُدرجة ضمن قسم الأدلّة العقلية في كلا التقسيمين.',
+          critique: 'تُعدّ من غير الجعليات؛ والخلل في التقسيم الأوّل إنّما هو إخراج نظائرها (الأصول العقلية والقطع) عن هذا الحقل.'
+        },
+        aql_asl: {
+          tab: 'التخيير والاحتياط العقلي',
+          kind: 'أصل عملي عقلي (دليل ذاتي غير مجعول)',
+          nature: 'قائم على البرهان والسببية العقلية الذاتية كالاستلزامات العقلية تماماً.',
+          sadr: 'في التقسيم الأوّل: وُضع في قسم «الأصول العملية» خارج قسم «الدليل العقلي»!',
+          critique: 'إخراجه عن الدليل العقلي غير منهجي ما دام مناط العقلية هو الدليلية الذاتية غير المجعولة.'
+        },
+        qat: {
+          tab: 'مباحث القطع',
+          kind: 'دليل ذو حجّية ذاتية غير مجعولة',
+          nature: 'حجّيته ذاتية لا تقبل الجعل الشرعي إثباتاً ولا نفياً (الشيخ الأعظم الأنصاري).',
+          sadr: 'أُخرج في التقسيم الأوّل إلى «مبادئ الأصول» خارج مسائل العلم.',
+          critique: 'ما دام التقسيم دائراً بين المجعول وغير المجعول، فالأصل إدراج القطع في غير الجعليات لأنّه أظهر مصداق لها.'
+        },
+        qiyas: {
+          tab: 'القياس / طيران الطير / الرؤيا',
+          kind: 'أمارة أو دلالة فاقدة للحجّية الشرعية',
+          nature: 'قد يثبت لها أثر «الدليلية الظنّية» أو التنبّؤ العرفي، لكنّه مجرّد عن الحجّية الشرعية.',
+          sadr: 'خارجة عن الأدلّة المعتبرة أصولياً.',
+          critique: 'دليل واضح على التفريق الدقيق بين مجرّد «الدليلية» وبين «الحجّية» المعتبَرة شرعاً في علم الأصول.'
+        }
+      };
+
+      function renderCls() {
+        const tabs = $('#clsTabs');
+        const out = $('#clsOutput');
+        if (!tabs || !out) return;
+        tabs.innerHTML = Object.keys(clsData).map((k) =>
+          '<button type="button" class="tab-btn ' + (k === state.clsKey ? 'active' : '') + '" data-cls="' + k + '">' + clsData[k].tab + '</button>'
+        ).join('');
+        const d = clsData[state.clsKey];
+        out.innerHTML =
+          '<div class="grid-2">' +
+            '<div class="box-white"><span class="sec-badge">التصنيف الدقيق</span><h3>' + d.kind + '</h3><p class="muted">' + d.nature + '</p></div>' +
+            '<div class="box-amber"><span class="sec-badge amber">موقعه وملاحظة الأستاذ</span><p><strong>في التقسيمين:</strong> ' + d.sadr + '</p><p style="margin-top:6px;"><strong>التشخيص النقدي:</strong> ' + d.critique + '</p></div>' +
+          '</div>';
+        tabs.querySelectorAll('[data-cls]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.clsKey = b.dataset.cls;
+            renderCls();
+          });
+        });
+      }
+
+      /* ---------- القسم ٥ (الأداة ب): محاكي الطريقية والمعذّرية ---------- */
+      function renderMSim() {
+        const out = $('#msimResult');
+        if (!out) return;
+        $$('[data-msim]').forEach((b) => {
+          const [k, v] = b.dataset.msim.split(':');
+          b.classList.toggle('active', state.msim[k] === v);
+        });
+
+        const { kind, reality, act } = state.msim;
+        let cls = 'box-ok';
+        let badge = 'حكم العقل والشرع';
+        let title = '';
+        let desc = '';
+
+        if (kind === 'amara') {
+          if (reality === 'match' && act === 'follow') {
+            badge = 'امتثال وموافقة للواقع ✔';
+            title = 'لا عقاب — براءة ذمّة وموافقة للواقع';
+            desc = 'الشارع جعل خبر الواحد طريقاً إلى المؤدّى، والمكلّف قد امتثل وصادف الواجب الواقعي فله أجر الطاعة ولا عقاب عليه.';
+          } else if (reality === 'match' && act === 'violate') {
+            cls = 'box-danger';
+            badge = 'تنجّز الواقع واستحقاق العقاب ✖';
+            title = 'يستحقّ المكلّف العقاب!';
+            desc = 'لأنّ الأمارة كانت مطابقةً للواقع، فقد نجّزت الواقع المجهول بفضل الطريقية المجعولة شرعاً؛ فمخالفتها توجب حكم العقل باستحقاق العقاب.';
+          } else if (reality === 'diff' && act === 'follow') {
+            badge = 'معذّرية الطريقية ✔';
+            title = 'معذور ولا يستحقّ العقاب';
+            desc = 'اعتبار الشارع لخبر الواحد طريقاً يجعله حجّةً معذّرةً عند عدم المطابقة للواقع، فلا يعاقب العقل من سلك الطريق المجعول.';
+          } else {
+            cls = 'box-amber';
+            badge = 'عدم مطابقة الواقع (بحث التجرّي)';
+            title = 'لا عقاب على مخالفة الواقع لعدم وجوده واقعاً';
+            desc = 'بما أنّ الفعل لم يكن واجباً في الواقع، لم تقع مخالفة للحكم الواقعي؛ أمّا من حيث التجرّي على الدليل المنجّز فموكول إلى مبحث التجرّي.';
+          }
+        } else {
+          if (reality === 'match' && act === 'follow') {
+            badge = 'معذّرية الأصل العملي ✔';
+            title = 'لا يستحقّ العقاب رغم مخالفة الواقع المحرّم!';
+            desc = 'هنا يتجلّى معنى <strong>المعذّرية الشرعية العملية</strong>: الأصل العملي (البراءة) ليس طريقاً إلى الواقع، لكنّه رخصة عملية تعذّرك عند الارتكاب فلا يعاقبك الشارع ولو كان الفعل محرّماً في واقعه.';
+          } else if (reality === 'match' && act === 'violate') {
+            badge = 'موافقة للواقع احتياطاً ✔';
+            title = 'لا عقاب وسلامة تامّة';
+            desc = 'البراءة ترخيص عملي لا إلزام بالارتكاب؛ فإذا ترك المكلّف الفعل فقد أصاب الواقع واجتنب المحرّم.';
+          } else if (reality === 'diff' && act === 'follow') {
+            badge = 'موافقة مزدوجة للرخصة والواقع ✔';
+            title = 'لا عقاب إطلاقاً';
+            desc = 'الفعل مباح واقعاً والأصل العملي يرخص فيه ظاهراً؛ فلا مخالفة ولا عقاب.';
+          } else {
+            badge = 'ترك للرخصة (مباح واقعاً) ✔';
+            title = 'لا عقاب على المكلّف';
+            desc = 'الأصل العملي لا يلزم بالفعل؛ فترك محتمل الحرمة مع إباحته واقعاً لا يستلزم استحقاق العقاب.';
+          }
+        }
+
+        out.innerHTML =
+          '<div class="' + cls + '">' +
+            '<span class="sec-badge ' + (cls === 'box-danger' ? 'danger' : (cls === 'box-amber' ? 'amber' : 'ok')) + '">' + badge + '</span>' +
+            '<h3>' + title + '</h3>' +
+            '<p>' + desc + '</p>' +
+          '</div>';
+      }
+
+      /* ---------- القسم ٦: اختبار المراجعة (٨ أسئلة) ---------- */
+      const quizData = [
+        { q: '١. ما الصفة التي أكّد عليها الأستاذ في بياناته الشرعية خلال الكلمة التمهيدية؟', opts: ['إنّها أوامر ونواهٍ اجتهادية شخصية', 'إنّها تبيين لأحكام الله الواضحة المتّفق عليها بين الفقهاء دون أمر أو رأي فردي', 'إنّها مجرّد تحليلات سياسية وتنبّؤات مستقبلية', 'إنّها مختصّة بحالات الانفراد لا الفتن'], c: 1, exp: 'أكّد الأستاذ أنّه لم يأمر أو ينهَ باجتهاد شخصي، بل بيّن حكم الله الجلي المتّفق عليه، كحرمة طاعة الطاغوت.' },
+        { q: '٢. على أيّ أساس حذّر الأستاذ من انقلاب الحاكم المفروض في العراق على الساكتين من الإطار الشيعي؟', opts: ['على أساس التنبّؤ الشخصي', 'على أساس القوانين والسنن الإلهية الحاكمة في المجتمعات تجاه من يخضع للطاغوت', 'بناءً على تصريحات إعلامية عابرة', 'بناءً على الخلافات المذهبية'], c: 1, exp: 'صرّح الأستاذ بأنّ ذلك ليس تنبّؤاً بل قانون وسنّة إلهية: الخاضع للطاغوت لا يرعى إلّاً ولا ذمّةً للمؤمنين.' },
+        { q: '٣. ما وجه الخلل في جعل «الدليل اللفظي» قسيماً لـ«الدليل الشرعي» في التقسيم الأوّل للشهيد الصدر؟', opts: ['إنّ كليهما يشتركان في الجعلية والوضعية (جعل عرف أهل اللغة وجعل الشارع) في مقابل الدليلية العقلية الذاتية', 'إنّ الدليل الشرعي لا علاقة له بالألفاظ مطلقاً', 'إنّ الدليل اللفظي دليل ذاتي عقلي', 'إنّ خبر الواحد يفيد القطع بنفسه دون جعل'], c: 0, exp: 'لوحظ أنّه على أساس ذات الدليل كلاهما لفظ، وعلى أساس الدليلية كلاهما جعليّ في مقابل العقلي الذاتي.' },
+        { q: '٤. لماذا أُشكل على إخراج «الأصول العملية العقلية» عن قسم «الدليل العقلي»؟', opts: ['لأنّها أصول مجعولة من الشارع', 'لأنّها قائمة على البرهان العقلي الذاتي غير المجعول تماماً كمباحث الاستلزامات العقلية', 'لأنّها جزء من مباحث الألفاظ', 'لأنّها لا تدخل في علم الأصول أصلاً'], c: 1, exp: 'أصل التخيير والاحتياط العقلي دليليتهما ذاتية غير مجعولة كالاستلزامات، ففصلهما عن الدليل العقلي يخلّ بالتقسيم.' },
+        { q: '٥. ما الذي استند إليه الأستاذ في الإشكال الثالث الخاصّ بالتقسيم الأوّل حول «مباحث القطع»؟', opts: ['إنّ القطع أمارة ظنّية مجعولة', 'إنّ حجّية القطع ذاتية لا تقبل الجعل إثباتاً ولا نفياً (بتعبير الشيخ الأنصاري)، فلو قُسّمت الدليلية لمجعولة وغير مجعولة لزم إدراجه فيها', 'إنّ القطع يقع في مباحث التعارض', 'إنّ القطع لا يُعدّ دليلاً على الإطلاق'], c: 1, exp: 'عند سؤال القاطع عن دليله يقول: دليلي القطع؛ ولذا كان ينبغي إدراجه ضمن الأدلّة غير الجعلية.' },
+        { q: '٦. لماذا رفض الأستاذ إرادة «الماهية الحقيقية» من عبارة «نوع ذات الدليل» في التقسيم الثاني؟', opts: ['لأنّ الماء والإنسان ليس لهما ماهيات', 'لأنّ الأمور الاعتبارية (كحجّية خبر الواحد) أمور ذهنية لا فرق فيها خارجاً بين الحجّة وغير الحجّة، فليس لها ماهية كالأمور الخارجية', 'لأنّ علم الأصول لا يبحث عن خبر الواحد', 'لأنّ الماهية لا تتّحد بين الذهن والخارج'], c: 1, exp: 'الماهية الحقيقية كالماء والحجر ثابتة خارجاً قبل التصوّر، أمّا الحجّية فاعتبار ذهني محض من جعل الشارع.' },
+        { q: '٧. إذا أُريد بـ«ذات الدليل» الدليلُ بلحاظ أحد الآثار الأصولية الثلاثة (الدلالة، الدليلية، الحجّية)، فماذا يلزم؟', opts: ['دخول جميع مباحث الأصول في كلا اللحاظين', 'لحاظ «الدلالة» يُخرج الأمارات والأصول العملية، ولحاظ «الحجّية» يُخرج مباحث الألفاظ', 'خروج مباحث القياس فقط', 'انتفاء الفرق بين الدليلية والحجّية'], c: 1, exp: 'مباحث الألفاظ تبحث عن الدلالة لا الحجّية، ومباحث الأمارات والأصول تبحث عن الحجّية لا الدلالة.' },
+        { q: '٨. ما تحقيق الأستاذ في نسبة كلٍّ من «الطريقية» و«المنجّزية» و«المعذّرية» إلى الجعل الشرعي؟', opts: ['الشارع يجعل المنجّزية العقلية فقط', 'الشارع يجعل «الطريقية» في الأمارات (والمنجّزية حكم عقلي يترتّب عليها)، ويجعل «المعذّرية العملية» في الأصول العملية كالبراءة', 'لا توجد أيّ معذّرية في الأصول العملية', 'النائيني يفسّر الحجّية بالمنجّزية والكفاية بالطريقية'], c: 1, exp: 'صاحب الكفاية يفسّر الحجّية بالمنجّزية والمعذّرية والنائيني بالطريقية؛ وتحقيق الأستاذ أنّ المجعول في الأمارة هو الطريقية وفي الأصل العملي المعذّرية العملية.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#quizContainer');
+        const scoreEl = $('#quizScore');
+        const sumEl = $('#quizSummary');
+        if (!grid || !scoreEl || !sumEl) return;
+        scoreEl.textContent = 'النتيجة: ' + toAr(state.qScore) + ' من ٨';
+
+        grid.innerHTML = quizData.map((item, idx) => {
+          const picked = state.qAnswered[idx];
+          const done = picked !== undefined;
+          const isRight = done && picked === item.c;
+          return '<div class="box-soft">' +
+            '<div style="font-weight:800; color:#0F172A; margin-bottom:10px;">' + item.q + '</div>' +
+            '<div style="display:flex; flex-direction:column; gap:7px;">' +
+              item.opts.map((opt, oIdx) => {
+                let cls = 'quiz-opt';
+                if (done) {
+                  if (oIdx === item.c) cls += ' correct';
+                  else if (oIdx === picked) cls += ' wrong';
+                }
+                return '<button type="button" class="' + cls + '" ' + (done ? 'disabled' : '') + ' data-q="' + idx + ':' + oIdx + '">' + opt + '</button>';
+              }).join('') +
+            '</div>' +
+            (done
+              ? '<div class="' + (isRight ? 'box-ok' : 'box-danger') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (isRight ? 'إجابة صحيحة!' : 'إجابة غير صحيحة.') + '</strong> ' + item.exp + '</div>'
+              : '') +
+          '</div>';
+        }).join('');
+
+        grid.querySelectorAll('[data-q]').forEach((b) => {
+          b.addEventListener('click', () => {
+            const [qi, oi] = b.dataset.q.split(':').map(Number);
+            if (state.qAnswered[qi] !== undefined) return;
+            state.qAnswered[qi] = oi;
+            if (oi === quizData[qi].c) state.qScore++;
+            renderQuiz();
+          });
+        });
+
+        const total = Object.keys(state.qAnswered).length;
+        if (total === quizData.length) {
+          const msg = state.qScore >= 7 ? 'ممتاز! إتقان شامل لمحاور المحاضرة ٣٣.' : (state.qScore >= 5 ? 'جيّد جدّاً! راجع المواضع التفصيلية لتكتمل الصورة.' : 'يُفضّل إعادة مطالعة الأقسام ١ إلى ٥.');
+          sumEl.innerHTML = '<strong>النتيجة النهائية:</strong> حصلت على <strong>' + toAr(state.qScore) + ' من ٨</strong> — ' + msg;
+          sumEl.classList.remove('hidden');
+        } else {
+          sumEl.classList.add('hidden');
+        }
+      }
+
+      /* ---------- استوديو تصدير الصور (٨ شرائح أوفلاين + QR + شعار إيتا) ---------- */
+      const slides = [
+        {
+          b: 'الشريحة ١ — الغلاف',
+          t: 'تتمّة نقد تقسيمَي الشهيد الصدر وتحليل المجعول الشرعي',
+          pts: [
+            'دروس البحث الخارج في علم الأصول — آية الله الشيخ محسن الأراكي (دام ظلّه).',
+            'المحاضرة ٣٣: واجب البيان الشرعي، تتمّة نقد الأوّل، نقد الثاني، والطريقية والمنجّزية.',
+            'إعداد وتنظيم: الشيخ قادر بريسم.'
+          ],
+          q: 'المقدّمة السادسة: تقسيم مسائل علم الأصول'
+        },
+        {
+          b: 'الشريحة ٢ — الكلمة التمهيدية',
+          t: 'واجب البيان الشرعي وخطر الخضوع للطاغوت',
+          pts: [
+            '﴿لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ...﴾ (آل عمران: ١٨٧) — لا عذر في الكتمان عند الفتن.',
+            '﴿يُرِيدُونَ أَنْ يَتَحَاكَمُوا إِلَى الطَّاغُوتِ...﴾ (النساء: ٦٠) و﴿أَوْلِيَاؤُهُمُ الطَّاغُوتُ...﴾ (البقرة: ٢٥٧).',
+            'تحذير وفق السنن الإلهية لا التنبّؤ من انقلاب الحاكم المفروض على الساكتين في العراق.'
+          ],
+          q: 'حرمة طاعة الطاغوت حكم بيّن متّفق عليه بين الفقهاء'
+        },
+        {
+          b: 'الشريحة ٣ — نقد الأوّل (١)',
+          t: 'الإشكال الأوّل: قسيمة الدليلية اللفظية للشرعية',
+          pts: [
+            'بلحاظ ذات الدليل: الشرعي غالباً لفظي، فلا يصحّ مقابلته باللفظي.',
+            'بلحاظ الدليلية: اللفظي (وضع عرف اللغة) والشرعي (جعل الشارع كخبر الواحد) كلاهما جعليّ.',
+            'لا يصحّ جعل الجعليّين قسيمين متقابلين أمام الدليل العقلي الذاتي.'
+          ],
+          q: 'خبر الواحد الظنّي يؤول قطعياً بالقطع بجعل الشارع وحجّيته'
+        },
+        {
+          b: 'الشريحة ٤ — نقد الأوّل (٢ و٣)',
+          t: 'الأصول العملية العقلية ومباحث القطع',
+          pts: [
+            'الإشكال ٢: أُخرجت الأصول العملية العقلية (التخيير والاحتياط) عن الدليل العقلي مع ذاتية دليليتها البرهانية.',
+            'الإشكال ٣: أُخرجت مباحث القطع إلى المبادئ رغم أنّ القطع أظهر دليل غير مجعول.',
+            'تعبير الشيخ الأنصاري (رح): حجّية القطع ذاتية لا تقبل الجعل إثباتاً ولا نفياً.'
+          ],
+          q: 'لو قام التقسيم على المجعول وغير المجعول لزم إدراج القطع'
+        },
+        {
+          b: 'الشريحة ٥ — نقد الثاني (الماهية)',
+          t: 'الأمور الاعتبارية لا ماهية لها بالمعنى الحقيقي',
+          pts: [
+            'الذات تعني الموجود الخارجي قبل التصوّر (كالماء والحجر والإنسان) المتّحد مع الذهن ماهيّةً لا وجوداً.',
+            'أمّا خبر الواحد الحجّة وغير الحجّة فلا فرق بينهما في الخارج.',
+            'الحجّية أمر اعتباري ذهني جاء من جعل الشارع، لا ماهية حقيقية.'
+          ],
+          q: 'الآثار الخارجية (كرفع العطش للماء) تنتفي في الأمور الاعتبارية'
+        },
+        {
+          b: 'الشريحة ٦ — نقد الثاني (الآثار)',
+          t: 'الآثار الأصولية الثلاثة ومأزق الإخراج',
+          pts: [
+            'الآثار الثلاثة للدليل: ١. الدلالة (الأمر والنهي) | ٢. الدليلية | ٣. الحجّية.',
+            'الدليلية بلا حجّية غير معتبرة أصولياً (مثل: القياس، طيران الطير، الرؤيا).',
+            'لحاظ الدلالة يُخرج الأمارات والأصول، ولحاظ الحجّية يُخرج مباحث الألفاظ.'
+          ],
+          q: 'لا بدّ من تقسيم جامع يستوعب الدلالة والحجّية معاً'
+        },
+        {
+          b: 'الشريحة ٧ — تحليل المجعول',
+          t: 'الطريقية والمنجّزية والمعذّرية بين النائيني والكفاية',
+          pts: [
+            'صاحب الكفاية: الحجّية هي المنجّزية والمعذّرية | النائيني: الحجّية هي الطريقية والعلم التعبّدي.',
+            'تحقيق الأستاذ: المنجّزية حكم عقلي باستحقاق العقاب، وليست مجعولاً شرعياً.',
+            'المجعول في الأمارة: الطريقية | المجعول في الأصل العملي: الوظيفة والمعذّرية العملية.'
+          ],
+          q: 'يلزم تحرير الأثر المجعول عند تقسيم الدليل إلى مجعول وغير مجعول'
+        },
+        {
+          b: 'الشريحة ٨ — الخلاصة الجامعة',
+          t: 'أبرز نتائج المحاضرة ٣٣ في علم الأصول',
+          pts: [
+            '١. وجوب البيان الشرعي في الفتن وحرمة الخضوع للطاغوت وفق النصوص والسنن الإلهية.',
+            '٢. استكمال نقد التقسيم الأوّل بثلاثة إشكالات ومناقشة «ذات الدليل» في الثاني.',
+            '٣. التمييز الدقيق بين الطريقية المجعولة، والمنجّزية العقلية، والمعذّرية العملية.'
+          ],
+          q: 'إعداد وتنظيم: الشيخ قادر بريسم'
+        }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList');
+        if (!box) return;
+        box.innerHTML = slides.map((s, i) =>
+          '<button type="button" class="slide-list-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>'
+        ).join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => {
+          b.addEventListener('click', () => {
+            state.slideIdx = Number(b.dataset.sl);
+            renderSlideList();
+            drawCurrentSlide();
+          });
+        });
+      }
+
+      function drawSlide(idx) {
+        const canvas = $('#slideCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        const W = 1080;
+        const H = state.studioRatio === '4:5' ? 1350 : 1920;
+        canvas.width = W;
+        canvas.height = H;
+
+        const st = getComputedStyle(document.documentElement);
+        const dark1 = st.getPropertyValue('--dark-1').trim() || '#0B2545';
+        const dark2 = st.getPropertyValue('--dark-2').trim() || '#134074';
+        const gold = st.getPropertyValue('--gold').trim() || '#D4AF37';
+        const goldLight = st.getPropertyValue('--gold-light').trim() || '#FDE68A';
+        const soft = st.getPropertyValue('--soft-bg').trim() || '#EFF6FF';
+        const heading = st.getPropertyValue('--heading').trim() || '#0B2545';
+        const ui = '"Vazirmatn", "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif';
+        const ar = '"Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif';
+        const sl = slides[idx];
+
+        const grad = ctx.createLinearGradient(0, 0, W, H);
+        grad.addColorStop(0, dark1);
+        grad.addColorStop(1, dark2);
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 6;
+        rr(ctx, 28, 28, W - 56, H - 56, 30);
+        ctx.stroke();
+
+        const pad = 74;
+        ctx.direction = 'rtl';
+
+        ctx.fillStyle = goldLight;
+        ctx.font = '800 25px ' + ui;
+        ctx.textAlign = 'right';
+        ctx.fillText(sl.b, W - pad, 98);
+
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillText(toAr(idx + 1) + ' / ٨', pad, 98);
+
+        // شريط التوثيق العلوي (خلفية فاتحة ونص داكن صريح)
+        ctx.fillStyle = '#FFFBEB';
+        rr(ctx, pad, 122, W - pad * 2, 50, 12);
+        ctx.fill();
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = '#0F172A';
+        ctx.font = '800 22px ' + ui;
+        ctx.textAlign = 'center';
+        ctx.fillText('إعداد وتنظيم: الشيخ قادر بريسم', W / 2, 155);
+
+        // عنوان الشريحة
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '900 ' + (state.studioRatio === '4:5' ? 40 : 46) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 236, W - pad * 2, state.studioRatio === '4:5' ? 60 : 70) + 18;
+
+        // بطاقات بيضاء بنصّ داكن
+        const ptSize = state.studioRatio === '4:5' ? 28 : 33;
+        const ptLH = state.studioRatio === '4:5' ? 46 : 54;
+        sl.pts.forEach((pt) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const words = pt.split(' ');
+          let line = '';
+          let lines = 1;
+          words.forEach((w) => {
+            const test = line ? line + ' ' + w : w;
+            if (ctx.measureText(test).width > W - pad * 2 - 70 && line) {
+              lines++;
+              line = w;
+            } else {
+              line = test;
+            }
+          });
+          const boxH = lines * ptLH + 34;
+
+          ctx.fillStyle = '#FFFFFF';
+          rr(ctx, pad, y, W - pad * 2, boxH, 16);
+          ctx.fill();
+          ctx.strokeStyle = gold;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+
+          ctx.fillStyle = dark1;
+          ctx.beginPath();
+          ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#0F172A';
+          wrapRTL(ctx, pt, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.studioRatio === '4:5' ? 22 : 30);
+        });
+
+        // صندوق الخلاصة + QR اختياري
+        const hasQR = Boolean(state.qrImg);
+        const qY = H - 280;
+        const qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2);
+        const qX = hasQR ? (pad + 156) : pad;
+
+        ctx.fillStyle = soft;
+        rr(ctx, qX, qY, qW, 120, 16);
+        ctx.fill();
+        ctx.strokeStyle = gold;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = heading;
+        ctx.font = '700 27px ' + ar;
+        ctx.textAlign = 'center';
+        wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 44);
+
+        if (hasQR) {
+          ctx.fillStyle = '#FFFFFF';
+          rr(ctx, pad, qY - 9, 138, 138, 14);
+          ctx.fill();
+          ctx.strokeStyle = gold;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          ctx.drawImage(state.qrImg, pad + 8, qY - 1, 122, 122);
+        }
+
+        // خط فاصل للتذييل
+        ctx.strokeStyle = 'rgba(253,230,138,0.52)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(pad, H - 114);
+        ctx.lineTo(W - pad, H - 114);
+        ctx.stroke();
+
+        // اليمين: اسم الدرس + التاريخ الاختياري (يوم - شهر - سنة)
+        ctx.fillStyle = goldLight;
+        ctx.font = '800 21px ' + ui;
+        const rightFooter = state.customDate.trim()
+          ? 'علم الأصول — المحاضرة ٣٣ | ' + state.customDate.trim()
+          : 'دروس خارج علم الأصول — المحاضرة ٣٣';
+        drawShamsiDateRTL(ctx, rightFooter, W - pad, H - 70);
+
+        // اليسار: شعار إيتا البرتقالي مباشرةً قبل @doros_araki
+        const iconSize = 28;
+        const handleText = '@doros_araki';
+        ctx.font = '800 22px ' + ui;
+        const handleW = ctx.measureText(handleText).width;
+        drawEitaaBadgeCanvas(ctx, pad + handleW + 10, H - 90, iconSize);
+        ctx.save();
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        ctx.fillStyle = goldLight;
+        ctx.fillText(handleText, pad, H - 70);
+        ctx.restore();
+      }
+
+      function drawCurrentSlide() {
+        drawSlide(state.slideIdx);
+      }
+
+      function downloadCurrent() {
+        drawSlide(state.slideIdx);
+        const canvas = $('#slideCanvas');
+        if (!canvas) return;
+        const a = document.createElement('a');
+        a.download = 'usul-arabi-s33-slide-0' + (state.slideIdx + 1) + '-' + state.studioRatio.replace(':', 'x') + '.png';
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+        toast('تمّ تحميل الشريحة ' + toAr(state.slideIdx + 1) + ' بنجاح.');
+      }
+
+      function downloadAll() {
+        slides.forEach((s, i) => {
+          setTimeout(() => {
+            drawSlide(i);
+            const canvas = $('#slideCanvas');
+            if (!canvas) return;
+            const a = document.createElement('a');
+            a.download = 'usul-arabi-s33-slide-0' + (i + 1) + '-' + state.studioRatio.replace(':', 'x') + '.png';
+            a.href = canvas.toDataURL('image/png');
+            a.click();
+            if (i === slides.length - 1) setTimeout(drawCurrentSlide, 280);
+          }, i * 380);
+        });
+        toast('جارٍ تحميل الشرائح الثماني تباعاً...');
+      }
+
+      function buildCaption() {
+        const lines = [
+          'دروس البحث الخارج في علم الأصول لسماحة آية الله الشيخ محسن الأراكي (دام ظلّه) — المحاضرة ٣٣'
+        ];
+        if (state.customDate.trim()) lines.push('التاريخ: ' + state.customDate.trim());
+        lines.push(
+          'إعداد وتنظيم: الشيخ قادر بريسم',
+          '',
+          'الموضوع: تتمّة الإشكالات على تقسيمَي الشهيد الصدر (قدّس الله روحه) وتحليل المجعول الشرعي بين الطريقية والمنجّزية والمعذّرية',
+          '',
+          'أبرز محاور المحاضرة:',
+          '١. الكلمة التمهيدية: واجب البيان الشرعي في الفتن (آل عمران: ١٨٧؛ النساء: ٦٠؛ البقرة: ٢٥٧) والتحذير وفق السنن الإلهية من الخضوع للطاغوت.',
+          '٢. الإشكالات الثلاثة الخاصّة بالتقسيم الأوّل: اشتراك اللفظي والشرعي في الجعلية، إخراج الأصول العملية العقلية، وإخراج مباحث القطع ذاتي الحجّية.',
+          '٣. الإشكالات الخاصّة بالتقسيم الثاني: عدم كون الماهية شاملةً للاعتباريات الذهنية، ومأزق الإخراج عند لحاظ أحد الآثار الثلاثة (الدلالة، الدليلية، الحجّية).',
+          '٤. تحليل المجعول الشرعي بين مسلك صاحب الكفاية (المنجّزية والمعذّرية) والمحقّق النائيني (الطريقية) وتحقيق الأستاذ في الفرق بين الأمارات والأصول العملية.',
+          '',
+          'القناة الرسمية على إيتا: \u200E@doros_araki\u200E',
+          'إعداد وتنظيم: الشيخ قادر بريسم',
+          '#علم_الأصول #آية_الله_الأراكي #الشهيد_الصدر #الحجية #الطريقية #المحاضرة_٣٣'
+        );
+        const ta = $('#captionArea');
+        if (ta) ta.value = lines.join('\n');
+      }
+
+      /* ---------- التهيئة الآمنة وربط الأحداث ---------- */
+      function init() {
+        try {
+          applyTheme(safeGet('ua33_theme', 'sapphire'));
+          applyFont(parseFloat(safeGet('ua33_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => {
+            b.addEventListener('click', () => applyTheme(b.dataset.themeBtn));
+          });
+
+          const fDec = $('#fontDec');
+          const fReset = $('#fontReset');
+          const fInc = $('#fontInc');
+          if (fDec) fDec.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          if (fReset) fReset.addEventListener('click', () => applyFont(1));
+          if (fInc) fInc.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+
+          const bInfo = $('#btnViewInfo');
+          const bStudio = $('#btnViewStudio');
+          if (bInfo) bInfo.addEventListener('click', () => switchView('info'));
+          if (bStudio) bStudio.addEventListener('click', () => switchView('studio'));
+
+          setupScrollSpy();
+
+          // القسم ١: معرض الشواهد القرآنية + التنقّل بلوحة المفاتيح
+          renderIntroGallery();
+          const galIntro = $('#evGalleryIntro');
+          if (galIntro) {
+            galIntro.addEventListener('keydown', (e) => {
+              if (e.key === 'ArrowLeft') {
+                state.introIdx = (state.introIdx + 1) % introVerses.length;
+                renderIntroGallery();
+              } else if (e.key === 'ArrowRight') {
+                state.introIdx = (state.introIdx + introVerses.length - 1) % introVerses.length;
+                renderIntroGallery();
+              }
+            });
+          }
+
+          // القسم ٢
+          $$('[data-d1]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.d1 = b.dataset.d1;
+              renderD1();
+            });
+          });
+          renderD1();
+
+          // القسم ٣
+          $$('[data-d2]').forEach((b) => {
+            b.addEventListener('click', () => {
+              state.d2 = b.dataset.d2;
+              renderD2();
+            });
+          });
+          renderD2();
+
+          // القسم ٥: مصنّف الأدلّة ومحاكي العقاب
+          renderCls();
+          $$('[data-msim]').forEach((b) => {
+            b.addEventListener('click', () => {
+              const parts = b.dataset.msim.split(':');
+              state.msim[parts[0]] = parts[1];
+              renderMSim();
+            });
+          });
+          renderMSim();
+
+          // القسم ٦: اختبار المراجعة
+          renderQuiz();
+          const qReset = $('#quizResetBtn');
+          if (qReset) {
+            qReset.addEventListener('click', () => {
+              state.qAnswered = {};
+              state.qScore = 0;
+              renderQuiz();
+              toast('تمّت إعادة اختبار المراجعة.');
+            });
+          }
+
+          // استوديو الصور
+          buildCaption();
+          const dateInp = $('#studioDateInput');
+          if (dateInp) {
+            dateInp.addEventListener('input', (e) => {
+              state.customDate = e.target.value;
+              buildCaption();
+              if (state.view === 'studio') drawCurrentSlide();
+            });
+          }
+
+          const r45 = $('#ratio45');
+          const r916 = $('#ratio916');
+          if (r45) {
+            r45.addEventListener('click', () => {
+              state.studioRatio = '4:5';
+              r45.className = 'btn btn-primary';
+              if (r916) r916.className = 'btn btn-outline';
+              drawCurrentSlide();
+            });
+          }
+          if (r916) {
+            r916.addEventListener('click', () => {
+              state.studioRatio = '9:16';
+              r916.className = 'btn btn-primary';
+              if (r45) r45.className = 'btn btn-outline';
+              drawCurrentSlide();
+            });
+          }
+
+          const qrInp = $('#qrInput');
+          const qrClear = $('#qrClearBtn');
+          if (qrInp) {
+            qrInp.addEventListener('change', (e) => {
+              const file = e.target.files && e.target.files[0];
+              if (!file) return;
+              const reader = new FileReader();
+              reader.onload = (ev) => {
+                const img = new Image();
+                img.onload = () => {
+                  state.qrImg = img;
+                  const stEl = $('#qrStatus');
+                  if (stEl) stEl.textContent = 'تمّ رفع QR Code: ' + file.name;
+                  if (qrClear) qrClear.classList.remove('hidden');
+                  drawCurrentSlide();
+                };
+                img.src = ev.target.result;
+              };
+              reader.readAsDataURL(file);
+            });
+          }
+          if (qrClear) {
+            qrClear.addEventListener('click', () => {
+              state.qrImg = null;
+              if (qrInp) qrInp.value = '';
+              const stEl = $('#qrStatus');
+              if (stEl) stEl.textContent = 'غير مضاف (اختياري)';
+              qrClear.classList.add('hidden');
+              drawCurrentSlide();
+            });
+          }
+
+          const dlCur = $('#dlCurrentBtn');
+          const dlAll = $('#dlAllBtn');
+          const copyBtn = $('#copyCapBtn');
+          if (dlCur) dlCur.addEventListener('click', downloadCurrent);
+          if (dlAll) dlAll.addEventListener('click', downloadAll);
+          if (copyBtn) {
+            copyBtn.addEventListener('click', () => {
+              const ta = $('#captionArea');
+              if (!ta) return;
+              ta.select();
+              try {
+                document.execCommand('copy');
+                toast('تمّ نسخ النصّ التوضيحي للقناة.');
+              } catch (err) {
+                toast('تعذّر النسخ التلقائي.');
+              }
+            });
+          }
+        } catch (err) {
+          console.error('Initialization error:', err);
+          toast('حدث خطأ غير متوقّع أثناء التهيئة.');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
