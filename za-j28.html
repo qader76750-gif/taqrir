@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ۱. متغیرهای طراحی و ۴ تم حوزوی با کنتراست استاندارد
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-ok: #ECFDF5;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-ok: #065F46;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --border-amber: #FCD34D;
+      --border-ok: #6EE7B7;
+      --border-danger: #FDA4AF;
+
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ۲. بازنشانی و تایپوگرافی فارسی/عربی
+       ===================================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: calc(16px * var(--font-scale)); }
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.92;
+      overflow-x: hidden;
+    }
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.22em;
+      line-height: 2.18;
+      font-weight: 700;
+    }
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+    .eitaa-icon { width: 20px; height: 20px; flex-shrink: 0; display: block; border-radius: 5px; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       ۳. نوار بالای چسبان دو‌ردیفه
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+    .progress-track { width: 100%; height: 4px; background-color: var(--border-soft); }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--dark-1), var(--gold)); transition: width 0.14s linear; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background-color: var(--dark-1); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.08rem; flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--heading); line-height: 1.38; }
+    .brand-sub { font-size: 0.76rem; font-weight: 700; color: var(--gold-dark); margin-top: 2px; }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px; border-radius: 10px;
+      font-size: 0.82rem; font-weight: 800; color: var(--text-body);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn:hover { background-color: #FFFFFF; color: var(--text-primary); }
+    .mode-btn.active { background-color: var(--dark-1); color: #FFFFFF; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2); }
+
+    .header-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-group {
+      display: inline-flex; align-items: center; gap: 6px;
+      background-color: var(--bg-slate); border: 1px solid var(--border);
+      border-radius: 12px; padding: 4px 8px;
+    }
+    .theme-dot {
+      width: 23px; height: 23px; border-radius: 50%;
+      border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .theme-dot:hover { transform: scale(1.14); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.08); }
+    .font-btn { padding: 3px 8px; border-radius: 7px; font-size: 0.78rem; font-weight: 800; color: var(--text-primary); }
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto;
+      padding: 8px 0 10px; border-top: 1px solid var(--border-soft); scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px;
+      background-color: var(--bg-slate); color: var(--text-primary);
+      border: 1px solid var(--border-soft); white-space: nowrap; transition: all 0.2s ease;
+    }
+    .sub-nav a:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--soft-border); }
+    .sub-nav a.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    /* =====================================================================
+       ۴. هیرو بنر با نقش هندسی لطیف
+       ===================================================================== */
+    main { padding: 24px 0 52px; display: flex; flex-direction: column; gap: 26px; }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.78rem; color: #E2E8F0; margin-bottom: 14px; }
+    .breadcrumb .sep, .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .hero-pill { font-size: 0.76rem; font-weight: 800; padding: 5px 13px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.14); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.28); }
+    .hero-pill.gold { background-color: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .hero-h1 { font-size: clamp(1.42rem, 2.7vw, 2rem); font-weight: 900; color: #FFFFFF; line-height: 1.58; margin-bottom: 12px; }
+    .hero-h1 span { color: var(--gold-light); }
+    .hero-lead { font-size: 0.92rem; color: #F1F5F9; max-width: 920px; margin-bottom: 20px; line-height: 1.92; }
+
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .meta-card { background-color: rgba(255, 255, 255, 0.11); border: 1px solid rgba(253, 230, 138, 0.32); border-radius: 14px; padding: 12px 15px; }
+    .meta-label { font-size: 0.74rem; color: var(--gold-light); font-weight: 800; margin-bottom: 3px; }
+    .meta-val { font-size: 0.88rem; color: #FFFFFF; font-weight: 800; }
+
+    .hero-axes { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background-color: #FFFFFF; color: #0F172A;
+      border-radius: 16px; padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.94rem; font-weight: 900; color: var(--heading); margin-bottom: 6px; }
+    .hero-axis-card p { font-size: 0.82rem; color: #334155; line-height: 1.78; }
+
+    /* =====================================================================
+       ۵. کارت بخش‌ها، نمایشگاه تب‌بندی‌شده و عناصر تعاملی
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card); color: var(--text-body);
+      border: 1px solid var(--border); border-radius: 24px;
+      padding: 22px; box-shadow: var(--shadow-md); scroll-margin-top: 138px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-head { border-bottom: 2px solid var(--border-soft); padding-bottom: 14px; margin-bottom: 20px; }
+    .sec-badge {
+      display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 4px 12px;
+      border-radius: 999px; background-color: var(--soft-bg); color: var(--heading);
+      border: 1px solid var(--soft-border); margin-bottom: 8px;
+    }
+    .sec-badge.amber { background-color: var(--bg-amber); color: var(--gold-dark); border-color: var(--border-amber); }
+    .sec-badge.ok { background-color: var(--bg-ok); color: var(--text-ok); border-color: var(--border-ok); }
+    .sec-badge.danger { background-color: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); }
+    .sec-title { font-size: 1.32rem; font-weight: 900; color: var(--heading); line-height: 1.48; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white { background-color: #FFFFFF; color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-soft { background-color: var(--bg-soft); color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-theme { background-color: var(--soft-bg); color: #0F172A; border: 2px solid var(--dark-2); border-radius: 16px; padding: 18px; }
+    .box-ok { background-color: var(--bg-ok); color: #064E3B; border: 2px solid var(--border-ok); border-radius: 16px; padding: 18px; }
+    .box-amber { background-color: var(--bg-amber); color: #0F172A; border: 2px solid var(--border-amber); border-radius: 16px; padding: 18px; }
+    .box-danger { background-color: var(--bg-danger); color: #0F172A; border: 2px solid #E11D48; border-radius: 16px; padding: 18px; }
+
+    .quote-box {
+      background-color: #FFFFFF; color: var(--heading);
+      border: 1px solid var(--border); border-right: 4px solid var(--gold);
+      border-radius: 12px; padding: 14px 18px; margin-top: 10px; font-weight: 700;
+    }
+    .ref-pill {
+      display: inline-block; margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+      font-size: 0.74rem; font-weight: 800;
+      color: var(--gold-dark); background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber); padding: 3px 11px; border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* نمایشگاه تب‌بندی‌شدهٔ نصوص */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .ev-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ev-tab {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 13px; border-radius: 12px;
+      background: #FFFFFF; color: #0F172A;
+      border: 1.5px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.16s ease;
+    }
+    .ev-tab:hover { background: var(--soft-bg); border-color: var(--dark-2); color: var(--heading); }
+    .ev-tab.active { background: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18); }
+    .ev-kind {
+      font-size: 0.7rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: var(--bg-amber); color: var(--gold-dark); border: 1px solid var(--border-amber);
+    }
+    .ev-tab.active .ev-kind { background: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .ev-card {
+      background: #FFFFFF; color: #0F172A;
+      border: 2px solid var(--border); outline: 1.5px solid var(--border-amber); outline-offset: -7px;
+      border-radius: 20px; padding: 24px 22px; min-height: 245px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-md); animation: evFadeIn 0.22s ease;
+    }
+    @keyframes evFadeIn { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .ev-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .ev-arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: clamp(1.24rem, 2.2vw, 1.56rem); line-height: 2.25; font-weight: 700;
+      color: #0F172A; text-align: center;
+      background: var(--bg-soft); border: 1px solid var(--border-soft); border-right: 5px solid var(--gold);
+      border-radius: 14px; padding: 18px 20px; margin: 6px 0 12px;
+    }
+    .ev-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft); }
+
+    /* تب‌ها، جریان و جدول */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px; border-radius: 12px; font-size: 0.81rem; font-weight: 800;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--dark-2); }
+    .tab-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18); }
+
+    .flow-row { display: grid; grid-template-columns: 1fr; gap: 10px; align-items: center; margin: 12px 0; }
+    @media (min-width: 768px) { .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; } }
+    .flow-arrow { text-align: center; font-size: 1.4rem; font-weight: 900; color: var(--gold-dark); }
+
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: 16px; border: 1px solid var(--border); margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 0.86rem; }
+    th { background-color: var(--dark-1); color: #FFFFFF; font-weight: 800; padding: 11px 13px; text-align: right; }
+    td { background-color: #FFFFFF; color: #0F172A; padding: 10px 13px; text-align: right; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+    tr:nth-child(even) td { background-color: #F8FAFC; }
+    tr.row-hl td { background-color: #FFFBEB; font-weight: 700; }
+
+    /* دکمه‌ها و آزمونک */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 12px; font-size: 0.84rem; font-weight: 800; transition: all 0.18s ease; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+    .btn-outline.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .quiz-opt {
+      width: 100%; text-align: right; padding: 11px 14px; border-radius: 12px;
+      background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.85rem; font-weight: 700; transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--dark-2); background-color: var(--soft-bg); color: var(--heading); }
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* استودیوی تصویر */
+    .studio-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 330px 1fr; } }
+    .slide-list-btn {
+      width: 100%; text-align: right; padding: 10px 13px; margin-bottom: 7px; border-radius: 12px;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.2s ease;
+    }
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .studio-input { width: 100%; padding: 8px 11px; border-radius: 10px; border: 1.5px solid var(--border); font-family: inherit; font-size: 0.83rem; color: #0F172A; background-color: #FFFFFF; margin-top: 4px; }
+    .canvas-stage { background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 18px; text-align: center; }
+    #slideCanvas { width: 100%; max-width: 440px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .caption-area { width: 100%; min-height: 175px; margin-top: 10px; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background-color: #FFFFFF; color: #0F172A; font-family: inherit; font-size: 0.84rem; line-height: 1.85; }
+
+    .toast {
+      position: fixed; bottom: 18px; left: 18px; right: 18px; max-width: 390px; z-index: 999;
+      background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--gold);
+      border-radius: 14px; padding: 12px 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem; font-weight: 800; display: flex; align-items: center; gap: 10px;
+    }
+    footer {
+      background-color: var(--dark-1); color: #FFFFFF; border-top: 3px solid var(--gold);
+      padding: 24px 16px; text-align: center; font-size: 0.86rem;
+      display: flex; flex-direction: column; gap: 7px; align-items: center;
+    }
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای چسبان ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۲۸</div>
+          <div>
+            <div class="brand-title">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۸</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <!-- آرم رسمی نارنجی ایتا قبل از اسم کانال -->
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:#0F172A; font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <!-- ۴ تم رنگی (لاجوردی، بنفش، زمردی، سرمه‌ای) -->
+          <div class="tool-group" title="تغییر تم رنگی (۴ تم)">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی لاجوردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش ارغوانی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="سبز زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" id="fontDec" class="font-btn">A-</button>
+            <button type="button" id="fontReset" class="font-btn">A</button>
+            <button type="button" id="fontInc" class="font-btn">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav" aria-label="ناوبری سریع بین بخش‌ها">
+        <a href="#sec1" class="active" data-nav="sec1">۱. اقوال فقها در فرع دوم</a>
+        <a href="#sec2" data-nav="sec2">۲. دو دلیل صاحب جواهر و ربیعة بن سمیع</a>
+        <a href="#sec3" data-nav="sec3">۳. نقد دوگانۀ مستمسک</a>
+        <a href="#sec4" data-nav="sec4">۴. نمایشگاه نصوص و منابع</a>
+        <a href="#sec5" data-nav="sec5">۵. آزمایشگاه تحلیلی</a>
+        <a href="#sec6" data-nav="sec6">۶. آزمونک (۸ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- هیرو بنر -->
+    <section class="hero-card" id="top">
+      <div class="breadcrumb">
+        <span>فقه الزکاة الخاص</span><span class="sep">◄</span>
+        <span>زکات الأموال</span><span class="sep">◄</span>
+        <span>نصاب در زکات أنعام (نصاب إبل)</span><span class="sep">◄</span>
+        <span class="cur">فرع دوم مسئلۀ ۱ العروة الوثقی: اجزای اختیاری ابن‌لبون در ۲۶ شتر</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۲۸ | <span class="date-rtl"><span>۰۵</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></span>
+        <span class="hero-pill eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">تأملی در <span>اجزای اختیاری ابن‌لبون از بنت‌مخاض</span>؛ دو دلیل صاحب جواهر و نقد سدید <span>مستمسک</span></h1>
+      <p class="hero-lead">
+        مرور اتفاق فقها بر فرع اول مسئلۀ ۱ «العروة الوثقی» (نصاب ششم: ۲۶ شتر)، بررسی اختلاف اقوال در فرع دوم (جواز اختیاری پرداخت ابن‌لبون)، تحلیل دو دلیل مرحوم صاحب جواهر همراه با تحقیق سندی و تصحیف‌شناسی خبر ربیعة بن سمیع، و پذیرش کامل نقد دوگانۀ مرحوم آیت‌الله حکیم در «مستمسک».
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">شماره جلسه و تاریخ</div>
+          <div class="meta-val">جلسه ۲۸ | <span class="date-rtl"><span>۰۵</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>۱. اقوال فقها در فرع دوم (۲۶ شتر)</h3>
+          <p>تقابل قائلان به اجزای اختیاری (قواعد، تنقیح، إیضاح النافع، غنیه و صاحب جواهر) در برابر ظاهر کلام شیخ مفید (مقنعه)، شیخ طوسی (خلاف) و ابن‌ادریس (سرائر).</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۲. دو دلیل جواهر و خبر ربیعة بن سمیع</h3>
+          <p>(۱) «قیام علوّ السنّ مقام الأنوثة» با استشهاد به نبود جبران در خبر صحیح ربیعة بن سمیع (تصحیف: زمعة بن صبیع)؛ (۲) انسباق قضیۀ وقتیه و حینیه از «إذا لم یکن».</p>
+        </a>
+        <a href="#sec3" class="hero-axis-card">
+          <h3>۳. پذیرش نقد دوگانۀ «مستمسک»</h3>
+          <p>تأیید کامل نقد مرحوم حکیم («کلامه کلام سدید»): (۱) «عدم الدلیل علی الأوّل» و قضیة فی واقعة بودن جبران؛ (۲) «منع الانسباق المذکور» در ادات شرط نزد عرف.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۱: مرور فرع اول و اقوال فقها در فرع دوم ==================== -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۱ — نصاب ششم ابل (۲۶ شتر)</span>
+        <h2 class="sec-title">۱. مرور فرع اول و تقابل اضطرار و اختیار در اقوال فقها (فرع دوم)</h2>
+        <p class="sec-desc">پس از پنج نصاب گوسفندی (۵ تا ۲۵ شتر = ۵ گوسفند)، در ۲۶ شتر واجب «بنت مخاض» (وارد سال دوم) است؛ اما «لبون» (وارد سال سوم) یک سال مسن‌تر و گران‌تر است</p>
+      </div>
+
+      <div class="quote-box arabic" style="text-align:center; margin-bottom:16px;">
+        «مسألة ۱: فِي النِّصَابِ السَّادِسِ إِذَا لَمْ يَكُنْ عِنْدَهُ بِنْتُ مَخَاضٍ يُجْزِي عَنْهَا ابْنُ اللَّبُونِ، <span style="color:var(--text-danger);">بَلْ لَا يَبْعُدُ إِجْزَاؤُهُ عَنْهَا اخْتِيَاراً أَيْضاً</span>، وَإِذَا لَمْ يَكُونَا مَعاً عِنْدَهُ تَخَيَّرَ فِي شِرَاءِ أَيِّهِمَا شَاءَ.»
+        <div><span class="ref-pill">العروة الوثقی، ج ۲، ص ۲۷۵</span></div>
+      </div>
+
+      <div class="box-ok" style="margin-bottom:16px;">
+        <span class="sec-badge ok">فرع اول — متفق‌علیه و بی‌خلاف</span>
+        <h3>اجزای ابن‌لبون ذَکَر هنگام فقدان بنت مخاض</h3>
+        <p>به تصریح روایات (<span class="arabic">«فَإِنْ لَمْ يَكُنْ عِنْدَهُ ابْنَةُ مَخَاضٍ فَابْنُ لَبُونٍ ذَكَرٌ»</span> — <span class="ref-pill" style="margin-top:0;">وسائل الشیعة، کتاب الزکاة، أبواب زکاة الأنعام، ب ۲، ح ۱</span>) و کلام صاحب شرایع و جواهر (<em>«بلا خلاف أجده فيه... بل عن التذكرة أنّه موضع وفاق»</em>)، در صورت نداشتن بنت مخاض، پرداخت ابن‌لبون نر مجزی است (چون بنت لبون متعلق به نصاب بعدی یعنی ۳۶ شتر است).</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-amber">
+          <span class="sec-badge amber">گروه اول در فرع دوم — قائلان به اجزای اختیاری</span>
+          <h3>جواز پرداخت ابن‌لبون حتی با وجود بنت مخاض</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+            <li><strong>القواعد و غیرها:</strong> «الاجتزاء به اختياراً».</li>
+            <li><strong>التنقیح:</strong> «الفتوى على الإجزاء مطلقاً اختياراً واضطراراً».</li>
+            <li><strong>إیضاح النافع:</strong> «أنّه المشهور».</li>
+            <li><strong>الغنیة:</strong> هم فتوا و هم وجه آن: <em>«عندنا أنّ بنت المخاض يساويها في القيمة ابن اللبون الذكر»</em> (برابری قیمت شتر سه‌سالۀ نر با دوسالۀ ماده).</li>
+            <li><strong>صاحب جواهر و صاحب عروه:</strong> پذیرش اجزای اختیاری (<span class="ref-pill" style="margin-top:0;">جواهر الکلام، ج ۱۵، ص ۱۱۶–۱۱۷</span>).</li>
+          </ul>
+        </div>
+
+        <div class="box-theme">
+          <span class="sec-badge">گروه دوم در فرع دوم — مختص صورت اضطرار (موافق استاد)</span>
+          <h3>عدم اجزای ابن‌لبون در حال اختیار</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+            <li><strong>ظاهر جماعتی از فقها:</strong> شیخ مفید (در <em>مقنعه</em>)، شیخ طوسی (در <em>خلاف</em>) و ابن‌ادریس (در <em>سرائر</em>) که تنها فرموده‌اند: «فإن لم يكن عنده بنت مخاض أجزأه ابن لبون» و ظاهر آن اختصاص به صورت فقدان است.</li>
+            <li><strong>تصریح برخی دیگر («بل صريح أخرى»):</strong> تصریح کرده‌اند که <em>«فلا يجزي إلّا إذا لم يكن عنده بنت مخاض»</em> (<span class="ref-pill" style="margin-top:0;">جواهر الکلام، ج ۱۵، ص ۱۱۷</span>).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۲: دو دلیل صاحب جواهر و بررسی خبر ربیعة بن سمیع ==================== -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۲ — استدلال‌های مرحوم صاحب جواهر (ج ۱۵، ص ۱۱۷)</span>
+        <h2 class="sec-title">۲. دو دلیل صاحب جواهر بر جواز اختیاری و تحقیق سندی خبر «ربیعة بن سمیع»</h2>
+        <p class="sec-desc">روی هر تب کلیک کنید تا تفصیل هر دو دلیل، تحلیل تصحیف «زمعة بن صبیع»، سند رجال نجاشی و پرسش‌های کلاسی را ببینید:</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-jw="d1">دلیل اول: قیام علوّ السنّ مقام الأنوثة + خبر ربیعة بن سمیع</button>
+        <button type="button" class="tab-btn" data-jw="d2">دلیل دوم: انسباق قضیۀ وقتیه و حینیه (نه شرط حقیقی)</button>
+        <button type="button" class="tab-btn" data-jw="sanad">تحقیق سندی و تصحیف‌شناسی «ربیعة بن سمیع»</button>
+      </div>
+      <div id="jawahirPanel" class="box-soft"></div>
+    </section>
+
+    <!-- ==================== بخش ۳: نقد کامل هر دو دلیل از کلام صاحب مستمسک ==================== -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge danger">بخش ۳ — موضع مختار استاد («کلامه کلام سدید»)</span>
+        <h2 class="sec-title">۳. نقد دوگانۀ مرحوم آیت‌الله حکیم در «مستمسک العروة الوثقی»</h2>
+        <p class="sec-desc">استاد پاسخ مرحوم صاحب مستمسک (ج ۹، ص ۷۰) به هر دو استدلال صاحب جواهر را بسیار قوی، کامل و سدید دانسته و به آن اکتفا کردند</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="box-danger">
+          <span class="sec-badge danger">۱. نقد دلیل اول — «وَ فِيهِ: عَدَمُ الدَّلِيلِ عَلَى الْأَوَّلِ»</span>
+          <h3>جبران، «قضیّة فی واقعة» است نه قاعدۀ کلی!</h3>
+          <p style="margin-top:6px;">چه کسی گفته است علوّ سنّ <strong>مطلقاً</strong> مقام انوثت را می‌گیرد؟ اینکه در یک مورد شارع گفته اگر بنت مخاض نبود می‌توانی ابن‌لبون بدهی (بدون جبران) و در موردی گفته می‌توانی بنت لبون بدهی (با جبران دو گوسفند یا بیست درهم)، کشف از یک قاعدۀ کلی نمی‌کند.</p>
+          <div class="quote-box" style="margin-top:10px; font-size:0.86rem;">
+            <strong>مثال استقرایی استاد (در پاسخ پرسشگر):</strong> بیان یک مصداق دلیل بر قاعدۀ کلی نیست! حتی در استقراء نیز از یک یا دو یا سه جزئی قاعدۀ کلی کشف نمی‌شود؛ اگر کسی ببیند طلبۀ اول، دوم و سوم فقیرند، نمی‌تواند بگوید <strong>«كلّ طالب علم فقير»</strong>!
+          </div>
+          <div><span class="ref-pill">مستمسک العروة الوثقی، ج ۹، ص ۷۰</span></div>
+        </div>
+
+        <div class="box-danger">
+          <span class="sec-badge danger">۲. نقد دلیل دوم — «وَ مَنْعُ الْانْسِبَاقِ الْمَذْكُورِ»</span>
+          <h3>بطلان ادعای عدم تبادر شرطیت از ادات شرط</h3>
+          <p style="margin-top:6px;">این ادعا که از ادات شرط، شرطیت به ذهن متبادر نمی‌شود و تنها قضیۀ حینیه و ظرفیت مانند «إذا» فهمیده می‌شود، هیچ مبنایی ندارد! عرف اهل لغت از <strong>«إن لم يكن عنده بنت مخاض»</strong> (که در دو سه روایت به همین عبارت آمده است) به روشنی <strong>شرطیت حقیقی</strong> می‌فهمد.</p>
+          <div class="box-theme" style="margin-top:12px; padding:12px;">
+            <strong>جمع‌بندی نهایی استاد:</strong> هر دو دلیل مرحوم صاحب جواهر با نقد مرحوم آیت‌الله حکیم در مستمسک به‌طور کامل پاسخ داده شده و <em>«كلامه كلام سديد»</em> است؛ بنابراین اجزای ابن‌لبون منحصر به صورت فقدان بنت مخاض است.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۴: نمایشگاه تب‌بندی‌شدهٔ ۵ نص و منبع دقیق ==================== -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۴ — نمایشگاه جامع روایات، نصوص و منابع جلسه ۲۸</span>
+        <h2 class="sec-title">۴. نمایشگاه تب‌بندی‌شدهٔ ۵ روایت و نص فقهی ـ رجالی با منابع دقیق</h2>
+        <p class="sec-desc">هر تب یک روایت یا نص علمی را در کادر مستقل نمایش می‌دهد؛ با فیلتر یا کلیدهای جهت‌نما پیمایش کنید:</p>
+      </div>
+
+      <div class="ev-gallery" id="evGallery" tabindex="0">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+          <h3 style="color:var(--heading); margin:0;">فیلتر شواهد جلسه:</h3>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="btn btn-outline active" data-evf="all">همه (۵)</button>
+            <button type="button" class="btn btn-outline" data-evf="hadith">روایات (۲)</button>
+            <button type="button" class="btn btn-outline" data-evf="fiqh">نصوص فقهی و رجالی (۳)</button>
+          </div>
+        </div>
+        <div id="evTabs" class="ev-tabs" role="tablist"></div>
+        <div id="evCard"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۵: آزمایشگاه تحلیلی دو‌ابزاری ==================== -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۵ — آزمایشگاه تحلیلی تعاملی</span>
+        <h2 class="sec-title">۵. شبیه‌ساز پرداخت و جبران در ۲۶ شتر + ارزیاب دو دلیل جواهر</h2>
+        <p class="sec-desc">تطبیق زندۀ فروض پرداخت (بنت مخاض، ابن‌لبون، بنت لبون) و مقایسه میان مبنای صاحب جواهر و مستمسک/استاد</p>
+      </div>
+
+      <!-- ابزار الف: شبیه‌ساز پرداخت و جبران در نصاب ۲۶ شتر -->
+      <div class="box-soft" style="margin-bottom:22px;">
+        <span class="sec-badge">ابزار الف — شبیه‌ساز پرداخت و جبران در نصاب ۲۶ شتر</span>
+        <h3>وضعیت مالک و شتر پرداختی را انتخاب کنید تا حکم اجزا و تکلیف جبران مصدّق نمایش داده شود:</h3>
+        <div class="grid-2" style="margin:12px 0;">
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">۱. وضعیت بنت مخاض نزد مالک</div>
+            <div style="display:flex; gap:8px;">
+              <button type="button" class="btn btn-outline active" style="flex:1;" data-sim="has:yes">بنت مخاض دارد (اختیار)</button>
+              <button type="button" class="btn btn-outline" style="flex:1;" data-sim="has:no">بنت مخاض ندارد (اضطرار)</button>
+            </div>
+          </div>
+          <div class="box-white">
+            <div style="font-weight:800; margin-bottom:8px;">۲. شتری که مالک می‌پردازد</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="btn btn-outline" style="flex:1;" data-sim="pay:bm">بنت مخاض (۲ ساله ماده)</button>
+              <button type="button" class="btn btn-outline active" style="flex:1;" data-sim="pay:il">ابن‌لبون (۳ ساله نر)</button>
+              <button type="button" class="btn btn-outline" style="flex:1;" data-sim="pay:bl">بنت لبون (۳ ساله ماده)</button>
+            </div>
+          </div>
+        </div>
+        <div id="simResult"></div>
+      </div>
+
+      <!-- ابزار ب: جدول تطبیقی دو دلیل صاحب جواهر و نقد مستمسک -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>استدلال صاحب جواهر (ج ۱۵، ص ۱۱۷)</th>
+              <th>توضیح و مستند صاحب جواهر</th>
+              <th>نقد مرحوم آیت‌الله حکیم در مستمسک (ج ۹، ص ۷۰)</th>
+              <th>ارزیابی استاد</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>دلیل اول:</strong> قیام علوّ السنّ مقام الأنوثة</td>
+              <td>نبود جبران در ابن‌لبون برخلاف جبران ۲ گوسفند یا ۲۰ درهم در بنت لبون (خبر ربیعة بن سمیع، وسائل ب ۱۳، ح ۲).</td>
+              <td><strong>«عدم الدلیل علی الأوّل»:</strong> جبران قضیّة فی واقعة است و از یک مصداق قاعدۀ کلی استنباط نمی‌شود (مانند «كلّ طالب علم فقير»).</td>
+              <td><strong>صحیح و سدید</strong></td>
+            </tr>
+            <tr class="row-hl">
+              <td><strong>دلیل دوم:</strong> انسباق قضیۀ وقتیه و حینیه</td>
+              <td>«إذا لم يكن» ظرفیتی است نه شرط حقیقی؛ وگرنه با یافتن بنت مخاض پس از حَول، ادای آن مجزی نبود («مع معلومیّته»).</td>
+              <td><strong>«منع الانسباق المذکور»:</strong> عرف اهل لغت از ادات شرط («إن لم يكن عنده...» در روایات) شرطیت حقیقی می‌فهمد.</td>
+              <td><strong>صحیح و سدید</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۶: آزمونک مرور (۸ پرسش) ==================== -->
+    <section id="sec6" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="sec-badge ok">بخش ۶ — خودارزیابی</span>
+          <h2 class="sec-title">۶. آزمونک مرور جامع جلسه ۲۸ (۸ پرسش چهارگزینه‌ای)</h2>
+          <p class="sec-desc">تصحيح فوری همراه با شرح علمی و کارنامۀ پایانی</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر (۸ اسلاید آفلاین) ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">استودیوی آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۸ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">هماهنگ با ۴ تم رنگی، دارای آرم رسمی ایتا کنار @doros_araki، تاریخ راست‌به‌چپ (۰۵ - ۱۰ - ۱۴۰۵) و آپلود اختیاری QR Code.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+          <div id="slideList"></div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800; color:var(--heading);">تاریخ جلسه (روز - ماه - سال):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="۰۵ - ۱۰ - ۱۴۰۵" />
+          </div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px; color:var(--heading);">افزودن اختیاری QR Code:</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer; padding:7px 12px; font-size:0.79rem;">آپلود تصویر QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="padding:7px 12px; font-size:0.79rem;">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.74rem; margin-top:5px;">درج نشده (اختیاری)</div>
+          </div>
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۸ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--heading);">کپشن آمادۀ کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer>
+    <div><strong>درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۸ | تاریخ: <span class="date-rtl"><span>۰۵</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== جاوااسکریپت مستقل و ایمن ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = {
+        theme: 'sapphire',
+        fontScale: 1,
+        view: 'info',
+        jwTab: 'd1',
+        evFilter: 'all',
+        evIdx: 0,
+        sim: { has: 'yes', pay: 'il' },
+        qAns: {},
+        qScore: 0,
+        ratio: '4:5',
+        slideIdx: 0,
+        qrImg: null,
+        customDate: '۰۵ - ۱۰ - ۱۴۰۵'
+      };
+
+      let toastTimer = null;
+      function toast(m) {
+        const el = $('#toast'), tx = $('#toastText');
+        if (!el || !tx) return;
+        tx.textContent = m; el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      }
+
+      function safeGet(k, fb) { try { const v = localStorage.getItem(k); return v !== null ? v : fb; } catch (e) { return fb; } }
+      function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lh) {
+        const ws = String(text).split(' '); let line = '', cy = y;
+        for (let i = 0; i < ws.length; i++) {
+          const t = line ? line + ' ' + ws[i] : ws[i];
+          if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = ws[i]; cy += lh; }
+          else line = t;
+        }
+        if (line) { ctx.fillText(line, x, cy); cy += lh; }
+        return cy;
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save(); ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00'; rr(ctx, 0, 0, size, size, size * 0.26); ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') { ctx.fillStyle = '#FFFFFF'; ctx.fill(new Path2D(EITAA_PATH_D)); }
+        ctx.restore();
+      }
+
+      function applyTheme(t) {
+        const valid = ['sapphire', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(t) ? t : 'sapphire';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => b.classList.toggle('active', b.dataset.themeBtn === state.theme));
+        safeSet('fz28_theme', state.theme);
+        if (state.view === 'studio') drawCurrentSlide();
+      }
+
+      function applyFont(s) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(s) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('fz28_font', String(clamped));
+      }
+
+      function switchView(v) {
+        state.view = v;
+        $('#btnViewInfo')?.classList.toggle('active', v === 'info');
+        $('#btnViewStudio')?.classList.toggle('active', v === 'studio');
+        $('#viewInfo')?.classList.toggle('hidden', v !== 'info');
+        $('#viewStudio')?.classList.toggle('hidden', v !== 'studio');
+        $('#subNav')?.classList.toggle('hidden', v !== 'info');
+        if (v === 'studio') { renderSlideList(); drawCurrentSlide(); }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar'); if (!bar) return;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (window.scrollY / dh) * 100 : 0) + '%';
+        });
+        const secs = $$('main > section.card-section');
+        if (typeof IntersectionObserver !== 'undefined' && secs.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.view !== 'info') return;
+            entries.forEach((en) => {
+              if (en.isIntersecting) {
+                $$('#subNav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === en.target.id));
+              }
+            });
+          }, { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 });
+          secs.forEach((s) => io.observe(s));
+        }
+      }
+
+      /* ---------- بخش ۲: تب‌های دو دلیل صاحب جواهر و سند ربیعة بن سمیع ---------- */
+      const jwTabs = {
+        d1:
+          '<span class="sec-badge amber">دلیل اول صاحب جواهر (ج ۱۵، ص ۱۱۷)</span>' +
+          '<h3>«لِقِيَامِ عُلُوِّ السِّنِّ مَقَامَ الْأُنُوثَةِ، وَلِذَا لَمْ يَكُنْ فِيهِ جُبْرَانٌ إِجْمَاعاً»</h3>' +
+          '<p>شتر ماده به سبب بچه‌آوری و تکثیر گله از شتر نر گران‌تر است؛ اما سه‌ساله بودن (علوّ سنّ) ابن‌لبون نر، جای ماده بودن بنت مخاض دوساله را می‌گیرد. صاحب جواهر برای اینکه این تبیین ذوقی و مقاصدی تلقی نشود، به نبود جبران (إجماعاً به نقل از تذکره) و به <strong>خبر ربیعة بن سمیع</strong> (<span class="ref-pill" style="margin-top:0;">وسائل الشیعة، أبواب زکاة الأنعام، ب ۱۳، ح ۲</span>) استشهاد می‌کند:</p>' +
+          '<div class="quote-box arabic">«وَ مَنْ بَلَغَتْ صَدَقَتُهُ ابْنَةَ مَخَاضٍ وَ لَيْسَتْ عِنْدَهُ ابْنَةُ مَخَاضٍ وَ عِنْدَهُ ابْنَةُ لَبُونٍ فَإِنَّهُ يُقْبَلُ مِنْهُ ابْنَةُ لَبُونٍ وَ يُعْطِيهِ الْمُصَدِّقُ شَاتَيْنِ أَوْ عِشْرِينَ دِرْهَماً؛ وَ مَنْ لَمْ يَكُنْ عِنْدَهُ ابْنَةُ مَخَاضٍ عَلَى وَجْهِهَا وَ عِنْدَهُ ابْنُ لَبُونٍ ذَكَرٌ فَإِنَّهُ يُقْبَلُ مِنْهُ ابْنُ لَبُونٍ وَ لَيْسَ مَعَهُ شَيْ‏ءٌ.»</div>' +
+          '<p style="margin-top:8px;">تفاوت این دو حکم در «ابدال» نشان می‌دهد که در پرداخت بنت لبون (انثی) دولت/مصدّق باید ۲ گوسفند یا ۲۰ درهم جبران کند، اما در ابن‌لبون (ذَکَر) جبران ندارد؛ زیرا سن بالاتر آن، قیمتش را با بنت مخاض ماده مساوی کرده است.</p>',
+        d2:
+          '<span class="sec-badge">دلیل دوم صاحب جواهر (ج ۱۵، ص ۱۱۷)</span>' +
+          '<h3>انسباق قضیۀ وقتیه و حینیه (نه شرط حقیقی) از «إِذَا لَمْ يَكُنْ عِنْدَهُ ابْنَةُ مَخَاضٍ»</h3>' +
+          '<div class="quote-box arabic">«وَ لِانْسِبَاقِ عَدَمِ إِرَادَةِ الشَّرْطِ حَقِيقَةً مِنْ عِبَارَةِ النَّصِّ، وَ إِلَّا لَاقْتَضَى عَدَمَ إِجْزَائِهِ عَنْهُ إِذَا لَمْ تَكُنْ مَوْجُودَةً حَالَ الْوُجُوبِ وَ إِنْ وُجِدَتْ بَعْدَهُ، بِنَاءً عَلَى أَنَّ الشَّرْطَ عَدَمُ كَوْنِهَا عِنْدَهُ حِينَهُ لَا حَالَ الْأَدَاءِ، مَعَ مَعْلُومِيَّتِهِ.»</div>' +
+          '<p style="margin-top:8px;">ادات «إذا» (مانند <em>إذا جاءك زيد أكرمه</em>) می‌تواند صرفاً ظرفیتی («عندما») باشد. اگر شرط حقیقی مربوط به <strong>حین الوجوب (حَول / سر سال)</strong> بود، اگر مالک سر سال بنت مخاض نداشت و دو سه ماه بعد هنگام ادا (با خرید یا هدیه) پیدا می‌کرد، نباید دادن بنت مخاض مجزی می‌بود؛ درحالی‌که اجزای آن قطعاً معلوم است («مع معلومیّته»).</p>' +
+          '<div class="box-white" style="margin-top:10px; font-size:0.86rem;"><strong>نکات پرسش و پاسخ کلاسی:</strong> (۱) با وجود تعبیر <em>«إن لم يكن»</em> در روایات، ادعای قضیۀ وقتیه سخت‌تر می‌شود (هرچند گفته‌اند چون فقها «إذا» نوشته‌اند بیش از آن نیست)؛ (۲) قیاس پرسشگر به آمدن آب پس از تیمم برخلاف مقصود صاحب جواهر است، زیرا مراد از «مع معلومیّته» معلوم بودن اجزای بنت مخاض است.</div>',
+        sanad:
+          '<span class="sec-badge ok">تحقیق سندی و تصحیف‌شناسی</span>' +
+          '<h3>تصحیف «زمعة بن سبیع / صبیع» و صحت سند نجاشی به «ربیعة بن سمیع»</h3>' +
+          '<p>در وسائل و برخی کتب روایی نام راوی به صورت <strong>«زمعة بن سبیع»</strong> یا <strong>«زمعة بن صبیع»</strong> ضبط شده که قطعاً <strong>تصحیف</strong> است؛ زیرا اصلاً راویی به این نام نداریم، اما <strong>ربیعة بن سمیع</strong> (رَبیعة یا رُبیعة) عامل صدقات امیرالمؤمنین (ع) بوده و کتابی در صدقات آن حضرت داشته است.</p>' +
+          '<div class="quote-box arabic">«أَذْكُرُ الْمُتَقَدِّمِينَ فِي التَّصْنِيفِ مِنْ سَلَفِنَا الصَّالِحِ، وَهِيَ أَسْمَاءٌ قَلِيلَةٌ...» (الطبقة الأولى، ردیف ۳: ربیعة بن سمیع) <div><span class="ref-pill">رجال النجاشی، ص ۳–۷</span></div></div>' +
+          '<p style="margin-top:8px;"><strong>اعتبار سند نزد استاد:</strong> سند کلینی به این روایت خدشه‌ای دارد، اما سند نجاشی به کتاب ربیعة بن سمیع صحیح است و روایت با سند نجاشی <strong>قابل تعویض و صحیح‌السند</strong> می‌باشد.</p>'
+      };
+
+      function renderJW() {
+        const panel = $('#jawahirPanel'); if (!panel) return;
+        $$('[data-jw]').forEach((b) => b.classList.toggle('active', b.dataset.jw === state.jwTab));
+        panel.innerHTML = jwTabs[state.jwTab];
+      }
+
+      /* ---------- بخش ۴: نمایشگاه ۵ روایت و نص ---------- */
+      const galleryItems = [
+        {
+          kind: 'hadith', kindLabel: 'روایت', tab: '۱. وسائل (ب ۲، ح ۱)',
+          badge: 'روایت ۱ — مستند فرع اول و شرطیت',
+          arabic: '«...فَإِنْ لَمْ يَكُنْ عِنْدَهُ ابْنَةُ مَخَاضٍ فَابْنُ لَبُونٍ ذَكَرٌ...»',
+          ref: 'وسائل الشیعة، کتاب الزکاة، أبواب زکاة الأنعام، ب ۲، ح ۱',
+          note: 'صریح در اجزای ابن‌لبون نر هنگام نبود بنت مخاض و دارای ادات شرط «إن لم يكن».'
+        },
+        {
+          kind: 'hadith', kindLabel: 'روایت', tab: '۲. خبر ربیعة بن سمیع (ب ۱۳، ح ۲)',
+          badge: 'روایت ۲ — حکم جبران در ابدال (صحیح با سند نجاشی)',
+          arabic: '«وَ مَنْ بَلَغَتْ صَدَقَتُهُ ابْنَةَ مَخَاضٍ وَ لَيْسَتْ عِنْدَهُ ابْنَةُ مَخَاضٍ وَ عِنْدَهُ ابْنَةُ لَبُونٍ فَإِنَّهُ يُقْبَلُ مِنْهُ ابْنَةُ لَبُونٍ وَ يُعْطِيهِ الْمُصَدِّقُ شَاتَيْنِ أَوْ عِشْرِينَ دِرْهَماً، وَ مَنْ لَمْ يَكُنْ عِنْدَهُ ابْنَةُ مَخَاضٍ عَلَى وَجْهِهَا وَ عِنْدَهُ ابْنُ لَبُونٍ ذَكَرٌ فَإِنَّهُ يُقْبَلُ مِنْهُ ابْنُ لَبُونٍ وَ لَيْسَ مَعَهُ شَيْ‏ءٌ.»',
+          ref: 'وسائل الشیعة، کتاب الزکاة، أبواب زکاة الأنعام، ب ۱۳، ح ۲ | رجال النجاشی، ص ۳–۷',
+          note: 'مستند دلیل اول صاحب جواهر؛ «زمعة بن سبیع/صبیع» تصحیف «ربیعة بن سمیع» است.'
+        },
+        {
+          kind: 'fiqh', kindLabel: 'نص فقهی', tab: '۳. العروة الوثقی (ج ۲، ص ۲۷۵)',
+          badge: 'نص ۱ — متن مسئلۀ اول در نصاب ششم',
+          arabic: '«مسألة ۱: فِي النِّصَابِ السَّادِسِ إِذَا لَمْ يَكُنْ عِنْدَهُ بِنْتُ مَخَاضٍ يُجْزِي عَنْهَا ابْنُ اللَّبُونِ، بَلْ لَا يَبْعُدُ إِجْزَاؤُهُ عَنْهَا اخْتِيَاراً أَيْضاً، وَإِذَا لَمْ يَكُونَا مَعاً عِنْدَهُ تَخَيَّرَ فِي شِرَاءِ أَيِّهِمَا شَاءَ.»',
+          ref: 'العروة الوثقی، ج ۲، ص ۲۷۵',
+          note: 'شامل سه فرع؛ جلسۀ ۲۸ به بررسی تفصیلی فرع دوم («بل لا يبعد إجزاؤه عنها اختياراً أيضاً») اختصاص دارد.'
+        },
+        {
+          kind: 'fiqh', kindLabel: 'نص فقهی', tab: '۴. جواهر الکلام (ج ۱۵، ص ۱۱۶–۱۱۷)',
+          badge: 'نص ۲ — اقوال فقها و دو دلیل صاحب جواهر',
+          arabic: '«بَلْ فِي الْقَوَاعِدِ وَغَيْرِهَا الْاجْتِزَاءُ بِهِ اخْتِيَاراً... خِلَافاً لِظَاهِرِ جَمَاعَةٍ بَلْ صَرِيحِ أُخْرَى... لِقِيَامِ عُلُوِّ السِّنِّ مَقَامَ الْأُنُوثَةِ... وَ لِانْسِبَاقِ عَدَمِ إِرَادَةِ الشَّرْطِ حَقِيقَةً مِنْ عِبَارَةِ النَّصِّ... مَعَ مَعْلُومِيَّتِهِ.»',
+          ref: 'جواهر الکلام، ج ۱۵، ص ۱۱۶ و ۱۱۷',
+          note: 'نقل اقوال قواعد، تنقیح، إیضاح النافع، غنیه، مفید (مقنعه)، شیخ (خلاف) و ابن‌ادریس (سرائر) همراه با دو دلیل.'
+        },
+        {
+          kind: 'fiqh', kindLabel: 'نص فقهی', tab: '۵. مستمسک (ج ۹، ص ۷۰)',
+          badge: 'نص ۳ — نقد سدید مرحوم آیت‌الله حکیم',
+          arabic: '«وَ فِيهِ: عَدَمُ الدَّلِيلِ عَلَى الْأَوَّلِ، وَ مَنْعُ الْانْسِبَاقِ الْمَذْكُورِ.»',
+          ref: 'مستمسک العروة الوثقی، ج ۹، ص ۷۰',
+          note: 'استاد هر دو پاسخ مرحوم حکیم را کامل و سدید دانسته و به همین نقد اکتفا فرمودند.'
+        }
+      ];
+
+      function renderGallery() {
+        const tabs = $('#evTabs'), card = $('#evCard');
+        if (!tabs || !card) return;
+        $$('[data-evf]').forEach((b) => b.classList.toggle('active', b.dataset.evf === state.evFilter));
+        const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+        if (state.evIdx >= list.length) state.evIdx = 0;
+        const cur = list[state.evIdx];
+
+        tabs.innerHTML = list.map((it, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx ? 'active' : '') + '" data-ev="' + idx + '">' +
+            '<span class="ev-kind">' + it.kindLabel + '</span><span>' + it.tab + '</span>' +
+          '</button>'
+        ).join('');
+
+        card.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top"><span class="sec-badge amber" style="margin:0;">' + cur.badge + '</span><span class="ref-pill" style="margin:0;">' + cur.ref + '</span></div>' +
+              '<div class="ev-arabic">' + cur.arabic + '</div>' +
+              '<p class="muted" style="text-align:center; font-size:0.9rem;">' + cur.note + '</p>' +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="evPrev" class="btn btn-outline">→ قبلی</button>' +
+              '<span style="font-weight:800; color:var(--heading); font-size:0.84rem;">' + toFa(state.evIdx + 1) + ' از ' + toFa(list.length) + '</span>' +
+              '<button type="button" id="evNext" class="btn btn-outline">بعدی ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabs.querySelectorAll('[data-ev]').forEach((b) => b.addEventListener('click', () => { state.evIdx = Number(b.dataset.ev); renderGallery(); }));
+        $('#evPrev')?.addEventListener('click', () => { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); });
+        $('#evNext')?.addEventListener('click', () => { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); });
+      }
+
+      /* ---------- بخش ۵: شبیه‌ساز پرداخت و جبران در ۲۶ شتر ---------- */
+      function renderSim() {
+        const out = $('#simResult'); if (!out) return;
+        $$('[data-sim]').forEach((b) => {
+          const [k, v] = b.dataset.sim.split(':');
+          b.classList.toggle('active', state.sim[k] === v);
+        });
+        const { has, pay } = state.sim;
+        let html = '';
+
+        if (pay === 'bm') {
+          html = '<div class="box-ok"><span class="sec-badge ok">متفق‌علیه ✔</span><h3>پرداخت بنت مخاض (فریضۀ اصلی نصاب ۲۶ شتر)</h3><p>در صورت وجود بنت مخاض، پرداخت همان فریضۀ اصلی و بی‌اختلاف مجزی است (بدون نیاز به جبران). حتی اگر در حین وجوب نبوده و حین ادا پیدا شده باشد نیز اجزای آن مسلّم است.</p></div>';
+        } else if (pay === 'il') {
+          if (has === 'no') {
+            html = '<div class="box-ok"><span class="sec-badge ok">موضع وفاق (فرع اول) ✔</span><h3>اجزای ابن‌لبون ذَکَر بدون جبران</h3><p>هنگام نبود بنت مخاض، پرداخت ابن‌لبون نر به اتفاق همۀ فقها و صریح روایات (وسائل، ب ۲، ح ۱ و ب ۱۳، ح ۲) <strong>مجزی است</strong> و مصدّق هیچ جبرانی به مالک نمی‌پردازد.</p></div>';
+          } else {
+            html =
+              '<div class="grid-2">' +
+                '<div class="box-amber"><span class="sec-badge amber">دیدگاه صاحب جواهر و عروه</span><h3>مجزی (حتی در حال اختیار) ✔</h3><p>بر پایۀ «قیام علوّ السنّ مقام الأنوثة» و «قضیۀ حینیه بودن إذا»، پرداخت ابن‌لبون بدون جبران جایز است.</p></div>' +
+                '<div class="box-danger"><span class="sec-badge danger">مختار استاد و مستمسک (ج ۹، ص ۷۰)</span><h3>عدم اجزا در حال اختیار ✖</h3><p>با وجود بنت مخاض، پرداخت ابن‌لبون مجزی نیست؛ زیرا ادات شرط («إن لم يكن») ظهور در شرطیت حقیقی دارد و دلیلی بر قاعدۀ کلی علوّ سن نیست.</p></div>' +
+              '</div>';
+          }
+        } else {
+          if (has === 'no') {
+            html = '<div class="box-theme"><span class="sec-badge">حکم ابدال (خبر ربیعة بن سمیع) ✔</span><h3>پذیرش بنت لبون همراه با جبران مصدّق</h3><p>طبق خبر صحیح ربیعة بن سمیع (وسائل، ب ۱۳، ح ۲)، هنگام نبود بنت مخاض می‌توان <strong>بنت لبون</strong> داد، اما مصدّق (عامل زکات) باید <strong>۲ گوسفند یا ۲۰ درهم</strong> برای جبران مابه‌التفاوت به مالک بپردازد.</p></div>';
+          } else {
+            html = '<div class="box-amber"><span class="sec-badge amber">خارج از نصاب ۲۶ (مربوط به نصاب ۳۶)</span><h3>فریضۀ اصلی با وجود بنت مخاض، خود بنت مخاض است</h3><p>بنت لبون (شتر سه‌سالۀ ماده) مربوط به نصاب هفتم (۳۶ شتر) است و حکم پرداخت آن با جبران ۲ گوسفند یا ۲۰ درهم در خبر ربیعة بن سمیع برای فرض فقدان بنت مخاض («ولیس عنده ابنة مخاض») وارد شده است.</p></div>';
+          }
+        }
+        out.innerHTML = html;
+      }
+
+      /* ---------- بخش ۶: آزمونک ۸ پرسشی ---------- */
+      const quizData = [
+        { q: '۱. در نصاب ششم ابل (۲۶ شتر)، تفاوت سنی «بنت مخاض» و «لبون» چیست؟', opts: ['هر دو یک‌ساله هستند', 'بنت مخاض وارد سال دوم و لبون وارد سال سوم شده است', 'بنت مخاض چهارساله و لبون دوساله است', 'لبون کوچک‌تر از بنت مخاض است'], c: 1, exp: 'لبون یک سال بزرگ‌تر از بنت مخاض است و یک سال خرج و آذوقۀ بیشتر برای آن صرف شده است.' },
+        { q: '۲. کدام گروه از فقها در فرع دوم (اجزای اختیاری ابن‌لبون) قائل به جواز شده‌اند؟', opts: ['صاحب قواعد، تنقیح، إیضاح النافع، غنیه، صاحب جواهر و صاحب عروه', 'شیخ مفید در مقنعه، شیخ طوسی در خلاف و ابن‌ادریس در سرائر', 'فقط ابن‌ادریس حلی', 'مرحوم آیت‌الله حکیم در مستمسک'], c: 0, exp: 'در برابر آنان، ظاهر کلام مفید، شیخ و ابن‌ادریس و تصریح برخی دیگر بر عدم اجزا در حال اختیار است.' },
+        { q: '۳. وجه فتوای صاحب «غنیه» بر جواز اختیاری پرداخت ابن‌لبون چیست؟', opts: ['اجماع منقول', 'برابری قیمت ابن‌لبون نر سه‌ساله با بنت مخاض مادۀ دوساله («يساويها في القيمة»)', 'تقیه', 'اصل برائت'], c: 1, exp: 'در غنیه هم فتوا و هم وجه آن (تساوی قیمت) بیان شده است.' },
+        { q: '۴. در خبر ربیعة بن سمیع (وسائل الشیعة، ب ۱۳، ح ۲)، اگر مالک به جای بنت مخاض «بنت لبون» بدهد چه جبرانی دارد؟', opts: ['هیچ جبرانی ندارد', 'مصدّق باید دو گوسفند یا بیست درهم به مالک بدهد', 'مالک باید دو گوسفند اضافه بدهد', 'یک شتر دیگر اضافه می‌دهد'], c: 1, exp: '«وَيُعْطِيهِ الْمُصَدِّقُ شَاتَيْنِ أَوْ عِشْرِينَ دِرْهَماً»، برخلاف ابن‌لبون که جبران ندارد.' },
+        { q: '۵. کدام ضبط دربارۀ راوی خبر جبران (ب ۱۳، ح ۲) صحیح و چگونه سند آن تصحیح می‌شود؟', opts: ['«زمعة بن صبیع» صحیح است', '«ربیعة بن سمیع» صحیح است («زمعة بن سبیع/صبیع» تصحیف است) و با سند صحیح نجاشی (رجال النجاشی، ص ۳–۷) تعویض می‌شود', 'خبر مرسل و غیرقابل تصحیح است', 'راوی، زراره است'], c: 1, exp: 'ربیعة بن سمیع عامل صدقات امیرالمؤمنین (ع) و از «سلفنا الصالح» در ردیف ۳ طبقۀ اول رجال نجاشی است.' },
+        { q: '۶. دلیل دوم صاحب جواهر (ج ۱۵، ص ۱۱۷) بر جواز اختیاری پرداخت ابن‌لبون چیست؟', opts: ['انسباق قضیۀ وقتیه و حینیه (نه شرط حقیقی) از «إذا لم يكن عنده ابنة مخاض» به قرینۀ معلومیّت اجزای بنت مخاض در صورت یافتن پس از حَول', 'نسخ روایات شرطیه', 'استصحاب عدم وجوب بنت مخاض', 'قیاس به تیمم و آب'], c: 0, exp: 'صاحب جواهر «إذا» را ظرفیتی گرفته نه شرط حقیقی مربوط به حین الوجوب.' },
+        { q: '۷. نقد مرحوم آیت‌الله حکیم در «مستمسک» (ج ۹، ص ۷۰) بر دلیل اول صاحب جواهر و مثال استاد چیست؟', opts: ['«عدم الدلیل علی الأوّل»: جبران قضیّة فی واقعة است و از یک مصداق قاعدۀ کلی ساخته نمی‌شود (مانند «كلّ طالب علم فقير»)', 'انکار اصل خبر ربیعة بن سمیع', 'پذیرش قاعدۀ کلی علوّ سنّ', 'حمل خبر بر استحباب'], c: 0, exp: 'حتی در استقراء نیز از یک یا دو جزئی نمی‌توان قاعدۀ کلی استنباط کرد.' },
+        { q: '۸. نقد دوم مرحوم آیت‌الله حکیم در «مستمسک» (ج ۹، ص ۷۰) چیست؟', opts: ['«منع الانسباق المذکور»: عرف اهل لغت از ادات شرط («إن لم يكن عنده بنت مخاض») شرطیت حقیقی می‌فهمد', 'پذیرش قضیۀ وقتیه بودن «إذا»', 'تخصیص روایت به زمان حضور معصوم', 'وجوب خرید هر دو شتر'], c: 0, exp: 'استاد هر دو پاسخ صاحب مستمسک را کامل و «کلام سدید» دانستند.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#quizContainer'), sc = $('#quizScore'), sum = $('#quizSummary');
+        if (!grid || !sc || !sum) return;
+        sc.textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+        grid.innerHTML = quizData.map((it, i) => {
+          const p = state.qAns[i], done = p !== undefined, ok = done && p === it.c;
+          return '<div class="box-soft"><div style="font-weight:800; color:#0F172A; margin-bottom:10px;">' + it.q + '</div><div style="display:flex; flex-direction:column; gap:7px;">' +
+            it.opts.map((o, oi) => '<button type="button" class="quiz-opt ' + (done ? (oi === it.c ? 'correct' : (oi === p ? 'wrong' : '')) : '') + '" ' + (done ? 'disabled' : '') + ' data-q="' + i + ':' + oi + '">' + o + '</button>').join('') +
+            '</div>' + (done ? '<div class="' + (ok ? 'box-ok' : 'box-danger') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (ok ? 'صحیح!' : 'نادرست.') + '</strong> ' + it.exp + '</div>' : '') + '</div>';
+        }).join('');
+        grid.querySelectorAll('[data-q]').forEach((b) => b.addEventListener('click', () => {
+          const [qi, oi] = b.dataset.q.split(':').map(Number);
+          if (state.qAns[qi] !== undefined) return;
+          state.qAns[qi] = oi; if (oi === quizData[qi].c) state.qScore++;
+          renderQuiz();
+        }));
+        if (Object.keys(state.qAns).length === quizData.length) {
+          const msg = state.qScore >= 7 ? 'عالی! تسلط کامل بر تمامی مباحث جلسه دارید.' : (state.qScore >= 5 ? 'خوب! مرور بخش‌های تفصیلی تسلط شما را کامل‌تر می‌کند.' : 'پیشنهاد می‌شود بخش‌های ۱ تا ۵ را دوباره مرور نمایید.');
+          sum.innerHTML = '<strong>کارنامۀ نهایی:</strong> امتیاز شما <strong>' + toFa(state.qScore) + ' از ۸</strong> — ' + msg;
+          sum.classList.remove('hidden');
+        } else sum.classList.add('hidden');
+      }
+
+      /* ---------- استودیوی ۸ اسلایده آفلاین ---------- */
+      const slides = [
+        { b: 'اسلاید ۱ — جلد', t: 'اجزای اختیاری ابن‌لبون از بنت‌مخاض در نصاب ۲۶ شتر', pts: ['درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۸', 'بررسی فرع دوم مسئلۀ ۱ «العروة الوثقی» (ج ۲، ص ۲۷۵)', 'تاریخ: ۰۵ - ۱۰ - ۱۴۰۵ | تهیه و تنظیم: حجت‌الاسلام قادر بریسم'], q: '«بَلْ لَا يَبْعُدُ إِجْزَاؤُهُ عَنْهَا اخْتِيَاراً أَيْضاً»' },
+        { b: 'اسلاید ۲ — اقوال فقها', t: 'تقابل اضطرار و اختیار در جواهر الکلام (ج ۱۵، ص ۱۱۶–۱۱۷)', pts: ['فرع اول (فقدان بنت مخاض): موضع وفاق و صریح وسائل الشیعة (ب ۲، ح ۱).', 'قائلان به اجزای اختیاری: قواعد، تنقیح، إیضاح النافع، غنیه، جواهر و عروه.', 'مخالفان اجزای اختیاری: ظاهر مفید (مقنعه)، شیخ (خلاف)، ابن‌ادریس (سرائر) و تصریح برخی دیگر.'], q: 'غنیه: برابری قیمت ابن‌لبون ۳سالۀ نر با بنت مخاض ۲سالۀ ماده' },
+        { b: 'اسلاید ۳ — دلیل اول جواهر', t: 'قیام علوّ السنّ مقام الأنوثة و حکم جبران', pts: ['ماده بودن شتر به سبب تکثیر گله گران‌تر است؛ اما علوّ سنّ ابن‌لبون جای انوثت را می‌گیرد.', 'شاهد: نبود جبران در ابن‌لبون (إجماعاً) برخلاف پرداخت بنت لبون (جبران ۲ گوسفند یا ۲۰ درهم).', 'مستند: خبر ربیعة بن سمیع (وسائل الشیعة، أبواب زکاة الأنعام، ب ۱۳، ح ۲).'], q: '«لِقِيَامِ عُلُوِّ السِّنِّ مَقَامَ الْأُنُوثَةِ»' },
+        { b: 'اسلاید ۴ — ربیعة بن سمیع', t: 'تصحیف‌شناسی «زمعة بن صبیع» و صحت سند نجاشی', pts: ['ضبط «زمعة بن سبیع / صبیع» در وسائل تصحیف است و صحیح آن «ربیعة بن سمیع» می‌باشد.', 'ربیعة بن سمیع عامل صدقات امیرالمؤمنین (ع) و صاحب کتاب صدقات است.', 'نجاشی (رجال النجاشی، ص ۳–۷): از «سلفنا الصالح» و سند نجاشی صحیح و قابل تعویض با سند کلینی است.'], q: '«وَيُعْطِيهِ الْمُصَدِّقُ شَاتَيْنِ أَوْ عِشْرِينَ دِرْهَماً»' },
+        { b: 'اسلاید ۵ — دلیل دوم جواهر', t: 'انسباق قضیۀ وقتیه و حینیه از «إذا لم يكن»', pts: ['صاحب جواهر «إذا لم يكن عنده ابنة مخاض» را ظرفیتی (قضیۀ حینیه) می‌داند نه شرط حقیقی.', 'استدلال «وإلّا»: اگر شرط حقیقی حین الوجوب (حَول) بود، با یافتن بنت مخاض حین ادا مجزی نبود.', 'درحالی‌که اجزای بنت مخاض قطعاً معلوم است («مع معلومیّته»).'], q: '«وَ لِانْسِبَاقِ عَدَمِ إِرَادَةِ الشَّرْطِ حَقِيقَةً»' },
+        { b: 'اسلاید ۶ — نقد اول مستمسک', t: 'نقد دلیل اول: «عَدَمُ الدَّلِيلِ عَلَى الْأَوَّلِ»', pts: ['حکم جبران در بنت لبون و نبود آن در ابن‌لبون «قضیّة فی واقعة» است، نه قاعدۀ کلی.', 'از یک مصداق نمی‌توان قاعدۀ کلی «قیام علوّ السنّ مقام الأنوثة» را استنباط کرد.', 'مثال استاد: حتی در استقراء، فقر سه طلبه موجب کلیت «كلّ طالب علم فقير» نمی‌شود!'], q: 'مستمسک العروة الوثقی، ج ۹، ص ۷۰' },
+        { b: 'اسلاید ۷ — نقد دوم مستمسک', t: 'نقد دلیل دوم: «مَنْعُ الْانْسِبَاقِ الْمَذْكُورِ»', pts: ['ادعای عدم تبادر شرطیت از ادات شرط («إن لم يكن عنده بنت مخاض») در عرف اهل لغت بی‌اساس است.', 'در دو سه روایت نیز تعبیر شرطی «إن لم يكن» به صراحت آمده است.', 'ارزیابی استاد: پاسخ مرحوم آیت‌الله حکیم کامل و «کلام سدید» است.'], q: 'اجزای ابن‌لبون منحصر به صورت فقدان بنت مخاض است' },
+        { b: 'اسلاید ۸ — منابع دقیق', t: 'فهرست منابع علمی و رجالی جلسۀ ۲۸', pts: ['۱. وسائل الشیعة؛ أبواب زکاة الأنعام، ب ۲، ح ۱ و ب ۱۳، ح ۲.', '۲. العروة الوثقی (ج ۲، ص ۲۷۵) | جواهر الکلام (ج ۱۵، ص ۱۱۶–۱۱۷).', '۳. رجال النجاشی (ص ۳–۷) | مستمسک العروة الوثقی (ج ۹، ص ۷۰).'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList'); if (!box) return;
+        box.innerHTML = slides.map((s, i) => '<button type="button" class="slide-list-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>').join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => b.addEventListener('click', () => { state.slideIdx = Number(b.dataset.sl); renderSlideList(); drawCurrentSlide(); }));
+      }
+
+      function drawSlide(idx) {
+        const cv = $('#slideCanvas'); if (!cv) return;
+        const ctx = cv.getContext('2d'), W = 1080, H = state.ratio === '4:5' ? 1350 : 1920;
+        cv.width = W; cv.height = H;
+        const cs = getComputedStyle(document.documentElement);
+        const d1 = cs.getPropertyValue('--dark-1').trim(), d2 = cs.getPropertyValue('--dark-2').trim(), gold = cs.getPropertyValue('--gold').trim(), goldL = cs.getPropertyValue('--gold-light').trim(), soft = cs.getPropertyValue('--soft-bg').trim(), hd = cs.getPropertyValue('--heading').trim();
+        const ui = '"Vazirmatn", Tahoma, sans-serif', ar = '"Amiri", Tahoma, serif', sl = slides[idx], pad = 74;
+
+        const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, d1); g.addColorStop(1, d2);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = gold; ctx.lineWidth = 6; rr(ctx, 28, 28, W - 56, H - 56, 30); ctx.stroke();
+
+        ctx.direction = 'rtl'; ctx.fillStyle = goldL; ctx.font = '800 25px ' + ui; ctx.textAlign = 'right'; ctx.fillText(sl.b, W - pad, 98);
+        ctx.textAlign = 'left'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(toFa(idx + 1) + ' / ۸', pad, 98);
+
+        ctx.fillStyle = '#FFFBEB'; rr(ctx, pad, 122, W - pad * 2, 50, 12); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = '#0F172A'; ctx.font = '800 22px ' + ui; ctx.textAlign = 'center'; ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 155);
+
+        ctx.textAlign = 'right'; ctx.fillStyle = '#FFFFFF'; ctx.font = '900 ' + (state.ratio === '4:5' ? 40 : 46) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 236, W - pad * 2, state.ratio === '4:5' ? 60 : 70) + 18;
+
+        const ptSize = state.ratio === '4:5' ? 28 : 33, ptLH = state.ratio === '4:5' ? 46 : 54;
+        sl.pts.forEach((p) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const ws = p.split(' '); let line = '', lines = 1;
+          ws.forEach((w) => { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > W - pad * 2 - 70 && line) { lines++; line = w; } else line = t; });
+          const boxH = lines * ptLH + 34;
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, y, W - pad * 2, boxH, 16); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = d1; ctx.beginPath(); ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0F172A'; wrapRTL(ctx, p, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.ratio === '4:5' ? 22 : 30);
+        });
+
+        const hasQR = Boolean(state.qrImg), qY = H - 280, qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2), qX = hasQR ? (pad + 156) : pad;
+        ctx.fillStyle = soft; rr(ctx, qX, qY, qW, 120, 16); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = hd; ctx.font = '700 26px ' + ar; ctx.textAlign = 'center'; wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 42);
+        if (hasQR) {
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, qY - 9, 138, 138, 14); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke(); ctx.drawImage(state.qrImg, pad + 8, qY - 1, 122, 122);
+        }
+
+        ctx.strokeStyle = 'rgba(253,230,138,0.52)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(pad, H - 114); ctx.lineTo(W - pad, H - 114); ctx.stroke();
+        ctx.fillStyle = goldL; ctx.font = '800 21px ' + ui; ctx.textAlign = 'right';
+        ctx.fillText('فقه الزکاة — جلسه ۲۸ | ' + (state.customDate.trim() || '۰۵ - ۱۰ - ۱۴۰۵'), W - pad, H - 70);
+
+        const hTxt = '@doros_araki'; ctx.font = '800 22px ' + ui; const hW = ctx.measureText(hTxt).width;
+        drawEitaaBadgeCanvas(ctx, pad + hW + 10, H - 90, 28);
+        ctx.save(); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = goldL; ctx.fillText(hTxt, pad, H - 70); ctx.restore();
+      }
+      function drawCurrentSlide() { drawSlide(state.slideIdx); }
+
+      function buildCaption() {
+        const ta = $('#captionArea'); if (!ta) return;
+        ta.value = [
+          'درس خارج فقه الزکاة آیت‌الله اراکی (دامت برکاته) — جلسه ۲۸',
+          'تاریخ: ' + (state.customDate.trim() || '۰۵ - ۱۰ - ۱۴۰۵'),
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '',
+          'موضوع: فرع دوم مسئلۀ ۱ «العروة الوثقی» (ج ۲، ص ۲۷۵) — تأملی در اجزای اختیاری ابن‌لبون از بنت‌مخاض در نصاب ۲۶ شتر',
+          '',
+          'محورهای کلیدی جلسه:',
+          '۱. تقابل اقوال فقها در جواهر الکلام (ج ۱۵، ص ۱۱۶–۱۱۷): قائلان به اجزای اختیاری (قواعد، تنقیح، إیضاح النافع، غنیه، جواهر) در برابر ظاهر مفید (مقنعه)، شیخ (خلاف) و ابن‌ادریس (سرائر).',
+          '۲. دو دلیل صاحب جواهر: «قیام علوّ السنّ مقام الأنوثة» با استشهاد به خبر ربیعة بن سمیع (وسائل، ب ۱۳، ح ۲؛ تصحیف: زمعة بن صبیع؛ تصحیح با رجال النجاشی ص ۳–۷) و انسباق قضیۀ وقتیه از «إذا لم یکن».',
+          '۳. پذیرش نقد سدید مرحوم آیت‌الله حکیم در مستمسک (ج ۹، ص ۷۰): «عدم الدلیل علی الأوّل» (قضیّة فی واقعة بودن جبران) و «منع الانسباق المذکور».',
+          '',
+          'کانال رسمی ایتا: \u200E@doros_araki\u200E',
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '#فقه_الزکاة #آیت_الله_اراکی #نصاب_ابل #العروة_الوثقی #مستمسک #جلسه_۲۸'
+        ].join('\n');
+      }
+
+      function init() {
+        try {
+          applyTheme(safeGet('fz28_theme', 'sapphire'));
+          applyFont(parseFloat(safeGet('fz28_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeBtn)));
+          $('#fontDec')?.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          $('#fontReset')?.addEventListener('click', () => applyFont(1));
+          $('#fontInc')?.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+          $('#btnViewInfo')?.addEventListener('click', () => switchView('info'));
+          $('#btnViewStudio')?.addEventListener('click', () => switchView('studio'));
+
+          setupScrollSpy();
+
+          $$('[data-jw]').forEach((b) => b.addEventListener('click', () => { state.jwTab = b.dataset.jw; renderJW(); }));
+          renderJW();
+
+          $$('[data-evf]').forEach((b) => b.addEventListener('click', () => { state.evFilter = b.dataset.evf; state.evIdx = 0; renderGallery(); }));
+          renderGallery();
+          $('#evGallery')?.addEventListener('keydown', (e) => {
+            const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+            if (!list.length) return;
+            if (e.key === 'ArrowLeft') { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); }
+            else if (e.key === 'ArrowRight') { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); }
+          });
+
+          $$('[data-sim]').forEach((b) => b.addEventListener('click', () => { const [k, v] = b.dataset.sim.split(':'); state.sim[k] = v; renderSim(); }));
+          renderSim();
+
+          renderQuiz();
+          $('#quizResetBtn')?.addEventListener('click', () => { state.qAns = {}; state.qScore = 0; renderQuiz(); toast('آزمونک بازنشانی شد.'); });
+
+          buildCaption();
+          $('#studioDateInput')?.addEventListener('input', (e) => { state.customDate = e.target.value; buildCaption(); if (state.view === 'studio') drawCurrentSlide(); });
+          $('#ratio45')?.addEventListener('click', () => {
+            state.ratio = '4:5';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r45) r45.className = 'btn btn-primary';
+            if (r916) r916.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#ratio916')?.addEventListener('click', () => {
+            state.ratio = '9:16';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r916) r916.className = 'btn btn-primary';
+            if (r45) r45.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#qrInput')?.addEventListener('change', (e) => {
+            const f = e.target.files && e.target.files[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = (ev) => {
+              const im = new Image();
+              im.onload = () => {
+                state.qrImg = im;
+                const st = $('#qrStatus'); if (st) st.textContent = 'QR Code بارگذاری شد: ' + f.name;
+                $('#qrClearBtn')?.classList.remove('hidden');
+                drawCurrentSlide();
+              };
+              im.src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+          });
+          $('#qrClearBtn')?.addEventListener('click', () => {
+            state.qrImg = null;
+            const inp = $('#qrInput'); if (inp) inp.value = '';
+            const st = $('#qrStatus'); if (st) st.textContent = 'درج نشده (اختیاری)';
+            $('#qrClearBtn')?.classList.add('hidden');
+            drawCurrentSlide();
+          });
+          $('#dlCurrentBtn')?.addEventListener('click', () => {
+            drawSlide(state.slideIdx);
+            const a = document.createElement('a');
+            a.download = 'fiqh-zakat-s28-slide-0' + (state.slideIdx + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+            a.href = $('#slideCanvas').toDataURL('image/png');
+            a.click();
+            toast('اسلاید ' + toFa(state.slideIdx + 1) + ' دانلود شد.');
+          });
+          $('#dlAllBtn')?.addEventListener('click', () => {
+            slides.forEach((s, i) => setTimeout(() => {
+              drawSlide(i);
+              const a = document.createElement('a');
+              a.download = 'fiqh-zakat-s28-slide-0' + (i + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+              a.href = $('#slideCanvas').toDataURL('image/png');
+              a.click();
+              if (i === slides.length - 1) setTimeout(drawCurrentSlide, 280);
+            }, i * 380));
+            toast('در حال دانلود یک‌به‌یک هر ۸ اسلاید...');
+          });
+          $('#copyCapBtn')?.addEventListener('click', () => {
+            const ta = $('#captionArea'); if (!ta) return;
+            ta.select();
+            try { document.execCommand('copy'); toast('کپشن کانال کپی شد.'); } catch (e) { toast('امکان کپی خودکار وجود نداشت.'); }
+          });
+        } catch (err) {
+          console.error('Init error:', err);
+          toast('خطایی در راه‌اندازی رخ داد.');
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>
