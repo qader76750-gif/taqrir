@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۶</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ۱. متغیرهای طراحی و ۴ تم حوزوی با کنتراست استاندارد
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-ok: #ECFDF5;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-ok: #065F46;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --border-amber: #FCD34D;
+      --border-ok: #6EE7B7;
+      --border-danger: #FDA4AF;
+
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ۲. بازنشانی و تایپوگرافی فارسی/عربی
+       ===================================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: calc(16px * var(--font-scale)); }
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.92;
+      overflow-x: hidden;
+    }
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.22em;
+      line-height: 2.18;
+      font-weight: 700;
+    }
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+    .eitaa-icon { width: 20px; height: 20px; flex-shrink: 0; display: block; border-radius: 5px; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       ۳. نوار بالای چسبان دو‌ردیفه
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+    .progress-track { width: 100%; height: 4px; background-color: var(--border-soft); }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--dark-1), var(--gold)); transition: width 0.14s linear; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background-color: var(--dark-1); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.08rem; flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--heading); line-height: 1.38; }
+    .brand-sub { font-size: 0.76rem; font-weight: 700; color: var(--gold-dark); margin-top: 2px; }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px; border-radius: 10px;
+      font-size: 0.82rem; font-weight: 800; color: var(--text-body);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn:hover { background-color: #FFFFFF; color: var(--text-primary); }
+    .mode-btn.active { background-color: var(--dark-1); color: #FFFFFF; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2); }
+
+    .header-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-group {
+      display: inline-flex; align-items: center; gap: 6px;
+      background-color: var(--bg-slate); border: 1px solid var(--border);
+      border-radius: 12px; padding: 4px 8px;
+    }
+    .theme-dot {
+      width: 23px; height: 23px; border-radius: 50%;
+      border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .theme-dot:hover { transform: scale(1.14); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.08); }
+    .font-btn { padding: 3px 8px; border-radius: 7px; font-size: 0.78rem; font-weight: 800; color: var(--text-primary); }
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto;
+      padding: 8px 0 10px; border-top: 1px solid var(--border-soft); scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px;
+      background-color: var(--bg-slate); color: var(--text-primary);
+      border: 1px solid var(--border-soft); white-space: nowrap; transition: all 0.2s ease;
+    }
+    .sub-nav a:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--soft-border); }
+    .sub-nav a.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    /* =====================================================================
+       ۴. هیرو بنر با نقش هندسی لطیف
+       ===================================================================== */
+    main { padding: 24px 0 52px; display: flex; flex-direction: column; gap: 26px; }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.78rem; color: #E2E8F0; margin-bottom: 14px; }
+    .breadcrumb .sep, .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .hero-pill { font-size: 0.76rem; font-weight: 800; padding: 5px 13px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.14); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.28); }
+    .hero-pill.gold { background-color: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .hero-h1 { font-size: clamp(1.42rem, 2.7vw, 2rem); font-weight: 900; color: #FFFFFF; line-height: 1.58; margin-bottom: 12px; }
+    .hero-h1 span { color: var(--gold-light); }
+    .hero-lead { font-size: 0.92rem; color: #F1F5F9; max-width: 920px; margin-bottom: 20px; line-height: 1.92; }
+
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .meta-card { background-color: rgba(255, 255, 255, 0.11); border: 1px solid rgba(253, 230, 138, 0.32); border-radius: 14px; padding: 12px 15px; }
+    .meta-label { font-size: 0.74rem; color: var(--gold-light); font-weight: 800; margin-bottom: 3px; }
+    .meta-val { font-size: 0.88rem; color: #FFFFFF; font-weight: 800; }
+
+    .hero-axes { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background-color: #FFFFFF; color: #0F172A;
+      border-radius: 16px; padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.94rem; font-weight: 900; color: var(--heading); margin-bottom: 6px; }
+    .hero-axis-card p { font-size: 0.82rem; color: #334155; line-height: 1.78; }
+
+    /* =====================================================================
+       ۵. کارت بخش‌ها، نمایشگاه تب‌بندی‌شده و عناصر تعاملی
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card); color: var(--text-body);
+      border: 1px solid var(--border); border-radius: 24px;
+      padding: 22px; box-shadow: var(--shadow-md); scroll-margin-top: 138px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-head { border-bottom: 2px solid var(--border-soft); padding-bottom: 14px; margin-bottom: 20px; }
+    .sec-badge {
+      display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 4px 12px;
+      border-radius: 999px; background-color: var(--soft-bg); color: var(--heading);
+      border: 1px solid var(--soft-border); margin-bottom: 8px;
+    }
+    .sec-badge.amber { background-color: var(--bg-amber); color: var(--gold-dark); border-color: var(--border-amber); }
+    .sec-badge.ok { background-color: var(--bg-ok); color: var(--text-ok); border-color: var(--border-ok); }
+    .sec-badge.danger { background-color: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); }
+    .sec-title { font-size: 1.32rem; font-weight: 900; color: var(--heading); line-height: 1.48; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white { background-color: #FFFFFF; color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-soft { background-color: var(--bg-soft); color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-theme { background-color: var(--soft-bg); color: #0F172A; border: 2px solid var(--dark-2); border-radius: 16px; padding: 18px; }
+    .box-ok { background-color: var(--bg-ok); color: #064E3B; border: 2px solid var(--border-ok); border-radius: 16px; padding: 18px; }
+    .box-amber { background-color: var(--bg-amber); color: #0F172A; border: 2px solid var(--border-amber); border-radius: 16px; padding: 18px; }
+    .box-danger { background-color: var(--bg-danger); color: #0F172A; border: 2px solid #E11D48; border-radius: 16px; padding: 18px; }
+
+    .quote-box {
+      background-color: #FFFFFF; color: var(--heading);
+      border: 1px solid var(--border); border-right: 4px solid var(--gold);
+      border-radius: 12px; padding: 14px 18px; margin-top: 10px; font-weight: 700;
+    }
+    .ref-pill {
+      display: inline-block; margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+      font-size: 0.74rem; font-weight: 800;
+      color: var(--gold-dark); background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber); padding: 3px 11px; border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* نمایشگاه تب‌بندی‌شدهٔ آیات */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .ev-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .ev-tab {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 12px; border-radius: 12px;
+      background: #FFFFFF; color: #0F172A;
+      border: 1.5px solid var(--border);
+      font-size: 0.79rem; font-weight: 800; transition: all 0.16s ease;
+    }
+    .ev-tab:hover { background: var(--soft-bg); border-color: var(--dark-2); color: var(--heading); }
+    .ev-tab.active { background: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18); }
+    .ev-kind {
+      font-size: 0.68rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: var(--bg-amber); color: var(--gold-dark); border: 1px solid var(--border-amber);
+    }
+    .ev-tab.active .ev-kind { background: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .ev-card {
+      background: #FFFFFF; color: #0F172A;
+      border: 2px solid var(--border); outline: 1.5px solid var(--border-amber); outline-offset: -7px;
+      border-radius: 20px; padding: 24px 22px; min-height: 240px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-md); animation: evFadeIn 0.22s ease;
+    }
+    @keyframes evFadeIn { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .ev-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .ev-arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: clamp(1.22rem, 2.1vw, 1.54rem); line-height: 2.25; font-weight: 700;
+      color: #0F172A; text-align: center;
+      background: var(--bg-soft); border: 1px solid var(--border-soft); border-right: 5px solid var(--gold);
+      border-radius: 14px; padding: 18px 20px; margin: 6px 0 12px;
+    }
+    .ev-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft); }
+
+    /* تب‌ها، جریان و جدول */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px; border-radius: 12px; font-size: 0.81rem; font-weight: 800;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--dark-2); }
+    .tab-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18); }
+
+    .flow-row { display: grid; grid-template-columns: 1fr; gap: 10px; align-items: center; margin: 12px 0; }
+    @media (min-width: 768px) { .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; } }
+    .flow-arrow { text-align: center; font-size: 1.4rem; font-weight: 900; color: var(--gold-dark); }
+
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: 16px; border: 1px solid var(--border); margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 700px; font-size: 0.86rem; }
+    th { background-color: var(--dark-1); color: #FFFFFF; font-weight: 800; padding: 11px 13px; text-align: right; }
+    td { background-color: #FFFFFF; color: #0F172A; padding: 10px 13px; text-align: right; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+    tr:nth-child(even) td { background-color: #F8FAFC; }
+    tr.row-hl td { background-color: #FFFBEB; font-weight: 700; }
+
+    /* دکمه‌ها و آزمونک */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 12px; font-size: 0.84rem; font-weight: 800; transition: all 0.18s ease; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+    .btn-outline.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .quiz-opt {
+      width: 100%; text-align: right; padding: 11px 14px; border-radius: 12px;
+      background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.85rem; font-weight: 700; transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--dark-2); background-color: var(--soft-bg); color: var(--heading); }
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* استودیوی تصویر */
+    .studio-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 330px 1fr; } }
+    .slide-list-btn {
+      width: 100%; text-align: right; padding: 10px 13px; margin-bottom: 7px; border-radius: 12px;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.2s ease;
+    }
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .studio-input { width: 100%; padding: 8px 11px; border-radius: 10px; border: 1.5px solid var(--border); font-family: inherit; font-size: 0.83rem; color: #0F172A; background-color: #FFFFFF; margin-top: 4px; }
+    .canvas-stage { background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 18px; text-align: center; }
+    #slideCanvas { width: 100%; max-width: 440px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .caption-area { width: 100%; min-height: 175px; margin-top: 10px; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background-color: #FFFFFF; color: #0F172A; font-family: inherit; font-size: 0.84rem; line-height: 1.85; }
+
+    .toast {
+      position: fixed; bottom: 18px; left: 18px; right: 18px; max-width: 390px; z-index: 999;
+      background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--gold);
+      border-radius: 14px; padding: 12px 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem; font-weight: 800; display: flex; align-items: center; gap: 10px;
+    }
+    footer {
+      background-color: var(--dark-1); color: #FFFFFF; border-top: 3px solid var(--gold);
+      padding: 24px 16px; text-align: center; font-size: 0.86rem;
+      display: flex; flex-direction: column; gap: 7px; align-items: center;
+    }
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای چسبان ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۴۶</div>
+          <div>
+            <div class="brand-title">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۶</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <!-- آرم رسمی نارنجی ایتا قبل از اسم کانال -->
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:#0F172A; font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <!-- ۴ تم رنگی (لاجوردی، بنفش، زمردی، سرمه‌ای) -->
+          <div class="tool-group" title="تغییر تم رنگی (۴ تم)">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی لاجوردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش ارغوانی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="سبز زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" id="fontDec" class="font-btn">A-</button>
+            <button type="button" id="fontReset" class="font-btn">A</button>
+            <button type="button" id="fontInc" class="font-btn">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav" aria-label="ناوبری سریع بین بخش‌ها">
+        <a href="#sec1" class="active" data-nav="sec1">۱. نقد شهید صدر (۳ مقدمه)</a>
+        <a href="#sec2" data-nav="sec2">۲. بیان مختار استاد (۴ بند)</a>
+        <a href="#sec3" data-nav="sec3">۳. نمایشگاه آیات (۷ آیه)</a>
+        <a href="#sec4" data-nav="sec4">۴. آزمایشگاه تحلیلی</a>
+        <a href="#sec5" data-nav="sec5">۵. آزمونک (۸ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- هیرو بنر -->
+    <section class="hero-card" id="top">
+      <div class="breadcrumb">
+        <span>اصول عملیه</span><span class="sep">◄</span>
+        <span>اصل برائت</span><span class="sep">◄</span>
+        <span>برائت شرعی</span><span class="sep">◄</span>
+        <span>ادلۀ برائت شرعیه (آیات قرآن کریم)</span><span class="sep">◄</span>
+        <span class="cur">نقد استدلال به آیۀ «قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا...» (انعام: ۱۴۵)</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۴۶ | <span class="date-rtl"><span>۰۷</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></span>
+        <span class="hero-pill eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">نقد استدلال به آیۀ <span>«قُلْ لَا أَجِدُ...»</span>: تقریر شهید صدر و <span>بیان مختار استاد</span> بر پایۀ قاعدۀ عامۀ حلّ طعام</h1>
+      <p class="hero-lead">
+        بررسی ردّ سه‌مقدمه‌ای شهید صدر (قدس سره) بر استدلال به آیۀ انعام: ۱۴۵ (خصوصیت مقام نبوت و تبدیل عدم وجدان به «علم به عدم حرمت»)، و ارائۀ بیان مستقل و چهاربندی استاد که آیه را به سبب حاکمیت قاعدۀ عامۀ حلّ طعام در قرآن و تورات و وجود دلیل مثبتِ عدم حرمت، اساساً از دایرۀ برائت خارج می‌داند.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">سال تحصیلی و تاریخ</div>
+          <div class="meta-val">۱۴۰۵–۱۴۰۶ | <span class="date-rtl"><span>۰۷</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>۱. نقد شهید صدر (۳ مقدمه)</h3>
+          <p>عدم استقلال عدم الوجدان در عذریت، غلبۀ سببیت آن برای عدم العلم، و خروج آیه از برائت به سبب مقام نبوت و قید وحی (کاشف از علم به عدم حرمت).</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۲. بیان مختار استاد (۴ بند)</h3>
+          <p>اختصاص آیه به اطعمه، ثبوت قاعدۀ عامۀ حلّ طعام در قرآن و تورات (آل عمران: ۹۳، بقره: ۱۶۸، مائده: ۸۷–۸۸، نحل: ۱۱۴–۱۱۶) و محاجّه با بنی‌اسرائیل.</p>
+        </a>
+        <a href="#sec4" class="hero-axis-card">
+          <h3>۳. تمایز موضوعی کلیدی</h3>
+          <p>برائت: آیا صرف «عدم الدلیل علی الحرمة» کافی است؟ | آیه: «وجود الدلیل علی عدم الحرمة» از پیش موجود است ◄ خروج قطعی آیه از بحث برائت.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۱: مرور تقریب و ردّ سه‌مقدمه‌ای شهید صدر ==================== -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge danger">بخش ۱ — نقد استاد شهید (قدس سره)</span>
+        <h2 class="sec-title">۱. مرور تقریب استدلال و ردّ تفصیلی شهید صدر (ق) در سه مقدمه</h2>
+        <p class="sec-desc">روح این تقریب و نقد در کلام مرحوم شیخ نیز به‌اختصار آمده، اما بیان استاد شهید (ق) فنی‌تر و مفصل‌تر است</p>
+      </div>
+
+      <div class="quote-box arabic" style="text-align:center; font-size:1.3rem; margin-bottom:16px;">
+        ﴿قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُ إِلَّا أَنْ يَكُونَ مَيْتَةً أَوْ دَمًا مَسْفُوحًا أَوْ لَحْمَ خِنْزِيرٍ...﴾
+        <div><span class="ref-pill">سورۀ انعام، آیۀ ۱۴۵</span></div>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-sp="m1">مقدمۀ اول: عدم استقلال «عدم الوجدان» در عذریت</button>
+        <button type="button" class="tab-btn" data-sp="m2">مقدمۀ دوم: غلبۀ سببیّت برای «عدم العلم»</button>
+        <button type="button" class="tab-btn" data-sp="m3">مقدمۀ سوم: خصوصیت مقام نبوت و خروج از نزاع</button>
+      </div>
+      <div id="sadrCritPanel" class="box-soft" style="margin-bottom:16px;"></div>
+
+      <div class="box-theme">
+        <strong>خلاصۀ نقد شهید صدر (ق):</strong>
+        <p style="margin-top:4px;">آنچه برای اثبات برائت به کار می‌آید، عدم الوجدانِ کاشف از <strong>«عدم العلم»</strong> است؛ اما در خصوص آیه به سبب مقام نبوت و قید «فِي مَا أُوحِيَ إِلَيَّ»، عدم الوجدان کاشف از <strong>«علم به عدم حرمت»</strong> است و لذا آیه از محل بحث برائت خارج می‌شود.</p>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۲: بیان مختار استاد در چهار بند ==================== -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge ok">بخش ۲ — بیان مستقل و مختار آیت‌الله اراکی</span>
+        <h2 class="sec-title">۲. بیان مختار استاد در نقد استدلال به آیه (۴ بند)</h2>
+        <p class="sec-desc">این بیان با فرمایش استاد شهید، مرحوم شیخ و دیگر بزرگان تفاوت دارد و آیه را اساساً از دایرۀ برائت خارج می‌داند:</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-ar="b1">بند اول: اختصاص به اطعمه و قاعدۀ عامۀ حلیت</button>
+        <button type="button" class="tab-btn" data-ar="b2">بند دوم: تأکید آیات سورۀ نحل (ضرب‌القاعده)</button>
+        <button type="button" class="tab-btn" data-ar="b3">بند سوم: شرایع سابقه و محاجّۀ نبوی با تورات</button>
+        <button type="button" class="tab-btn" data-ar="b4">بند چهارم: تقدّم عمومات و تمایز موضوعی قطعی</button>
+      </div>
+      <div id="arakiPanel" class="box-soft" style="margin-bottom:16px;"></div>
+
+      <div class="box-ok">
+        <strong>جمع‌بندی قاطع استاد:</strong>
+        <p style="margin-top:4px;">مورد آیه جایی است که <strong>«دلیل بر عدم حرمت»</strong> (قاعدۀ عامۀ حلّ طعام) از پیش موجود است؛ طبیعی است تا دلیلی بر حرمت (مخصّص) نیاید از آن دست برداشته نمی‌شود. اما در برائت، دلیل کلی بر عدم حرمت نداریم و بحث در این است که آیا صرف <strong>«عدم الدلیل علی الحرمة»</strong> عدم حرمت را اثبات می‌کند یا خیر؟ پس آیه کاملاً از بحث برائت خارج و بعید است.</p>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۳: نمایشگاه تب‌بندی‌شدهٔ ۷ آیۀ قرآنی ==================== -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۳ — نمایشگاه جامع آیات جلسه ۴۶</span>
+        <h2 class="sec-title">۳. نمایشگاه تب‌بندی‌شدهٔ ۷ آیۀ قرآنی مورد استناد با منابع دقیق</h2>
+        <p class="sec-desc">هر تب یک آیۀ قرآنی را با منبع دقیق و جایگاه استدلالی آن نمایش می‌دهد (پیمایش با فیلتر و کلیدهای جهت‌نما):</p>
+      </div>
+
+      <div class="ev-gallery" id="evGallery" tabindex="0">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+          <h3 style="color:var(--heading); margin:0;">فیلتر آیات جلسه:</h3>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="btn btn-outline active" data-evf="all">همه (۷)</button>
+            <button type="button" class="btn btn-outline" data-evf="main">آیۀ محور و تورات (۲)</button>
+            <button type="button" class="btn btn-outline" data-evf="halal">عمومات حلّ طعام (۵)</button>
+          </div>
+        </div>
+        <div id="evTabs" class="ev-tabs" role="tablist"></div>
+        <div id="evCard"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۴: آزمایشگاه تحلیلی دو‌ابزاری ==================== -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۴ — آزمایشگاه تحلیلی تعاملی</span>
+        <h2 class="sec-title">۴. تفکیک‌گر «عدم الوجدان» (نقد شهید صدر) و «تمایز موضوعی» (مختار استاد)</h2>
+        <p class="sec-desc">مقایسۀ زندۀ دو رویکرد نقد بر آیۀ انعام: ۱۴۵ و تبیین دقیق فرق «عدم الدلیل علی الحرمة» با «وجود الدلیل علی عدم الحرمة»</p>
+      </div>
+
+      <!-- ابزار الف: تفکیک‌گر عدم الوجدان و تمایز موضوعی -->
+      <div class="box-soft" style="margin-bottom:22px;">
+        <span class="sec-badge">ابزار الف — سنجشگر خروج از برائت در دو رویکرد</span>
+        <h3>حالت مورد بررسی را انتخاب کنید تا نتیجۀ اصولی آن را مشاهده نمایید:</h3>
+        <div class="tabs-bar" style="margin-top:10px;">
+          <button type="button" class="tab-btn active" data-sim="nabi">۱. عدم وجدانِ نبی (ص) در وحی (نقد شهید صدر)</button>
+          <button type="button" class="tab-btn" data-sim="ghayr">۲. عدم وجدانِ غیرنبی پس از فحص (مطلوب برائت)</button>
+          <button type="button" class="tab-btn" data-sim="atemah">۳. وجود قاعدۀ عامۀ حلّ طعام (بیان مختار استاد)</button>
+        </div>
+        <div id="simResult"></div>
+      </div>
+
+      <!-- ابزار ب: جدول تطبیقی نقد شهید صدر در برابر بیان مختار استاد -->
+      <h3 style="color:var(--heading); margin-bottom:6px;">جدول مقایسۀ نقد شهید صدر (ق) و بیان مختار آیت‌الله اراکی</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>محور مقایسه</th>
+              <th>نقد استاد شهید صدر (قدس سره)</th>
+              <th>بیان مختار آیت‌الله اراکی (دامت برکاته)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>مبنای خروج آیه از برائت</strong></td>
+              <td>خصوصیت مقام نبوت و قید «فِي مَا أُوحِيَ إِلَيَّ»</td>
+              <td>اختصاص آیه به باب اطعمه و وجود قاعدۀ عامۀ «حلّ الطعام»</td>
+            </tr>
+            <tr class="row-hl">
+              <td><strong>تفسیر تعبیر «لَا أَجِدُ»</strong></td>
+              <td>عدم الوجدانِ کاشف از <strong>«علم به عدم حرمت»</strong> (نه عدم العلم)</td>
+              <td>متفرّع بر قاعدۀ عامۀ حلّ طعام و در مقام محاجّه با تورات (<strong>عدم وجدان مخصّص</strong>)</td>
+            </tr>
+            <tr>
+              <td><strong>موضع نسبت به دلیل مثبت</strong></td>
+              <td>در چارچوب کاشفیتِ عدم الوجدان بحث می‌کند</td>
+              <td>در مورد آیه، <strong>«دلیل بر عدم حرمت»</strong> از پیش موجود است؛ لذا نوبت به اصل برائت نمی‌رسد</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۵: آزمونک مرور (۸ پرسش) ==================== -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="sec-badge ok">بخش ۵ — خودارزیابی</span>
+          <h2 class="sec-title">۵. آزمونک مرور جامع جلسه ۴۶ (۸ پرسش چهارگزینه‌ای)</h2>
+          <p class="sec-desc">تصحيح فوری همراه با شرح علمی و کارنامۀ پایانی</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر (۸ اسلاید آفلاین) ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">استودیوی آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۸ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">هماهنگ با ۴ تم رنگی، دارای آرم رسمی ایتا کنار @doros_araki، تاریخ راست‌به‌چپ (۰۷ - ۱۰ - ۱۴۰۵) و آپلود اختیاری QR Code.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+          <div id="slideList"></div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800; color:var(--heading);">تاریخ جلسه (روز - ماه - سال):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="۰۷ - ۱۰ - ۱۴۰۵" />
+          </div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px; color:var(--heading);">افزودن اختیاری QR Code:</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer; padding:7px 12px; font-size:0.79rem;">آپلود تصویر QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="padding:7px 12px; font-size:0.79rem;">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.74rem; margin-top:5px;">درج نشده (اختیاری)</div>
+          </div>
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۸ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--heading);">کپشن آمادۀ کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer>
+    <div><strong>درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۶ | تاریخ: <span class="date-rtl"><span>۰۷</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== جاوااسکریپت مستقل و ایمن ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = {
+        theme: 'sapphire',
+        fontScale: 1,
+        view: 'info',
+        sp: 'm1',
+        ar: 'b1',
+        evFilter: 'all',
+        evIdx: 0,
+        sim: 'nabi',
+        qAns: {},
+        qScore: 0,
+        ratio: '4:5',
+        slideIdx: 0,
+        qrImg: null,
+        customDate: '۰۷ - ۱۰ - ۱۴۰۵'
+      };
+
+      let toastTimer = null;
+      function toast(m) {
+        const el = $('#toast'), tx = $('#toastText');
+        if (!el || !tx) return;
+        tx.textContent = m; el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      }
+
+      function safeGet(k, fb) { try { const v = localStorage.getItem(k); return v !== null ? v : fb; } catch (e) { return fb; } }
+      function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lh) {
+        const ws = String(text).split(' '); let line = '', cy = y;
+        for (let i = 0; i < ws.length; i++) {
+          const t = line ? line + ' ' + ws[i] : ws[i];
+          if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = ws[i]; cy += lh; }
+          else line = t;
+        }
+        if (line) { ctx.fillText(line, x, cy); cy += lh; }
+        return cy;
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save(); ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00'; rr(ctx, 0, 0, size, size, size * 0.26); ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') { ctx.fillStyle = '#FFFFFF'; ctx.fill(new Path2D(EITAA_PATH_D)); }
+        ctx.restore();
+      }
+
+      function applyTheme(t) {
+        const valid = ['sapphire', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(t) ? t : 'sapphire';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => b.classList.toggle('active', b.dataset.themeBtn === state.theme));
+        safeSet('uf46_theme', state.theme);
+        if (state.view === 'studio') drawCurrentSlide();
+      }
+
+      function applyFont(s) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(s) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('uf46_font', String(clamped));
+      }
+
+      function switchView(v) {
+        state.view = v;
+        $('#btnViewInfo')?.classList.toggle('active', v === 'info');
+        $('#btnViewStudio')?.classList.toggle('active', v === 'studio');
+        $('#viewInfo')?.classList.toggle('hidden', v !== 'info');
+        $('#viewStudio')?.classList.toggle('hidden', v !== 'studio');
+        $('#subNav')?.classList.toggle('hidden', v !== 'info');
+        if (v === 'studio') { renderSlideList(); drawCurrentSlide(); }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar'); if (!bar) return;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (window.scrollY / dh) * 100 : 0) + '%';
+        });
+        const secs = $$('main > section.card-section');
+        if (typeof IntersectionObserver !== 'undefined' && secs.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.view !== 'info') return;
+            entries.forEach((en) => {
+              if (en.isIntersecting) {
+                $$('#subNav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === en.target.id));
+              }
+            });
+          }, { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 });
+          secs.forEach((s) => io.observe(s));
+        }
+      }
+
+      /* ---------- بخش ۱: نقد سه‌مقدمه‌ای شهید صدر ---------- */
+      const spTabs = {
+        m1:
+          '<span class="sec-badge">مقدمۀ اول ردّ شهید صدر (ق)</span>' +
+          '<h3>عدم استقلال «عدم الوجدان» در عذریت</h3>' +
+          '<p>«عدم الوجدان» فی‌نفسه نمی‌تواند عذر از ارتکاب معصیت باشد؛ بلکه تنها به لحاظ نتیجۀ خود عذر است. عدم الوجدان می‌تواند سبب دو چیز شود: (۱) <strong>«عدم العلم بالحرمة»</strong> (که در اثبات برائت کمک می‌کند)، یا (۲) <strong>«علم به عدم الحرمة»</strong>.</p>',
+        m2:
+          '<span class="sec-badge amber">مقدمۀ دوم ردّ شهید صدر (ق)</span>' +
+          '<h3>غلبۀ سببیّتِ عدم الوجدان برای «عدم العلم»</h3>' +
+          '<p>در اغلب و اعمّ موارد، عدم الوجدان سبب «عدم العلم بالوجود» است نه سبب «علم به عدم الوجود». در آیه، عدم الوجدان («لَا أَجِدُ») موضوع حکم به عدم الحرمة و افترا بودن تحریم‌های بنی‌اسرائیل قرار گرفته است.</p>',
+        m3:
+          '<span class="sec-badge danger">مقدمۀ سوم ردّ شهید صدر (ق) — نقطۀ ابطال استدلال</span>' +
+          '<h3>خصوصیت مقام نبوت و قید «فِي مَا أُوحِيَ إِلَيَّ» ◄ علم به عدم حرمت</h3>' +
+          '<p>با وجود غلبۀ مزبور، در خصوص مورد آیه خصوصیتی هست: <strong>مقام نبوت پیامبر (ص) و قید وحی («فِي مَا أُوحِيَ إِلَيَّ»)</strong> اقتضا می‌کند که عدم الوجدانِ نبی (ص) سبب <strong>«علم به عدم حرمت»</strong> باشد، نه صرف «عدم العلم». و هرگاه علم به عدم حرمت باشد، موضوعاً از مبحث برائت خارج است.</p>'
+      };
+
+      function renderSP() {
+        const panel = $('#sadrCritPanel'); if (!panel) return;
+        $$('[data-sp]').forEach((b) => b.classList.toggle('active', b.dataset.sp === state.sp));
+        panel.innerHTML = spTabs[state.sp];
+      }
+
+      /* ---------- بخش ۲: بیان مختار استاد در ۴ بند ---------- */
+      const arTabs = {
+        b1:
+          '<span class="sec-badge">بند اول بیان مختار</span>' +
+          '<h3>اختصاص آیه به «اطعمه» و ثبوت قاعدۀ عامۀ حلیت طعام در شرایع الهی</h3>' +
+          '<p>آیه در خصوص اطعمه (<span class="arabic" style="font-size:1.05em;">«عَلَىٰ طَاعِمٍ يَطْعَمُهُ»</span>) وارد شده است. در قرآن و شرایع سابقه از جمله تورات، قاعدۀ عامۀ <strong>«کلّ طعام حلال إلا ما خرج بالدلیل»</strong> ثابت است (مراد از اصل در اینجا قاعده و عامّ است نه اصل عملی):</p>' +
+          '<div class="quote-box arabic">﴿كُلُّ الطَّعَامِ كَانَ حِلًّا لِبَنِي إِسْرَائِيلَ إِلَّا مَا حَرَّمَ إِسْرَائِيلُ عَلَىٰ نَفْسِهِ مِنْ قَبْلِ أَنْ تُنَزَّلَ التَّوْرَاةُ ۗ قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا إِنْ كُنْتُمْ صَادِقِينَ﴾ <span class="ref-pill" style="margin-top:0;">آل عمران: ۹۳</span></div>' +
+          '<div class="quote-box arabic">﴿يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا﴾ <span class="ref-pill" style="margin-top:0;">بقره: ۱۶۸</span> | ﴿وَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا﴾ <span class="ref-pill" style="margin-top:0;">مائده: ۸۷–۸۸</span></div>' +
+          '<p style="margin-top:8px;"><strong>نکتۀ نحوی استاد:</strong> «حلالاً طیباً» <strong>حال</strong> است برای «کلوا»؛ یعنی هرچه خدا به شما رزق داده همه‌اش حلال و طیب است مگر آنچه با دلیل خارج شود.</p>',
+        b2:
+          '<span class="sec-badge amber">بند دوم بیان مختار</span>' +
+          '<h3>تأکید آیات سورۀ نحل (۱۱۴–۱۱۶) بر «ضرب‌القاعده» در حلّ الطعام</h3>' +
+          '<div class="quote-box arabic">﴿فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا وَاشْكُرُوا نِعْمَتَ اللَّهِ إِنْ كُنْتُمْ إِيَّاهُ تَعْبُدُونَ * إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ وَمَا أُهِلَّ لِغَيْرِ اللَّهِ بِهِ... * وَلَا تَقُولُوا لِمَا تَصِفُ أَلْسِنَتُكُمُ الْكَذِبَ هَٰذَا حَلَالٌ وَهَٰذَا حَرَامٌ لِتَفْتَرُوا عَلَى اللَّهِ الْكَذِبَ...﴾ <div><span class="ref-pill">سورۀ نحل: ۱۱۴، ۱۱۵ و ۱۱۶</span></div></div>' +
+          '<p style="margin-top:8px;">پاسخ استاد به پرسشگر: «حلالاً طیباً» حال برای «کلوا» است و این مجموعه آیات به‌روشنی در مقام <strong>ضرب‌القاعده</strong> است که خارج از موارد منصوص، کلّ طعام حلال است.</p>',
+        b3:
+          '<span class="sec-badge">بند سوم بیان مختار</span>' +
+          '<h3>عمومیت قاعدۀ حلّ الطعام در شرایع سابقه و شیوۀ محاجّۀ نبوی با بنی‌اسرائیل</h3>' +
+          '<p>قرآن در <span class="arabic" style="font-size:1.05em;">﴿قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا﴾</span> (<span class="ref-pill" style="margin-top:0;">آل عمران: ۹۳</span>) به پیامبر (ص) شیوۀ محاجّه با بنی‌اسرائیل را می‌آموزد: خارج از آنچه در تورات حرام شده (از جمله «مَا حَرَّمَ إِسْرَائِيلُ عَلَىٰ نَفْسِهِ» که در تورات آمده) و خارج از آنچه بر من وحی شده («فِي مَا أُوحِيَ إِلَيَّ»)، هیچ تحریمی وجود ندارد و ادعاهای شما <strong>افتراء علی الله</strong> است.</p>',
+        b4:
+          '<span class="sec-badge ok">بند چهارم بیان مختار — نقطۀ اوج استدلال</span>' +
+          '<h3>تقدّم عمومات، معنای واقعی «لَا أَجِدُ» و تمایز «عدم الدلیل» از «وجود الدلیل»</h3>' +
+          '<ul style="padding-right:18px; margin-top:6px; display:flex; flex-direction:column; gap:8px;">' +
+            '<li><strong>تقدّم عمومات بر اصل:</strong> در باب اطعمه، عمومات حلیت وجود دارد؛ و با وجود دلیل عام و نصّ شرعی، نوبت به اصل عملی و برائت نمی‌رسد.</li>' +
+            '<li><strong>معنای «لَا أَجِدُ»:</strong> متفرّع بر قاعدۀ حاکم حلّ طعام و در مقام محاجّه با تورات است («لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ» هم‌ردیف «لَا تَجِدُونَ فِي مَا أُوحِيَ إِلَيْكُمْ»، تا بنی‌اسرائیل نگویند در تورات ما نیست ولی در قرآن آمده است؛ به تعبیر پرسشگر: <strong>عدم وجدان مخصّص</strong>).</li>' +
+            '<li><strong>تمایز موضوعی کلیدی:</strong> در برائت می‌خواهیم از صرف <strong>«عدم الدلیل علی الحرمة»</strong> عدم حرمت را ثابت کنیم؛ ولی در آیه، <strong>«وجود الدلیل علی عدم الحرمة»</strong> (قاعدۀ حلّ طعام) از پیش موجود است و طبیعتاً تا دلیل بر حرمت نیاید از آن دست برداشته نمی‌شود.</li>' +
+          '</ul>'
+      };
+
+      function renderAraki() {
+        const panel = $('#arakiPanel'); if (!panel) return;
+        $$('[data-ar]').forEach((b) => b.classList.toggle('active', b.dataset.ar === state.ar));
+        panel.innerHTML = arTabs[state.ar];
+      }
+
+      /* ---------- بخش ۳: نمایشگاه ۷ آیۀ قرآنی ---------- */
+      const galleryItems = [
+        { kind: 'main', kindLabel: 'آیۀ محور', tab: '۱. انعام: ۱۴۵', badge: 'آیۀ پنجم برائت (محور بحث)', arabic: '﴿قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُ إِلَّا أَنْ يَكُونَ مَيْتَةً أَوْ دَمًا مَسْفُوحًا أَوْ لَحْمَ خِنْزِيرٍ فَإِنَّهُ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ اللَّهِ بِهِ فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾', ref: 'سورۀ انعام: ۱۴۵', note: 'مورد نقد سه‌مقدمه‌ای شهید صدر و بیان مستقل چهاربندی آیت‌الله اراکی.' },
+        { kind: 'main', kindLabel: 'محاجّۀ تورات', tab: '۲. آل عمران: ۹۳', badge: 'قاعدۀ حلّ طعام در تورات و محاجّۀ نبوی', arabic: '﴿كُلُّ الطَّعَامِ كَانَ حِلًّا لِبَنِي إِسْرَائِيلَ إِلَّا مَا حَرَّمَ إِسْرَائِيلُ عَلَىٰ نَفْسِهِ مِنْ قَبْلِ أَنْ تُنَزَّلَ التَّوْرَاةُ ۗ قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا إِنْ كُنْتُمْ صَادِقِينَ﴾', ref: 'سورۀ آل عمران: ۹۳', note: 'اثبات وجود قاعدۀ عامۀ حلّ الطعام حتی در شریعت موسی (ع) و محاجّه بر پایۀ «عدم وجدان مخصّص».' },
+        { kind: 'halal', kindLabel: 'عموم حلیت', tab: '۳. بقره: ۱۶۸', badge: 'قاعدۀ عامۀ حلّ طعام در اسلام', arabic: '﴿يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا﴾', ref: 'سورۀ بقره: ۱۶۸', note: 'از عمومات صریح قرآنی در اثبات حلیت همۀ طعام‌ها مگر آنچه با دلیل خارج شود.' },
+        { kind: 'halal', kindLabel: 'عموم حلیت', tab: '۴. مائده: ۸۷–۸۸', badge: 'نهی از تحریم طیبات و حالیت «حلالاً طیباً»', arabic: '﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُحَرِّمُوا طَيِّبَاتِ مَا أَحَلَّ اللَّهُ لَكُمْ وَلَا تَعْتَدُوا ۚ إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ * وَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا﴾', ref: 'سورۀ مائده: ۸۷ و ۸۸', note: '«حلالاً طیباً» حال برای «کلوا» است؛ یعنی همۀ رزق الهی حلال و طیب است إلا ما خرج بالدلیل.' },
+        { kind: 'halal', kindLabel: 'ضرب‌القاعده', tab: '۵. نحل: ۱۱۴', badge: 'تأکید سورۀ نحل بر حلّ کل طعام', arabic: '﴿فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا وَاشْكُرُوا نِعْمَتَ اللَّهِ إِنْ كُنْتُمْ إِيَّاهُ تَعْبُدُونَ﴾', ref: 'سورۀ نحل: ۱۱۴', note: 'مقدمۀ ضرب‌القاعدۀ حلیت طعام در سیاق سورۀ نحل.' },
+        { kind: 'halal', kindLabel: 'موارد استثنا', tab: '۶. نحل: ۱۱۵', badge: 'حصر محرمات خارج‌شده با دلیل', arabic: '﴿إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ وَمَا أُهِلَّ لِغَيْرِ اللَّهِ بِهِ فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾', ref: 'سورۀ نحل: ۱۱۵', note: 'تبیین روشنِ استثناهای خارج‌شده از قاعدۀ عامۀ حلّ طعام («إلا ما دلّ الدلیل علی حرمته»).' },
+        { kind: 'halal', kindLabel: 'نفی افترا', tab: '۷. نحل: ۱۱۶', badge: 'نهی از افترای تحریمی بر خداوند', arabic: '﴿وَلَا تَقُولُوا لِمَا تَصِفُ أَلْسِنَتُكُمُ الْكَذِبَ هَٰذَا حَلَالٌ وَهَٰذَا حَرَامٌ لِتَفْتَرُوا عَلَى اللَّهِ الْكَذِبَ ۚ إِنَّ الَّذِينَ يَفْتَرُونَ عَلَى اللَّهِ الْكَذِبَ لَا يُفْلِحُونَ﴾', ref: 'سورۀ نحل: ۱۱۶', note: 'مذمت حرام شمردن اموری که خارج از دایرۀ محرمات منصوص و بدون دلیل شرعی‌اند.' }
+      ];
+
+      function renderGallery() {
+        const tabs = $('#evTabs'), card = $('#evCard');
+        if (!tabs || !card) return;
+        $$('[data-evf]').forEach((b) => b.classList.toggle('active', b.dataset.evf === state.evFilter));
+        const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+        if (state.evIdx >= list.length) state.evIdx = 0;
+        const cur = list[state.evIdx];
+
+        tabs.innerHTML = list.map((it, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx ? 'active' : '') + '" data-ev="' + idx + '">' +
+            '<span class="ev-kind">' + it.kindLabel + '</span><span>' + it.tab + '</span>' +
+          '</button>'
+        ).join('');
+
+        card.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top"><span class="sec-badge amber" style="margin:0;">' + cur.badge + '</span><span class="ref-pill" style="margin:0;">' + cur.ref + '</span></div>' +
+              '<div class="ev-arabic">' + cur.arabic + '</div>' +
+              '<p class="muted" style="text-align:center; font-size:0.9rem;">' + cur.note + '</p>' +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="evPrev" class="btn btn-outline">→ قبلی</button>' +
+              '<span style="font-weight:800; color:var(--heading); font-size:0.84rem;">' + toFa(state.evIdx + 1) + ' از ' + toFa(list.length) + '</span>' +
+              '<button type="button" id="evNext" class="btn btn-outline">بعدی ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabs.querySelectorAll('[data-ev]').forEach((b) => b.addEventListener('click', () => { state.evIdx = Number(b.dataset.ev); renderGallery(); }));
+        $('#evPrev')?.addEventListener('click', () => { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); });
+        $('#evNext')?.addEventListener('click', () => { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); });
+      }
+
+      /* ---------- بخش ۴: سنجشگر خروج از برائت ---------- */
+      const simMap = {
+        nabi: '<div class="box-danger"><span class="sec-badge danger">نقد شهید صدر (ق) ◄ خروج از محل نزاع</span><h3>عدم الوجدانِ نبی (ص) در «مَا أُوحِيَ إِلَيَّ» = علم به عدم حرمت</h3><p>با وجود اینکه عدم الوجدان غالباً سبب «عدم العلم» است، در خصوص مقام نبوت سبب «علم به عدم الحرمة» می‌شود؛ و با وجود علم به عدم حرمت، موضوع برائت منتفی است.</p></div>',
+        ghayr: '<div class="box-ok"><span class="sec-badge ok">محل نزاع واقعی در اصل برائت</span><h3>عدم الوجدانِ غیرنبی پس از فحص = صرف «عدم العلم / عدم الدلیل علی الحرمة»</h3><p>در مبحث اصالة البراءة دلیل کلی بر عدم حرمت نداریم و می‌خواهیم اثبات کنیم که آیا صرف نیافتن دلیل بر حرمت (عدم العلم بالحرمة) برای نفی عقاب و برائت کافی است یا خیر؟</p></div>',
+        atemah: '<div class="box-theme"><span class="sec-badge">بیان مختار آیت‌الله اراکی ◄ خروج قطعی آیه از برائت</span><h3>«وجود الدلیل علی عدم الحرمة» (قاعدۀ عامۀ حلّ طعام)</h3><p>در باب اطعمه از پیش دلیل مثبتِ عدم حرمت (آل عمران: ۹۳، بقره: ۱۶۸، مائده: ۸۷–۸۸، نحل: ۱۱۴–۱۱۶) وجود دارد؛ «لَا أَجِدُ» یعنی عدم وجدان مخصّص و با وجود دلیل عام، اصلاً نوبت به اصل برائت نمی‌رسد.</p></div>'
+      };
+
+      function renderSim() {
+        const out = $('#simResult'); if (!out) return;
+        $$('[data-sim]').forEach((b) => b.classList.toggle('active', b.dataset.sim === state.sim));
+        out.innerHTML = simMap[state.sim];
+      }
+
+      /* ---------- بخش ۵: آزمونک ۸ پرسشی ---------- */
+      const quizData = [
+        { q: '۱. بر اساس مقدمۀ اول نقد شهید صدر (ق)، چرا «عدم الوجدان» فی‌نفسه نمی‌تواند عذر از معصیت باشد؟', opts: ['زیرا تنها به لحاظ نتیجۀ خود (عدم العلم بالحرمة یا علم به عدم الحرمة) می‌تواند عذر باشد', 'زیرا عدم الوجدان همیشه موجب علم است', 'زیرا هیچ عذری در شریعت پذیرفته نیست', 'زیرا عدم الوجدان مختص به شبهات موضوعیه است'], c: 0, exp: 'آنچه در اثبات برائت کمک می‌کند عدم الوجدانی است که سبب «عدم العلم» باشد.' },
+        { q: '۲. نقطۀ کلیدی مقدمۀ سوم شهید صدر (ق) در ردّ استدلال به آیۀ انعام: ۱۴۵ چیست؟', opts: ['ضعف دلالت «طاعم»', 'خصوصیت مقام نبوت و قید «فِي مَا أُوحِيَ إِلَيَّ» که عدم الوجدان نبی را به «علم به عدم حرمت» مبدل می‌کند', 'نسخ شدن آیه توسط سورۀ مائده', 'اختصاص آیه به زمان اضطرار'], c: 1, exp: 'عدم الوجدانِ منجر به علم به عدم، آیه را از مبحث برائت خارج می‌کند.' },
+        { q: '۳. تفاوت بیان مختار آیت‌الله اراکی با نقد شهید صدر (ق) و مرحوم شیخ دربارۀ آیۀ انعام: ۱۴۵ چیست؟', opts: ['استاد استدلال به آیه برای برائت را می‌پذیرند', 'استاد آیه را به سبب اختصاص به «اطعمه» و وجود قاعدۀ عامۀ «حلّ الطعام» در قرآن و تورات، اساساً از دایرۀ برائت خارج می‌دانند', 'استاد تنها به مقدمۀ اول شهید صدر استناد می‌کنند', 'هیچ تفاوتی میان دو بیان وجود ندارد'], c: 1, exp: 'استاد تصریح کردند بیان ایشان با آنچه شهید صدر و مرحوم شیخ فرموده‌اند متفاوت است.' },
+        { q: '۴. کدام آیۀ شریفه نشان می‌دهد قاعدۀ عامۀ «کلّ طعام حلال إلا ما خرج بالدلیل» در تورات و میان بنی‌اسرائیل نیز برقرار بوده است؟', opts: ['«كُلُّ الطَّعَامِ كَانَ حِلًّا لِبَنِي إِسْرَائِيلَ إِلَّا مَا حَرَّمَ إِسْرَائِيلُ عَلَىٰ نَفْسِهِ... قُلْ فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا» (آل عمران: ۹۳)', '«لِيَهْلِكَ مَنْ هَلَكَ عَنْ بَيِّنَةٍ» (انفال: ۴۲)', '«وَمَا كُنَّا مُعَذِّبِينَ» (اسراء: ۱۵)', '«لَا يُكَلِّفُ اللَّهُ نَفْساً إِلَّا وُسْعَهَا» (بقره: ۲۸۶)'], c: 0, exp: 'سوره آل عمران: ۹۳ مبنای محاجّۀ پیامبر (ص) با تورات بنی‌اسرائیل در باب اطعمه است.' },
+        { q: '۵. تحلیل نحوی استاد از ترکیب «حَلَالًا طَيِّبًا» در آیات «كُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا» (مائده: ۸۸؛ نحل: ۱۱۴) چیست؟', opts: ['مفعول‌به است', '«حال» است برای «کلوا»؛ یعنی هرچه خدا به شما رزق دهد همه‌اش حلال و طیب است مگر آنچه با دلیل خارج شود', 'تمییز است', 'قید احترازی برای تفکیک حلال از حرام است'], c: 1, exp: 'استاد در پاسخ پرسشگر تأکید کردند این آیه ضرب‌القاعده می‌کند و «حلالاً طیباً» حال است.' },
+        { q: '۶. در بیان مختار استاد، مراد واقعی از تعبیر «قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ» چیست؟', opts: ['اثبات طریقیتِ عدم علم در تمام ابواب فقه', 'نفی افترای تحریمی در مقام محاجّه با تورات («لَا أَجِدُ» هم‌ردیف «لَا تَجِدُونَ» = عدم وجدان مخصّص برای قاعدۀ حلّ طعام)', 'بیان شک پیامبر (ص) در احکام اطعمه', 'بیان اصل احتیاط در مأکولات'], c: 1, exp: 'تا بنی‌اسرائیل نگویند اگر در تورات ما نیست در قرآن آمده است؛ نه در تورات هست و نه در قرآن.' },
+        { q: '۷. چرا با وجود عمومات حلیت در باب اطعمه (بقره: ۱۶۸؛ مائده: ۸۷–۸۸؛ نحل: ۱۱۴–۱۱۶)، نوبت به اصل برائت نمی‌رسد؟', opts: ['زیرا عمومات و ادلۀ عامّ بر اصول عملیه مقدم‌اند و حلیت اینجا به سبب دلیل خاص و عام است نه اصل عملی', 'زیرا اصل برائت فقط در عبادات جاری است', 'زیرا در اطعمه اصل بر حرمت است', 'زیرا این آیات مکی هستند'], c: 0, exp: 'اگر در این باب «اصل» هم گفته شود، مراد قاعده است نه اصل عملی.' },
+        { q: '۸. تمایز موضوعی کلیدی در جمع‌بندی نهایی استاد میان «مبحث برائت» و «مورد آیۀ انعام: ۱۴۵» چیست؟', opts: ['در برائت، بحث در کفایت صرف «عدم الدلیل علی الحرمة» است؛ ولی در آیه «وجود الدلیل علی عدم الحرمة» (قاعدۀ حلّ طعام) از پیش موجود است', 'در هر دو، دلیل بر عدم حرمت وجود ندارد', 'در برائت، دلیل مثبت بر عدم حرمت موجود است', 'در آیه، دلیلی بر عدم حرمت وجود ندارد'], c: 0, exp: 'وقتی دلیل بر عدم حرمت وجود دارد، تکلیف معلوم است و تا مخصّص نیاید از آن دست برداشته نمی‌شود؛ و این خارج از بحث برائت است.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#quizContainer'), sc = $('#quizScore'), sum = $('#quizSummary');
+        if (!grid || !sc || !sum) return;
+        sc.textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+        grid.innerHTML = quizData.map((it, i) => {
+          const p = state.qAns[i], done = p !== undefined, ok = done && p === it.c;
+          return '<div class="box-soft"><div style="font-weight:800; color:#0F172A; margin-bottom:10px;">' + it.q + '</div><div style="display:flex; flex-direction:column; gap:7px;">' +
+            it.opts.map((o, oi) => '<button type="button" class="quiz-opt ' + (done ? (oi === it.c ? 'correct' : (oi === p ? 'wrong' : '')) : '') + '" ' + (done ? 'disabled' : '') + ' data-q="' + i + ':' + oi + '">' + o + '</button>').join('') +
+            '</div>' + (done ? '<div class="' + (ok ? 'box-ok' : 'box-danger') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (ok ? 'صحیح!' : 'نادرست.') + '</strong> ' + it.exp + '</div>' : '') + '</div>';
+        }).join('');
+        grid.querySelectorAll('[data-q]').forEach((b) => b.addEventListener('click', () => {
+          const [qi, oi] = b.dataset.q.split(':').map(Number);
+          if (state.qAns[qi] !== undefined) return;
+          state.qAns[qi] = oi; if (oi === quizData[qi].c) state.qScore++;
+          renderQuiz();
+        }));
+        if (Object.keys(state.qAns).length === quizData.length) {
+          const msg = state.qScore >= 7 ? 'عالی! تسلط کامل بر تمامی مباحث جلسه ۴۶ دارید.' : (state.qScore >= 5 ? 'خوب! مرور بخش‌های تفصیلی تسلط شما را کامل‌تر می‌کند.' : 'پیشنهاد می‌شود بخش‌های ۱ تا ۴ را دوباره مرور نمایید.');
+          sum.innerHTML = '<strong>کارنامۀ نهایی:</strong> امتیاز شما <strong>' + toFa(state.qScore) + ' از ۸</strong> — ' + msg;
+          sum.classList.remove('hidden');
+        } else sum.classList.add('hidden');
+      }
+
+      /* ---------- استودیوی ۸ اسلایده آفلاین ---------- */
+      const slides = [
+        { b: 'اسلاید ۱ — جلد', t: 'نقد استدلال به آیۀ «قُلْ لَا أَجِدُ...» در برائت شرعیه', pts: ['درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۶', 'تقریر سه‌مقدمه‌ای نقد شهید صدر (ق) و بیان مستقل چهاربندی استاد', 'تاریخ: ۰۷ - ۱۰ - ۱۴۰۵ | تهیه و تنظیم: حجت‌الاسلام قادر بریسم'], q: '﴿قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُ...﴾ (انعام: ۱۴۵)' },
+        { b: 'اسلاید ۲ — نقد شهید صدر (۱ و ۲)', t: 'عدم استقلال «عدم الوجدان» و غلبۀ سببیت برای «عدم العلم»', pts: ['مقدمۀ ۱: عدم الوجدان فی‌نفسه عذر نیست؛ بلکه به لحاظ سببیت برای «عدم العلم» یا «علم به عدم» است.', 'مقدمۀ ۲: غالباً عدم الوجدان سبب «عدم العلم بالوجود» است نه «علم به عدم الوجود».', 'در آیه، «لَا أَجِدُ» موضوع نفی حرمت و افترا بودن تحریم‌های بنی‌اسرائیل قرار گرفته است.'], q: 'نقد شهید صدر فنی‌تر و مفصل‌تر از بیان مختصر شیخ است' },
+        { b: 'اسلاید ۳ — نقد شهید صدر (۳)', t: 'خصوصیت مقام نبوت و تبدیل عدم وجدان به «علم به عدم»', pts: ['مقدمۀ ۳: مقام نبوت و قید «فِي مَا أُوحِيَ إِلَيَّ» عدم وجدانِ نبی (ص) را سبب «علم به عدم حرمت» می‌سازد.', 'نتیجه: آیه کاشف از علم به عدم حرمت است نه عدم العلم بالحرمة.', 'با وجود علم به عدم حرمت، آیه موضوعاً از مبحث برائت خارج می‌شود.'], q: 'خروج آیه از برائت به سبب کاشفیت از «علم به عدم حرمت»' },
+        { b: 'اسلاید ۴ — بیان مختار (بند ۱)', t: 'اختصاص آیه به اطعمه و قاعدۀ عامۀ حلیت طعام در شرایع', pts: ['آیه مختص «اطعمه» است («عَلَىٰ طَاعِمٍ يَطْعَمُهُ»)؛ جایی که قاعدۀ عامۀ حلّ طعام ثابت است.', 'شواهد: آل عمران: ۹۳ (تورات)، بقره: ۱۶۸ و مائده: ۸۷–۸۸ («كُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا»).', '«حلالاً طیباً» حال است برای «کلوا»؛ یعنی همۀ رزق حلال است إلا ما خرج بالدلیل.'], q: '﴿كُلُّ الطَّعَامِ كَانَ حِلًّا لِبَنِي إِسْرَائِيلَ...﴾ (آل عمران: ۹۳)' },
+        { b: 'اسلاید ۵ — بیان مختار (بند ۲ و ۳)', t: 'ضرب‌القاعده در سورۀ نحل و محاجّۀ نبوی با تورات', pts: ['آیات سورۀ نحل (۱۱۴–۱۱۶) با صراحت قاعدۀ حلّ کل طعام و حصر محرمات را تبیین می‌کند.', 'محاجّۀ نبوی با بنی‌اسرائیل: «فَأْتُوا بِالتَّوْرَاةِ فَاتْلُوهَا» (آل عمران: ۹۳).', 'نه در تورات شما دلیلی بر حرمت هست و نه در قرآن من («لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ»).'], q: '﴿فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا...﴾ (نحل: ۱۱۴)' },
+        { b: 'اسلاید ۶ — بیان مختار (بند ۴)', t: 'تقدّم عمومات و معنای واقعی «لَا أَجِدُ»', pts: ['با وجود عمومات حلیت در باب اطعمه، اساساً نوبت به اصل عملی و برائت نمی‌رسد.', 'تعبیر «لَا أَجِدُ» متفرّع بر قاعدۀ حلّ طعام و به معنای «عدم وجدان مخصّص» در مقام محاجّه است.', 'هم‌ردیف «لَا تَجِدُونَ فِي مَا أُوحِيَ إِلَيْكُمْ» تا نگویند در قرآن آمده است.'], q: 'آیه هیچ ارتباطی با طریقیتِ صرفِ عدم علم ندارد' },
+        { b: 'اسلاید ۷ — تمایز موضوعی کلیدی', t: '«عدم الدلیل علی الحرمة» در برابر «وجود الدلیل علی عدم الحرمة»', pts: ['مبحث برائت: دلیل کلی بر عدم حرمت نیست؛ آیا صرف «عدم الدلیل علی الحرمة» کافی است؟', 'مورد آیه: «وجود الدلیل علی عدم الحرمة» (قاعدۀ حلّ طعام) از پیش موجود است.', 'تا دلیل بر حرمت نیاید از آن دلیل دست برداشته نمی‌شود ◄ خروج قطعی آیه از برائت.'], q: 'با وجود دلیل بر عدم حرمت، تکلیف معلوم و خارج از برائت است' },
+        { b: 'اسلاید ۸ — فهرست آیات جلسه', t: 'شواهد قرآنی جلسۀ ۴۶ اصول فقه', pts: ['آیۀ محور و محاجّه: سورۀ انعام (۱۴۵) | سورۀ آل عمران (۹۳).', 'عمومات حلّ طعام: سورۀ بقره (۱۶۸) | سورۀ مائده (۸۷ و ۸۸).', 'ضرب‌القاعده و نفی افترا: سورۀ نحل (۱۱۴، ۱۱۵ و ۱۱۶).'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList'); if (!box) return;
+        box.innerHTML = slides.map((s, i) => '<button type="button" class="slide-list-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>').join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => b.addEventListener('click', () => { state.slideIdx = Number(b.dataset.sl); renderSlideList(); drawCurrentSlide(); }));
+      }
+
+      function drawSlide(idx) {
+        const cv = $('#slideCanvas'); if (!cv) return;
+        const ctx = cv.getContext('2d'), W = 1080, H = state.ratio === '4:5' ? 1350 : 1920;
+        cv.width = W; cv.height = H;
+        const cs = getComputedStyle(document.documentElement);
+        const d1 = cs.getPropertyValue('--dark-1').trim(), d2 = cs.getPropertyValue('--dark-2').trim(), gold = cs.getPropertyValue('--gold').trim(), goldL = cs.getPropertyValue('--gold-light').trim(), soft = cs.getPropertyValue('--soft-bg').trim(), hd = cs.getPropertyValue('--heading').trim();
+        const ui = '"Vazirmatn", Tahoma, sans-serif', ar = '"Amiri", Tahoma, serif', sl = slides[idx], pad = 74;
+
+        const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, d1); g.addColorStop(1, d2);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = gold; ctx.lineWidth = 6; rr(ctx, 28, 28, W - 56, H - 56, 30); ctx.stroke();
+
+        ctx.direction = 'rtl'; ctx.fillStyle = goldL; ctx.font = '800 25px ' + ui; ctx.textAlign = 'right'; ctx.fillText(sl.b, W - pad, 98);
+        ctx.textAlign = 'left'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(toFa(idx + 1) + ' / ۸', pad, 98);
+
+        ctx.fillStyle = '#FFFBEB'; rr(ctx, pad, 122, W - pad * 2, 50, 12); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = '#0F172A'; ctx.font = '800 22px ' + ui; ctx.textAlign = 'center'; ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 155);
+
+        ctx.textAlign = 'right'; ctx.fillStyle = '#FFFFFF'; ctx.font = '900 ' + (state.ratio === '4:5' ? 40 : 46) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 236, W - pad * 2, state.ratio === '4:5' ? 60 : 70) + 18;
+
+        const ptSize = state.ratio === '4:5' ? 28 : 33, ptLH = state.ratio === '4:5' ? 46 : 54;
+        sl.pts.forEach((p) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const ws = p.split(' '); let line = '', lines = 1;
+          ws.forEach((w) => { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > W - pad * 2 - 70 && line) { lines++; line = w; } else line = t; });
+          const boxH = lines * ptLH + 34;
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, y, W - pad * 2, boxH, 16); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = d1; ctx.beginPath(); ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0F172A'; wrapRTL(ctx, p, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.ratio === '4:5' ? 22 : 30);
+        });
+
+        const hasQR = Boolean(state.qrImg), qY = H - 280, qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2), qX = hasQR ? (pad + 156) : pad;
+        ctx.fillStyle = soft; rr(ctx, qX, qY, qW, 120, 16); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = hd; ctx.font = '700 26px ' + ar; ctx.textAlign = 'center'; wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 42);
+        if (hasQR) {
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, qY - 9, 138, 138, 14); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke(); ctx.drawImage(state.qrImg, pad + 8, qY - 1, 122, 122);
+        }
+
+        ctx.strokeStyle = 'rgba(253,230,138,0.52)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(pad, H - 114); ctx.lineTo(W - pad, H - 114); ctx.stroke();
+        ctx.fillStyle = goldL; ctx.font = '800 21px ' + ui; ctx.textAlign = 'right';
+        ctx.fillText('اصول فقه — جلسه ۴۶ | ' + (state.customDate.trim() || '۰۷ - ۱۰ - ۱۴۰۵'), W - pad, H - 70);
+
+        const hTxt = '@doros_araki'; ctx.font = '800 22px ' + ui; const hW = ctx.measureText(hTxt).width;
+        drawEitaaBadgeCanvas(ctx, pad + hW + 10, H - 90, 28);
+        ctx.save(); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = goldL; ctx.fillText(hTxt, pad, H - 70); ctx.restore();
+      }
+      function drawCurrentSlide() { drawSlide(state.slideIdx); }
+
+      function buildCaption() {
+        const ta = $('#captionArea'); if (!ta) return;
+        ta.value = [
+          'درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۶',
+          'تاریخ: ' + (state.customDate.trim() || '۰۷ - ۱۰ - ۱۴۰۵'),
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '',
+          'موضوع: نقد استدلال به آیۀ «قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا...» (سوره انعام: ۱۴۵) — تقریر شهید صدر و بیان مختار استاد',
+          '',
+          'محورهای کلیدی جلسه:',
+          '۱. نقد سه‌مقدمه‌ای شهید صدر (ق): عدم استقلال عدم الوجدان، غلبۀ سببیت برای عدم العلم، و خروج آیه به واسطۀ مقام نبوت و تبدیل عدم وجدان به «علم به عدم حرمت».',
+          '۲. بیان مختار استاد در ۴ بند: اختصاص آیه به اطعمه، حاکمیت قاعدۀ عامۀ حلّ طعام در قرآن و تورات (آل عمران: ۹۳، بقره: ۱۶۸، مائده: ۸۷–۸۸، نحل: ۱۱۴–۱۱۶) و محاجّۀ نبوی.',
+          '۳. تمایز موضوعی کلیدی: در برائت، بحث از صرف «عدم الدلیل علی الحرمة» است؛ ولی در آیه «وجود الدلیل علی عدم الحرمة» از پیش موجود است ◄ خروج قطعی آیه از برائت.',
+          '',
+          'کانال رسمی ایتا: \u200E@doros_araki\u200E',
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '#اصول_فقه #آیت_الله_اراکی #اصل_برائت #برائت_شرعیه #سوره_انعام #جلسه_۴۶'
+        ].join('\n');
+      }
+
+      function init() {
+        try {
+          applyTheme(safeGet('uf46_theme', 'sapphire'));
+          applyFont(parseFloat(safeGet('uf46_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeBtn)));
+          $('#fontDec')?.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          $('#fontReset')?.addEventListener('click', () => applyFont(1));
+          $('#fontInc')?.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+          $('#btnViewInfo')?.addEventListener('click', () => switchView('info'));
+          $('#btnViewStudio')?.addEventListener('click', () => switchView('studio'));
+
+          setupScrollSpy();
+
+          $$('[data-sp]').forEach((b) => b.addEventListener('click', () => { state.sp = b.dataset.sp; renderSP(); }));
+          renderSP();
+
+          $$('[data-ar]').forEach((b) => b.addEventListener('click', () => { state.ar = b.dataset.ar; renderAraki(); }));
+          renderAraki();
+
+          $$('[data-evf]').forEach((b) => b.addEventListener('click', () => { state.evFilter = b.dataset.evf; state.evIdx = 0; renderGallery(); }));
+          renderGallery();
+          $('#evGallery')?.addEventListener('keydown', (e) => {
+            const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+            if (!list.length) return;
+            if (e.key === 'ArrowLeft') { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); }
+            else if (e.key === 'ArrowRight') { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); }
+          });
+
+          $$('[data-sim]').forEach((b) => b.addEventListener('click', () => { state.sim = b.dataset.sim; renderSim(); }));
+          renderSim();
+
+          renderQuiz();
+          $('#quizResetBtn')?.addEventListener('click', () => { state.qAns = {}; state.qScore = 0; renderQuiz(); toast('آزمونک بازنشانی شد.'); });
+
+          buildCaption();
+          $('#studioDateInput')?.addEventListener('input', (e) => { state.customDate = e.target.value; buildCaption(); if (state.view === 'studio') drawCurrentSlide(); });
+          $('#ratio45')?.addEventListener('click', () => {
+            state.ratio = '4:5';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r45) r45.className = 'btn btn-primary';
+            if (r916) r916.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#ratio916')?.addEventListener('click', () => {
+            state.ratio = '9:16';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r916) r916.className = 'btn btn-primary';
+            if (r45) r45.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#qrInput')?.addEventListener('change', (e) => {
+            const f = e.target.files && e.target.files[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = (ev) => {
+              const im = new Image();
+              im.onload = () => {
+                state.qrImg = im;
+                const st = $('#qrStatus'); if (st) st.textContent = 'QR Code بارگذاری شد: ' + f.name;
+                $('#qrClearBtn')?.classList.remove('hidden');
+                drawCurrentSlide();
+              };
+              im.src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+          });
+          $('#qrClearBtn')?.addEventListener('click', () => {
+            state.qrImg = null;
+            const inp = $('#qrInput'); if (inp) inp.value = '';
+            const st = $('#qrStatus'); if (st) st.textContent = 'درج نشده (اختیاری)';
+            $('#qrClearBtn')?.classList.add('hidden');
+            drawCurrentSlide();
+          });
+          $('#dlCurrentBtn')?.addEventListener('click', () => {
+            drawSlide(state.slideIdx);
+            const a = document.createElement('a');
+            a.download = 'usul-fiqh-s46-slide-0' + (state.slideIdx + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+            a.href = $('#slideCanvas').toDataURL('image/png');
+            a.click();
+            toast('اسلاید ' + toFa(state.slideIdx + 1) + ' دانلود شد.');
+          });
+          $('#dlAllBtn')?.addEventListener('click', () => {
+            slides.forEach((s, i) => setTimeout(() => {
+              drawSlide(i);
+              const a = document.createElement('a');
+              a.download = 'usul-fiqh-s46-slide-0' + (i + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+              a.href = $('#slideCanvas').toDataURL('image/png');
+              a.click();
+              if (i === slides.length - 1) setTimeout(drawCurrentSlide, 280);
+            }, i * 380));
+            toast('در حال دانلود یک‌به‌یک هر ۸ اسلاید...');
+          });
+          $('#copyCapBtn')?.addEventListener('click', () => {
+            const ta = $('#captionArea'); if (!ta) return;
+            ta.select();
+            try { document.execCommand('copy'); toast('کپشن کانال کپی شد.'); } catch (e) { toast('امکان کپی خودکار وجود نداشت.'); }
+          });
+        } catch (err) {
+          console.error('Init error:', err);
+          toast('خطایی در راه‌اندازی رخ داد.');
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>
