@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ۱. متغیرهای طراحی و ۴ تم حوزوی با کنتراست استاندارد
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-ok: #ECFDF5;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-ok: #065F46;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --border-amber: #FCD34D;
+      --border-ok: #6EE7B7;
+      --border-danger: #FDA4AF;
+
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ۲. بازنشانی و تایپوگرافی فارسی/عربی
+       ===================================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: calc(16px * var(--font-scale)); }
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.92;
+      overflow-x: hidden;
+    }
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.22em;
+      line-height: 2.22;
+      font-weight: 700;
+    }
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+    .eitaa-icon { width: 20px; height: 20px; flex-shrink: 0; display: block; border-radius: 5px; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       ۳. نوار بالای چسبان دو‌ردیفه
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+    .progress-track { width: 100%; height: 4px; background-color: var(--border-soft); }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--dark-1), var(--gold)); transition: width 0.14s linear; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background-color: var(--dark-1); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.08rem; flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--heading); line-height: 1.38; }
+    .brand-sub { font-size: 0.76rem; font-weight: 700; color: var(--gold-dark); margin-top: 2px; }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px; border-radius: 10px;
+      font-size: 0.82rem; font-weight: 800; color: var(--text-body);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn:hover { background-color: #FFFFFF; color: var(--text-primary); }
+    .mode-btn.active { background-color: var(--dark-1); color: #FFFFFF; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2); }
+
+    .header-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-group {
+      display: inline-flex; align-items: center; gap: 6px;
+      background-color: var(--bg-slate); border: 1px solid var(--border);
+      border-radius: 12px; padding: 4px 8px;
+    }
+    .theme-dot {
+      width: 23px; height: 23px; border-radius: 50%;
+      border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .theme-dot:hover { transform: scale(1.14); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.08); }
+    .font-btn { padding: 3px 8px; border-radius: 7px; font-size: 0.78rem; font-weight: 800; color: var(--text-primary); }
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto;
+      padding: 8px 0 10px; border-top: 1px solid var(--border-soft); scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px;
+      background-color: var(--bg-slate); color: var(--text-primary);
+      border: 1px solid var(--border-soft); white-space: nowrap; transition: all 0.2s ease;
+    }
+    .sub-nav a:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--soft-border); }
+    .sub-nav a.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    /* =====================================================================
+       ۴. هیرو بنر با نقش هندسی لطیف
+       ===================================================================== */
+    main { padding: 24px 0 52px; display: flex; flex-direction: column; gap: 26px; }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.78rem; color: #E2E8F0; margin-bottom: 14px; }
+    .breadcrumb .sep, .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .hero-pill { font-size: 0.76rem; font-weight: 800; padding: 5px 13px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.14); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.28); }
+    .hero-pill.gold { background-color: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .hero-h1 { font-size: clamp(1.42rem, 2.7vw, 2rem); font-weight: 900; color: #FFFFFF; line-height: 1.58; margin-bottom: 12px; }
+    .hero-h1 span { color: var(--gold-light); }
+    .hero-lead { font-size: 0.92rem; color: #F1F5F9; max-width: 920px; margin-bottom: 20px; line-height: 1.92; }
+
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .meta-card { background-color: rgba(255, 255, 255, 0.11); border: 1px solid rgba(253, 230, 138, 0.32); border-radius: 14px; padding: 12px 15px; }
+    .meta-label { font-size: 0.74rem; color: var(--gold-light); font-weight: 800; margin-bottom: 3px; }
+    .meta-val { font-size: 0.88rem; color: #FFFFFF; font-weight: 800; }
+
+    .hero-axes { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background-color: #FFFFFF; color: #0F172A;
+      border-radius: 16px; padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.94rem; font-weight: 900; color: var(--heading); margin-bottom: 6px; }
+    .hero-axis-card p { font-size: 0.82rem; color: #334155; line-height: 1.78; }
+
+    /* =====================================================================
+       ۵. کارت بخش‌ها، نمایشگاه تب‌بندی‌شده و عناصر تعاملی
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card); color: var(--text-body);
+      border: 1px solid var(--border); border-radius: 24px;
+      padding: 22px; box-shadow: var(--shadow-md); scroll-margin-top: 138px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-head { border-bottom: 2px solid var(--border-soft); padding-bottom: 14px; margin-bottom: 20px; }
+    .sec-badge {
+      display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 4px 12px;
+      border-radius: 999px; background-color: var(--soft-bg); color: var(--heading);
+      border: 1px solid var(--soft-border); margin-bottom: 8px;
+    }
+    .sec-badge.amber { background-color: var(--bg-amber); color: var(--gold-dark); border-color: var(--border-amber); }
+    .sec-badge.ok { background-color: var(--bg-ok); color: var(--text-ok); border-color: var(--border-ok); }
+    .sec-badge.danger { background-color: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); }
+    .sec-title { font-size: 1.32rem; font-weight: 900; color: var(--heading); line-height: 1.48; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white { background-color: #FFFFFF; color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-soft { background-color: var(--bg-soft); color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-theme { background-color: var(--soft-bg); color: #0F172A; border: 2px solid var(--dark-2); border-radius: 16px; padding: 18px; }
+    .box-ok { background-color: var(--bg-ok); color: #064E3B; border: 2px solid var(--border-ok); border-radius: 16px; padding: 18px; }
+    .box-amber { background-color: var(--bg-amber); color: #0F172A; border: 2px solid var(--border-amber); border-radius: 16px; padding: 18px; }
+    .box-danger { background-color: var(--bg-danger); color: #0F172A; border: 2px solid #E11D48; border-radius: 16px; padding: 18px; }
+    .box-dark { background: linear-gradient(135deg, var(--dark-1), var(--dark-2)); color: #FFFFFF; border: 2px solid var(--gold); border-radius: 16px; padding: 18px; }
+    .box-dark h3 { color: var(--gold-light); }
+    .box-dark p { color: #F1F5F9; }
+
+    .quote-box {
+      background-color: #FFFFFF; color: var(--heading);
+      border: 1px solid var(--border); border-right: 4px solid var(--gold);
+      border-radius: 12px; padding: 14px 18px; margin-top: 10px; font-weight: 700;
+    }
+    .ref-pill {
+      display: inline-block; margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+      font-size: 0.74rem; font-weight: 800;
+      color: var(--gold-dark); background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber); padding: 3px 11px; border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* نمایشگاه تب‌بندی‌شدهٔ روایات */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .ev-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ev-tab {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 13px; border-radius: 12px;
+      background: #FFFFFF; color: #0F172A;
+      border: 1.5px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.16s ease;
+    }
+    .ev-tab:hover { background: var(--soft-bg); border-color: var(--dark-2); color: var(--heading); }
+    .ev-tab.active { background: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18); }
+    .ev-kind {
+      font-size: 0.7rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: var(--bg-amber); color: var(--gold-dark); border: 1px solid var(--border-amber);
+    }
+    .ev-tab.active .ev-kind { background: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .ev-card {
+      background: #FFFFFF; color: #0F172A;
+      border: 2px solid var(--border); outline: 1.5px solid var(--border-amber); outline-offset: -7px;
+      border-radius: 20px; padding: 24px 22px; min-height: 245px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-md); animation: evFadeIn 0.22s ease;
+    }
+    @keyframes evFadeIn { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .ev-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .ev-arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: clamp(1.22rem, 2.1vw, 1.54rem); line-height: 2.28; font-weight: 700;
+      color: #0F172A; text-align: center;
+      background: var(--bg-soft); border: 1px solid var(--border-soft); border-right: 5px solid var(--gold);
+      border-radius: 14px; padding: 18px 20px; margin: 6px 0 12px;
+    }
+    .ev-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft); }
+
+    /* تب‌ها و جدول */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px; border-radius: 12px; font-size: 0.81rem; font-weight: 800;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--dark-2); }
+    .tab-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18); }
+
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: 16px; border: 1px solid var(--border); margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.86rem; }
+    th { background-color: var(--dark-1); color: #FFFFFF; font-weight: 800; padding: 11px 13px; text-align: right; }
+    td { background-color: #FFFFFF; color: #0F172A; padding: 10px 13px; text-align: right; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+    tr:nth-child(even) td { background-color: #F8FAFC; }
+    tr.row-hl td { background-color: #FFFBEB; font-weight: 700; }
+
+    /* دکمه‌ها و آزمونک */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 12px; font-size: 0.84rem; font-weight: 800; transition: all 0.18s ease; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+    .btn-outline.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .quiz-opt {
+      width: 100%; text-align: right; padding: 11px 14px; border-radius: 12px;
+      background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.85rem; font-weight: 700; transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--dark-2); background-color: var(--soft-bg); color: var(--heading); }
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* استودیوی تصویر */
+    .studio-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 330px 1fr; } }
+    .slide-list-btn {
+      width: 100%; text-align: right; padding: 10px 13px; margin-bottom: 7px; border-radius: 12px;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.2s ease;
+    }
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .studio-input { width: 100%; padding: 8px 11px; border-radius: 10px; border: 1.5px solid var(--border); font-family: inherit; font-size: 0.83rem; color: #0F172A; background-color: #FFFFFF; margin-top: 4px; }
+    .canvas-stage { background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 18px; text-align: center; }
+    #slideCanvas { width: 100%; max-width: 440px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .caption-area { width: 100%; min-height: 175px; margin-top: 10px; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background-color: #FFFFFF; color: #0F172A; font-family: inherit; font-size: 0.84rem; line-height: 1.85; }
+
+    .toast {
+      position: fixed; bottom: 18px; left: 18px; right: 18px; max-width: 390px; z-index: 999;
+      background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--gold);
+      border-radius: 14px; padding: 12px 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem; font-weight: 800; display: flex; align-items: center; gap: 10px;
+    }
+    footer {
+      background-color: var(--dark-1); color: #FFFFFF; border-top: 3px solid var(--gold);
+      padding: 24px 16px; text-align: center; font-size: 0.86rem;
+      display: flex; flex-direction: column; gap: 7px; align-items: center;
+    }
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای چسبان ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۱۸</div>
+          <div>
+            <div class="brand-title">درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۸</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <!-- آرم رسمی نارنجی ایتا قبل از اسم کانال -->
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:#0F172A; font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <!-- ۴ تم رنگی -->
+          <div class="tool-group" title="تغییر تم رنگی (۴ تم)">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی لاجوردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش ارغوانی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="سبز زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" id="fontDec" class="font-btn">A-</button>
+            <button type="button" id="fontReset" class="font-btn">A</button>
+            <button type="button" id="fontInc" class="font-btn">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav" aria-label="ناوبری سریع بین بخش‌ها">
+        <a href="#sec1" class="active" data-nav="sec1">۱. تقریر تعارض دو طایفه</a>
+        <a href="#sec2" data-nav="sec2">۲. «صَلَاةُ الصِّبْيَانِ» و شواهد تربیتی</a>
+        <a href="#sec3" data-nav="sec3">۳. دو وجه جمع عرفی و ختام بحث</a>
+        <a href="#sec4" data-nav="sec4">۴. لیالی مقمره و وقت تقویمی</a>
+        <a href="#sec5" data-nav="sec5">۵. نمایشگاه روایات و آزمایشگاه</a>
+        <a href="#sec6" data-nav="sec6">۶. آزمونک (۸ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- هیرو بنر -->
+    <section class="hero-card" id="top">
+      <div class="breadcrumb">
+        <span>مواقیت الصلاة</span><span class="sep">◄</span>
+        <span>وقت صلاة الصبح (ختام بحث)</span><span class="sep">◄</span>
+        <span class="cur">تحلیل «صَلَاةُ الصِّبْيَانِ»، جمع عرفی دو طایفه روایات و مقدمۀ «لیالی مقمره»</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۱۸ | <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></span>
+        <span class="hero-pill eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">تحلیل <span>«صَلَاةُ الصِّبْيَانِ»</span>، جمع عرفی روایات وقت نماز صبح و طرح مقدماتی <span>«لیالی مقمره»</span></h1>
+      <p class="hero-lead">
+        تقریر تعارض دو طایفه روایات نزد شیخنا الاستاذ آیت‌الله وحید (ق)، نقد استاد با تفکیک «صَلَاةُ الصِّبْيَانِ» (نماز صحیح تخفیفی) از «صورة الصلاة» همراه با شواهد تربیتی، ترجیح جمع عرفی «فضیلت و اجزاء» بر «اختیاری و اضطراری» و ختام بحث وقت فجر، و سپس طرح مقدماتی حکم شب‌های مهتابی و ضابطۀ احتیاط در وقت تقویمی.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">شماره جلسه و تاریخ</div>
+          <div class="meta-val">جلسه ۱۸ | <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>۱. تقریر تعارض نزد آیت‌الله وحید (ق)</h3>
+          <p>تقابل صحیحۀ ابی‌بصیر («ب ۲۷، ح ۱») و ابن سنان («ب ۲۶، ح ۵») با روایات صریح طلوع شمس (زراره، امیرالمؤمنین ع و موثقۀ عمّار ساباطی).</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۲. «صَلَاةُ الصِّبْيَانِ» و شواهد تربیتی</h3>
+          <p>«صَلَاةُ الصِّبْيَانِ» نماز صحیح تخفیفی است نه باطل (برخلاف «صورة الصلاة»)، همراه با ماجرای فرزندان آقابزرگ تهرانی و پسر شیخ جعفر کاشف‌الغطاء.</p>
+        </a>
+        <a href="#sec3" class="hero-axis-card">
+          <h3>۳. جمع عرفی، لیالی مقمره و تقویم</h3>
+          <p>ترجیح جمع «فضیلت و اجزاء» به قرینیت نصّ و اظهر بر ظاهر، طرح مقدماتی «لیالی مقمره» (مانع بودن مهتاب چون کوه و ابر) و احتیاط در وقت تقویمی.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۱: تقریر تعارض میان دو طایفه روایات نزد آیت‌الله وحید ==================== -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge danger">بخش ۱ — تقریر تعارض نزد شیخنا الاستاذ (ق)</span>
+        <h2 class="sec-title">۱. ادامۀ صحیحۀ ابی‌بصیر و تقابل دو طایفه روایات در انتهای وقت نماز صبح</h2>
+        <p class="sec-desc">شیخنا الاستاذ با اصرار بر ظهور «هَيْهَاتَ!» در صحیحۀ ابی‌بصیر و استثنایی بودن «وَلَٰكِنَّهُ» در صحیحۀ ابن سنان، تعارض میان دو طایفه را محکم می‌دانند</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="box-amber">
+          <span class="sec-badge amber">طایفۀ اول — دالّ بر پایان وقت با روشنی آسمان / شعاع شمس</span>
+          <h3>دو روایت مورد استناد برای تعارض</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>صحیحۀ ابی‌بصیر (ب ۲۷، ح ۱):</strong> «قُلْتُ: أَفَلَسْنَا فِي وَقْتٍ إِلَى أَنْ يَطْلُعَ شُعَاعُ الشَّمْسِ؟ قَالَ: هَيْهَاتَ! أَيْنَ يُذْهَبُ بِكَ؟ تِلْكَ صَلَاةُ الصِّبْيَانِ» — به نظر شیخنا الاستاذ، «هَيْهَاتَ!» یعنی عند طلوع شعاع الشمس (روشنی هوا) دیگر در وقت نیستیم!</li>
+            <li><strong>صحیحۀ ابن سنان (ب ۲۶، ح ۵):</strong> «لِكُلِّ صَلَاةٍ وَقْتَانِ، وَأَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا... وَلَٰكِنَّهُ وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ» — ایشان برخلاف مرحوم حکیم و استاد، «لَٰكِنْ» را ظهور در استثناء دانستند.</li>
+          </ul>
+        </div>
+
+        <div class="box-theme">
+          <span class="sec-badge">طایفۀ دوم — نصّ یا ظهور قوی در امتداد وقت تا طلوع شمس</span>
+          <h3>سه روایت صریح «إِلَى طُلُوعِ الشَّمْسِ»</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>۱. صحیحۀ زراره (ب ۲۷، ح ۶):</strong> <span class="arabic" style="font-size:1.05em;">«وَقْتُ صَلَاةِ الْغَدَاةِ مَا بَيْنَ طُلُوعِ الْفَجْرِ إِلَى طُلُوعِ الشَّمْسِ»</span>.</li>
+            <li><strong>۲. روایت امیرالمؤمنین (ع) (ب ۳۰، ح ۲):</strong> <span class="arabic" style="font-size:1.05em;">«مَنْ أَدْرَكَ مِنَ الْغَدَاةِ رَكْعَةً قَبْلَ طُلُوعِ الشَّمْسِ فَقَدْ أَدْرَكَ الْغَدَاةَ تَامَّةً»</span>.</li>
+            <li><strong>۳. موثقۀ عمّار ساباطی (ب ۳۰، ح ۱):</strong> <span class="arabic" style="font-size:1.05em;">«فَإِنْ صَلَّى رَكْعَةً مِنَ الْغَدَاةِ ثُمَّ طَلَعَتِ الشَّمْسُ فَلْيُتِمَّ الصَّلَاةَ وَقَدْ جَازَتْ صَلَاتُهُ»</span>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۲: نقد استظهار تعارض و تحلیل «صَلَاةُ الصِّبْيَانِ» ==================== -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge ok">بخش ۲ — نقد استاد بر تعارض در روایت ابی‌بصیر</span>
+        <h2 class="sec-title">۲. تحلیل معنای «صَلَاةُ الصِّبْيَانِ» (در برابر «صورة الصلاة») و شواهد تربیتی آن</h2>
+        <p class="sec-desc">برخلاف برداشت تعارض، خود تعبیر «تِلْكَ صَلَاةُ الصِّبْيَانِ» قرینۀ صریح بر اجزایی بودن آن نماز (با فضیلت کمتر) است!</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="box-ok">
+          <span class="sec-badge ok">«صَلَاةُ الصِّبْيَانِ» (صبی ممیّز)</span>
+          <h3>نماز صحیح، جامع‌الشرایط و تخفیفی ✔</h3>
+          <p>«صَلَاةُ الصِّبْيَانِ» صلاة باطله نیست! صبی ممیّز گرچه تکلیف ندارد، اما نمازش <strong>صحیح و واجد شرایط</strong> است؛ منتها به جهت <strong>تخفیف («يُخَفَّفُ عَنِ الصَّبِيِّ»)</strong>، کودک را اول طلوع فجر بیدار نمی‌کنند بلکه نزدیک طلوع آفتاب (زمان شروع زندگی و بیدار شدن مردم) بیدار می‌کنند تا نماز بخواند. پس این نماز با وقت اجزاء سازگار است ولی از وقت فضیلت خارج است.</p>
+        </div>
+
+        <div class="box-soft">
+          <span class="sec-badge danger">«صورة الصلاة» (صبی غیرممیّز)</span>
+          <h3>نماز غیرجامع‌الشرایط کودکان خردسال ✖</h3>
+          <p>آنچه جامع‌الشرایط نیست، <strong>«صورة الصلاة»</strong> است نه «صَلَاةُ الصِّبْيَانِ»؛ مانند بچۀ پیش از سن تمییز که با پدرش می‌ایستد، گاهی رکوع می‌کند و گاهی نمی‌کند، وسط نماز دراز می‌کشد یا راه می‌رود. پس اطلاق «صَلَاةُ الصِّبْيَانِ» خود دلیل صحت و داخل وقت بودن آن نماز است.</p>
+        </div>
+      </div>
+
+      <!-- تب‌های دو شاهد تربیتی استاد -->
+      <h3 style="color:var(--heading); margin-bottom:10px;">شواهد تاریخی و تربیتی استاد دربارۀ پیامد سخت‌گیری در بیدار کردن نوجوانان پیش از فجر:</h3>
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-st="agha">۱. ماجرای فرزندان مرحوم آقابزرگ تهرانی و خاطرۀ علینقی منزوی</button>
+        <button type="button" class="tab-btn" data-st="kashif">۲. داستان نماز شب پسر شیخ جعفر کاشف‌الغطاء</button>
+      </div>
+      <div id="storyPanel" class="box-amber"></div>
+    </section>
+
+    <!-- ==================== بخش ۳: بررسی دو وجه جمع عرفی و ختام بحث وقت فجر ==================== -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۳ — جمع عرفی بر فرض تعارض (مبنای شیخنا الاستاذ و تأیید استاد)</span>
+        <h2 class="sec-title">۳. مقایسۀ دو وجه جمع عرفی و پایان یافتن بحث وقت صلاة الفجر</h2>
+        <p class="sec-desc">حتی بر فرض پذیرش تعارض میان دو طایفه (مبنای آیت‌الله وحید ق)، مقتضای جمع عرفی «قرینیت نصّ و اظهر بر ظاهر» است:</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="box-ok">
+          <span class="sec-badge ok">وجه جمع اول — مقبول و عرفی ✔</span>
+          <h3>حمل بر «وقت فضیلت» و «وقت اجزاء»</h3>
+          <p style="margin-bottom:8px;">روایات امتداد وقت تا طلوع شمس (به‌ویژه <span class="arabic" style="font-size:1.05em;">«مَنْ أَدْرَكَ رَكْعَةً فَقَدْ أَدْرَكَ الْوَقْتَ كُلَّهُ»</span> یا <span class="arabic" style="font-size:1.05em;">«فَقَدْ أَجْزَأَهُ»</span>) در مقام بیان تکلیف عامۀ مکلفین و <strong>نصّ یا اظهر</strong> در استمرار وقت اجزاء تا طلوع شمس‌اند.</p>
+          <p>در مقابل، روایات شعاع شمس و تجلّل السماء نهایتاً <strong>ظاهر</strong>ند؛ و به قاعدۀ جمع عرفی (قرینیت نصّ و اظهر بر ظاهر)، آن ظاهر را بر پایان <strong>وقت فضیلت</strong> حمل می‌کنیم.</p>
+        </div>
+
+        <div class="box-danger">
+          <span class="sec-badge danger">وجه جمع دوم — غیرمقبول ✖</span>
+          <h3>حمل بر «وقت اختیاری» و «وقت اضطراری»</h3>
+          <p>حمل روایات طلوع شمس بر وقت اضطراری و روایات شعاع شمس بر وقت اختیاری ناصحیح است؛ زیرا اولاً وقت اختیاری و اضطراری مخصوص برخی صلوات است، و ثانیاً روایات «إِلَى طُلُوعِ الشَّمْسِ» و ادراک یک رکعت شبه‌نصّ در تکلیف عامۀ مکلفین و وقت اختیاری هستند و نمی‌توان از آن ظهور قوی دست برداشت.</p>
+        </div>
+      </div>
+
+      <div class="box-theme">
+        <strong>نتیجۀ نهایی بحث وقت نماز صبح:</strong> چه به بیان استاد (نبود تعارض در هر دو روایت ابن سنان و ابی‌بصیر) و چه به بیان جمع عرفی شیخنا الاستاذ (قرینیت نصّ بر ظاهر)، وقت اجزای نماز صبح برای همۀ مکلفین تا <strong>طلوع شمس</strong> ادامه دارد و بحث وقت صلاة الفجر خاتمه یافت.
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۴: طرح مقدماتی لیالی مقمره و احتیاط در وقت تقویمی ==================== -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۴ — چشم‌انداز بحث آینده و پرسش و پاسخ پایانی</span>
+        <h2 class="sec-title">۴. طرح مقدماتی حکم «لیالی مقمره» (شب‌های مهتابی) و احتیاط در وقت تقویمی</h2>
+        <p class="sec-desc">تتمۀ بحث وقت صلاة الفجر برای هفتۀ آینده و پاسخ به پرسش پیرامون ۲ تا ۴ دقیقه یا ۱۰ دقیقه احتیاط در تقویم</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="box-white">
+          <span class="sec-badge amber">طرح بحث آینده — حکم «لیالی مقمره» (شب‌های مهتابی)</span>
+          <h3>دو احتمال در تأثیر نور مهتاب بر طلوع فجر</h3>
+          <ul style="padding-right:18px; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+            <li><strong>احتمال ۱ (تغییر ملاک دید):</strong> باید صبر کرد تا سفیدی صبح آن‌قدر گسترش و شدت یابد که بر نور مهتاب غلبه کرده و با چشم عادی دیده شود.</li>
+            <li><strong>احتمال ۲ (مانع بودن مهتاب چون کوه و ابر):</strong> همان‌گونه که کوهستان یا ابر صرفاً مانع دیدن سپیدۀ صبح است (و وقت را عوض نمی‌کند)، نور مهتاب نیز فقط مانع رؤیت است و ملاک واقعی همان <strong>خطّ ابیض معترض</strong> است نه غلبۀ بر مهتاب!</li>
+          </ul>
+        </div>
+
+        <div class="box-soft">
+          <span class="sec-badge">پرسش و پاسخ پایانی — احتیاط در وقت تقویمی</span>
+          <h3>۲ تا ۴ دقیقه یا ۱۰ دقیقه احتیاط در غیر لیالی مقمره؟</h3>
+          <p style="margin-bottom:8px;">امروزه چون خودمان در صحرا افق را نمی‌بینیم و بر اساس محاسبات نجومی و تقویم عمل می‌کنیم، برای اطمینان از نبود خطای جزئی، احتیاط ۲ تا ۳ دقیقه‌ای توصیه می‌شود.</p>
+          <p><strong>پاسخ به پرسش ۱۰ دقیقه احتیاط:</strong> میزان احتیاط کاملاً تابع <strong>درجۀ اطمینان شما به دقت وقت تقویمی و حساب نجومی</strong> است؛ اگر اطمینان دارید خطای تقویم بیش از ۲، ۳ یا ۴ دقیقه نیست، ۱۰ دقیقه وجهی ندارد! اما اگر احتمال خطای ۱۰ دقیقه‌ای می‌دهید، بله احتیاط کنید.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۵: نمایشگاه ۵ روایت و آزمایشگاه تحلیلی ==================== -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۵ — نمایشگاه روایات جلسه ۱۸ و آزمایشگاه تحلیلی</span>
+        <h2 class="sec-title">۵. نمایشگاه تب‌بندی‌شدهٔ ۵ روایت با اعراب کامل + جدول تطبیقی دو وجه جمع</h2>
+        <p class="sec-desc">تمامی روایات جلسه با اعراب صحیح در گیومه «» و منبع دقیق از وسائل الشیعة (پیمایش با فیلتر و جهت‌نما):</p>
+      </div>
+
+      <div class="ev-gallery" id="evGallery" tabindex="0">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+          <h3 style="color:var(--heading); margin:0;">فیلتر روایات جلسه ۱۸:</h3>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="btn btn-outline active" data-evf="all">همه (۵)</button>
+            <button type="button" class="btn btn-outline" data-evf="t1">طایفۀ اول: شعاع شمس و تجلّل (۲)</button>
+            <button type="button" class="btn btn-outline" data-evf="t2">طایفۀ دوم: طلوع شمس (۳)</button>
+          </div>
+        </div>
+        <div id="evTabs" class="ev-tabs" role="tablist"></div>
+        <div id="evCard"></div>
+      </div>
+
+      <!-- جدول تطبیقی جمع عرفی -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>محور مقایسه</th>
+              <th>طایفۀ اول (ابی‌بصیر و ابن سنان)</th>
+              <th>طایفۀ دوم (زراره، امیرالمؤمنین ع، عمّار)</th>
+              <th>نتیجۀ جمع عرفی (یا عدم تعارض)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>مفاد ظاهری</strong></td>
+              <td>نهی از تأخیر تا «شُعَاعُ الشَّمْسِ» / «يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ»</td>
+              <td>امتداد وقت «إِلَى طُلُوعِ الشَّمْسِ» و اجزاء با ادراک ۱ رکعت</td>
+              <td>قرینیت نصّ و اظهر (طایفۀ دوم) بر ظاهر (طایفۀ اول)</td>
+            </tr>
+            <tr class="row-hl">
+              <td><strong>حمل نهایی</strong></td>
+              <td><strong>پایان وقت فضیلت</strong> (با قرینۀ «تِلْكَ صَلَاةُ الصِّبْيَانِ» و صدر ابن سنان)</td>
+              <td><strong>پایان وقت اجزاء</strong> برای عامۀ مکلفین تا طلوع شمس</td>
+              <td>نفی تفکیک اختیاری و اضطراری در نماز صبح</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۶: آزمونک مرور (۸ پرسش) ==================== -->
+    <section id="sec6" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="sec-badge ok">بخش ۶ — خودارزیابی</span>
+          <h2 class="sec-title">۶. آزمونک مرور جامع جلسه ۱۸ (۸ پرسش چهارگزینه‌ای)</h2>
+          <p class="sec-desc">تصحيح فوری همراه با شرح علمی و کارنامۀ پایانی</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر (۸ اسلاید آفلاین) ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">استودیوی آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۸ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">هماهنگ با ۴ تم رنگی، دارای آرم رسمی ایتا کنار @doros_araki، تاریخ راست‌به‌چپ (۰۹ - ۱۰ - ۱۴۰۵) و آپلود اختیاری QR Code.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+          <div id="slideList"></div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800; color:var(--heading);">تاریخ جلسه (روز - ماه - سال):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="۰۹ - ۱۰ - ۱۴۰۵" />
+          </div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px; color:var(--heading);">افزودن اختیاری QR Code:</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer; padding:7px 12px; font-size:0.79rem;">آپلود تصویر QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="padding:7px 12px; font-size:0.79rem;">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.74rem; margin-top:5px;">درج نشده (اختیاری)</div>
+          </div>
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۸ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--heading);">کپشن آمادۀ کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer>
+    <div><strong>درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۸ | تاریخ: <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== جاوااسکریپت مستقل و ایمن ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = {
+        theme: 'sapphire',
+        fontScale: 1,
+        view: 'info',
+        stTab: 'agha',
+        evFilter: 'all',
+        evIdx: 0,
+        qAns: {},
+        qScore: 0,
+        ratio: '4:5',
+        slideIdx: 0,
+        qrImg: null,
+        customDate: '۰۹ - ۱۰ - ۱۴۰۵'
+      };
+
+      let toastTimer = null;
+      function toast(m) {
+        const el = $('#toast'), tx = $('#toastText');
+        if (!el || !tx) return;
+        tx.textContent = m; el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      }
+
+      function safeGet(k, fb) { try { const v = localStorage.getItem(k); return v !== null ? v : fb; } catch (e) { return fb; } }
+      function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lh) {
+        const ws = String(text).split(' '); let line = '', cy = y;
+        for (let i = 0; i < ws.length; i++) {
+          const t = line ? line + ' ' + ws[i] : ws[i];
+          if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = ws[i]; cy += lh; }
+          else line = t;
+        }
+        if (line) { ctx.fillText(line, x, cy); cy += lh; }
+        return cy;
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save(); ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00'; rr(ctx, 0, 0, size, size, size * 0.26); ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') { ctx.fillStyle = '#FFFFFF'; ctx.fill(new Path2D(EITAA_PATH_D)); }
+        ctx.restore();
+      }
+
+      function applyTheme(t) {
+        const valid = ['sapphire', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(t) ? t : 'sapphire';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => b.classList.toggle('active', b.dataset.themeBtn === state.theme));
+        safeSet('fs18_theme', state.theme);
+        if (state.view === 'studio') drawCurrentSlide();
+      }
+
+      function applyFont(s) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(s) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('fs18_font', String(clamped));
+      }
+
+      function switchView(v) {
+        state.view = v;
+        $('#btnViewInfo')?.classList.toggle('active', v === 'info');
+        $('#btnViewStudio')?.classList.toggle('active', v === 'studio');
+        $('#viewInfo')?.classList.toggle('hidden', v !== 'info');
+        $('#viewStudio')?.classList.toggle('hidden', v !== 'studio');
+        $('#subNav')?.classList.toggle('hidden', v !== 'info');
+        if (v === 'studio') { renderSlideList(); drawCurrentSlide(); }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar'); if (!bar) return;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (window.scrollY / dh) * 100 : 0) + '%';
+        });
+        const secs = $$('main > section.card-section');
+        if (typeof IntersectionObserver !== 'undefined' && secs.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.view !== 'info') return;
+            entries.forEach((en) => {
+              if (en.isIntersecting) {
+                $$('#subNav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === en.target.id));
+              }
+            });
+          }, { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 });
+          secs.forEach((s) => io.observe(s));
+        }
+      }
+
+      /* ---------- بخش ۲: شواهد تربیتی ---------- */
+      const storyTabs = {
+        agha:
+          '<span class="sec-badge amber">شاهد تربیتی ۱ — مرحوم آقابزرگ تهرانی و خاطرۀ علینقی منزوی</span>' +
+          '<h3>پیامد سخت‌گیری در بیدار کردن نوجوان ۱۴ ساله پیش از طلوع فجر</h3>' +
+          '<p>مرحوم آقابزرگ تهرانی از فقهای دست اول و اهل تقوا و زهد بودند، اما فرزندان و نوه‌شان (کاوه) گرایش‌های کمونیستی سختی یافتند (با آنکه به نقل آقای سید عبدالعزیز طباطبایی، پسرش نزد پدر نماز شب می‌خواند و اجازه روایت گرفت!). مرحوم علینقی منزوی در شرح حال خود (در الذریعه یا طبقات أعلام الشیعة) می‌نویسد: <em>«در سامرا ۱۴ سالم بود؛ پدرم پیش از طلوع فجر بیدارم می‌کرد و به حرم می‌برد و تا یک ساعت و نیم پس از طلوع شمس (حدود ۳.۵ ساعت) مشغول نماز و دعا بودیم!»</em> — سخت‌گیری افراطی با نوجوان عامل دلزدگی او شد.</p>',
+        kashif:
+          '<span class="sec-badge amber">شاهد تربیتی ۲ — پسر شیخ جعفر کاشف‌الغطاء</span>' +
+          '<h3>نیت اجباری نماز شب برای امتثال امر پدر!</h3>' +
+          '<p>شیخ جعفر کاشف‌الغطاء به پسرانش امر می‌کرد نماز شب بخوانند و به اتاق‌هایشان سرکشی می‌کرد. شبی از کنار در اتاق یکی از پسرانش گذشت و شنید نیت می‌کند: <strong class="arabic" style="font-size:1.05em;">«أُصَلِّي صَلَاةَ اللَّيْلِ بِأَمْرٍ مِنَ الشَّيْخِ جَعْفَرٍ، اللَّهُ أَكْبَرُ!»</strong> وقتی در را باز کرد و پرسید یعنی چه؟ پسر گفت به امتثال امر شما می‌خوانم وگرنه خودم بلند نمی‌شوم!</p>'
+      };
+
+      function renderStory() {
+        const panel = $('#storyPanel'); if (!panel) return;
+        $$('[data-st]').forEach((b) => b.classList.toggle('active', b.dataset.st === state.stTab));
+        panel.innerHTML = storyTabs[state.stTab];
+      }
+
+      /* ---------- بخش ۵: نمایشگاه ۵ روایت با اعراب کامل و گیومه «» ---------- */
+      const galleryItems = [
+        {
+          kind: 't1', kindLabel: 'طایفۀ ۱', tab: '۱. صحیحۀ ابی‌بصیر (ب ۲۷، ح ۱)',
+          badge: 'روایت اول طایفۀ اول — نقل صدوق و کلینی',
+          arabic: '«سَأَلْتُ أَبَا عَبْدِ اللَّهِ (عَلَيْهِ السَّلَامُ) فَقُلْتُ: مَتَى يَحْرُمُ الطَّعَامُ وَالشَّرَابُ عَلَى الصَّائِمِ وَتَحِلُّ الصَّلَاةُ صَلَاةُ الْفَجْرِ؟ فَقَالَ: إِذَا اعْتَرَضَ الْفَجْرُ فَكَانَ كَالْقُبْطِيَّةِ الْبَيْضَاءِ، فَثَمَّ يَحْرُمُ الطَّعَامُ عَلَى الصَّائِمِ وَتَحِلُّ الصَّلَاةُ صَلَاةُ الْفَجْرِ. قُلْتُ: أَفَلَسْنَا فِي وَقْتٍ إِلَى أَنْ يَطْلُعَ شُعَاعُ الشَّمْسِ؟ قَالَ: هَيْهَاتَ! أَيْنَ يُذْهَبُ بِكَ؟ تِلْكَ صَلَاةُ الصِّبْيَانِ»',
+          ref: 'وسائل الشیعة، کتاب الصلاة، ابواب المواقیت، ب ۲۷، ح ۱',
+          note: 'تحلیل استاد: تعبیر «تِلْكَ صَلَاةُ الصِّبْيَانِ» خود قرینۀ وقت فضیلت است نه بطلان نماز.'
+        },
+        {
+          kind: 't1', kindLabel: 'طایفۀ ۱', tab: '۲. صحیحۀ ابن سنان (ب ۲۶، ح ۵)',
+          badge: 'روایت دوم طایفۀ اول — مورد اختلاف حکیم و وحید',
+          arabic: '«لِكُلِّ صَلَاةٍ وَقْتَانِ، وَأَوَّلُ الْوَقْتَيْنِ أَفْضَلُهُمَا: وَقْتُ صَلَاةِ الْفَجْرِ حِينَ يَنْشَقُّ الْفَجْرُ إِلَى أَنْ يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ، وَلَا يَنْبَغِي تَأْخِيرُ ذَٰلِكَ عَمْداً، وَلَٰكِنَّهُ وَقْتُ مَنْ شُغِلَ أَوْ نَسِيَ أَوْ سَهَا أَوْ نَامَ...»',
+          ref: 'وسائل الشیعة، کتاب الصلاة، ابواب المواقیت، ب ۲۶، ح ۵',
+          note: 'برخلاف استظهار شیخنا الاستاذ از «لَٰكِنْ»، استاد استدلال مرحوم حکیم در حمل آن بر فضیلت و اجزاء را قوی دانستند.'
+        },
+        {
+          kind: 't2', kindLabel: 'طایفۀ ۲', tab: '۳. صحیحۀ زراره (ب ۲۷، ح ۶)',
+          badge: 'روایت اول طایفۀ دوم — صریح در طلوع شمس',
+          arabic: '«وَقْتُ صَلَاةِ الْغَدَاةِ مَا بَيْنَ طُلُوعِ الْفَجْرِ إِلَى طُلُوعِ الشَّمْسِ»',
+          ref: 'وسائل الشیعة، کتاب الصلاة، ابواب المواقیت، ب ۲۷، ح ۶',
+          note: 'نصّ یا ظاهر قوی در امتداد وقت نماز صبح تا طلوع شمس برای عامۀ مکلفین.'
+        },
+        {
+          kind: 't2', kindLabel: 'طایفۀ ۲', tab: '۴. روایت امیرالمؤمنین ع (ب ۳۰، ح ۲)',
+          badge: 'روایت دوم طایفۀ دوم — ادراک یک رکعت',
+          arabic: '«قَالَ أَمِيرُ الْمُؤْمِنِينَ (عَلَيْهِ السَّلَامُ): مَنْ أَدْرَكَ مِنَ الْغَدَاةِ رَكْعَةً قَبْلَ طُلُوعِ الشَّمْسِ فَقَدْ أَدْرَكَ الْغَدَاةَ تَامَّةً»',
+          ref: 'وسائل الشیعة، کتاب الصلاة، ابواب المواقیت، ب ۳۰، ح ۲',
+          note: 'صحیح‌السند نزد شیخنا الاستاذ و استاد؛ نصّ در استمرار وقت اجزاء تا طلوع شمس.'
+        },
+        {
+          kind: 't2', kindLabel: 'طایفۀ ۲', tab: '۵. موثقۀ عمّار ساباطی (ب ۳۰، ح ۱)',
+          badge: 'روایت سوم طایفۀ دوم — جواز و اتمام صلاة',
+          arabic: '«فَإِنْ صَلَّى رَكْعَةً مِنَ الْغَدَاةِ ثُمَّ طَلَعَتِ الشَّمْسُ فَلْيُتِمَّ الصَّلَاةَ وَقَدْ جَازَتْ صَلَاتُهُ»',
+          ref: 'وسائل الشیعة، کتاب الصلاة، ابواب المواقیت، ب ۳۰، ح ۱',
+          note: 'صریح در اینکه با ادراک یک رکعت پیش از طلوع شمس، نماز در وقت واقع شده و مجزی است.'
+        }
+      ];
+
+      function renderGallery() {
+        const tabs = $('#evTabs'), card = $('#evCard');
+        if (!tabs || !card) return;
+        $$('[data-evf]').forEach((b) => b.classList.toggle('active', b.dataset.evf === state.evFilter));
+        const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+        if (state.evIdx >= list.length) state.evIdx = 0;
+        const cur = list[state.evIdx];
+
+        tabs.innerHTML = list.map((it, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx ? 'active' : '') + '" data-ev="' + idx + '">' +
+            '<span class="ev-kind">' + it.kindLabel + '</span><span>' + it.tab + '</span>' +
+          '</button>'
+        ).join('');
+
+        card.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top"><span class="sec-badge amber" style="margin:0;">' + cur.badge + '</span><span class="ref-pill" style="margin:0;">' + cur.ref + '</span></div>' +
+              '<div class="ev-arabic">' + cur.arabic + '</div>' +
+              '<p class="muted" style="text-align:center; font-size:0.9rem;">' + cur.note + '</p>' +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="evPrev" class="btn btn-outline">→ قبلی</button>' +
+              '<span style="font-weight:800; color:var(--heading); font-size:0.84rem;">' + toFa(state.evIdx + 1) + ' از ' + toFa(list.length) + '</span>' +
+              '<button type="button" id="evNext" class="btn btn-outline">بعدی ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabs.querySelectorAll('[data-ev]').forEach((b) => b.addEventListener('click', () => { state.evIdx = Number(b.dataset.ev); renderGallery(); }));
+        $('#evPrev')?.addEventListener('click', () => { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); });
+        $('#evNext')?.addEventListener('click', () => { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); });
+      }
+
+      /* ---------- بخش ۶: آزمونک ۸ پرسشی ---------- */
+      const quizData = [
+        { q: '۱. چرا شیخنا الاستاذ (آیت‌الله وحید ق) تعارض میان صحیحۀ ابی‌بصیر و روایات طلوع شمس را محکم دانستند؟', opts: ['زیرا در پاسخ «أَفَلَسْنَا فِي وَقْتٍ؟» حضرت فرمود «هَيْهَاتَ!» که ظهورش نفی بودن در وقت عند طلوع شعاع الشمس است', 'زیرا سند صحیحۀ ابی‌بصیر ضعیف است', 'زیرا صحیحۀ زراره مرسله است', 'زیرا «شُعَاعُ الشَّمْسِ» به معنای غروب است'], c: 0, exp: 'به تقریر ایشان، «أَفَلَسْنَا» یعنی نحن فی وقت، و «هَيْهَاتَ!» یعنی لسنا فی وقت.' },
+        { q: '۲. کدام سه روایت در طایفۀ دوم (دالّ بر امتداد وقت نماز صبح «إِلَى طُلُوعِ الشَّمْسِ») در جلسه یادآوری شدند؟', opts: ['صحیحۀ زراره (ب ۲۷، ح ۶)، روایت امیرالمؤمنین ع (ب ۳۰، ح ۲) و موثقۀ عمّار ساباطی (ب ۳۰، ح ۱)', 'فقط صحیحۀ ابن سنان', 'روایت ربیعة بن سمیع و مرسلۀ صدوق', 'فقط موثقۀ عمّار ساباطی'], c: 0, exp: 'هر سه روایت نصّ یا دارای ظهور قوی در امتداد وقت اجزاء تا طلوع شمس‌اند.' },
+        { q: '۳. تفاوت میان «صَلَاةُ الصِّبْيَانِ» و «صورة الصلاة» در نقد استاد بر استظهار تعارض چیست؟', opts: ['«صَلَاةُ الصِّبْيَانِ» نماز صحیح و جامع‌الشرایط (ولی تخفیفی از جهت وقت) است، اما «صورة الصلاة» نماز غیرجامع‌الشرایط کودکان غیرممیّز است', 'هر دو نماز باطل هستند', '«صورة الصلاة» مخصوص بالغان است', '«صَلَاةُ الصِّبْيَانِ» خارج از وقت خوانده می‌شود'], c: 0, exp: 'بنابراین خود تعبیر «تِلْكَ صَلَاةُ الصِّبْيَانِ» قرینۀ داخل وقت اجزاء بودن (و خروج از وقت فضیلت) است.' },
+        { q: '۴. مقصود استاد از نقل خاطرۀ علینقی منزوی (فرزند مرحوم آقابزرگ تهرانی) و پسر شیخ جعفر کاشف‌الغطاء چه بود؟', opts: ['تبیین این نکتۀ تربیتی که بیدار کردن کودک در اول فجر دشوار است و در تربیت دینی کودک را تخفیفاً نزدیک طلوع آفتاب بیدار می‌کنند', 'اثبات وجوب نماز شب بر کودکان', 'نقد سند الذریعه', 'اثبات استحباب بیدار ماندن ۳.۵ ساعته در حرم'], c: 0, exp: 'سخت‌گیری افراطی با کودکان و نوجوانان در اول فجر می‌تواند موجب دلزدگی و واکنش منفی شود.' },
+        { q: '۵. بر فرض پذیرش تعارض (مبنای آیت‌الله وحید ق)، چرا وجه جمع «فضیلت و اجزاء» بر وجه جمع «اختیاری و اضطراری» ترجیح داده شد؟', opts: ['به ملاک قرینیت عرفی نصّ و اظهر (روایات «إِلَى طُلُوعِ الشَّمْسِ» و «مَنْ أَدْرَكَ رَكْعَةً») بر ظاهر (روایات شعاع شمس و تجلّل السماء)', 'زیرا همۀ نمازها وقت اضطراری دارند', 'زیرا روایات شعاع شمس نصّ‌اند و روایات طلوع شمس مجمل', 'زیرا هر دو طایفه تساقط می‌کنند'], c: 0, exp: 'همواره نصّ و اظهر بر ظاهر قرینیت عرفی دارند و آن را توضیح می‌دهند.' },
+        { q: '۶. دو احتمال مطرح‌شده در طرح مقدماتی مسئلۀ آیندۀ «لیالی مقمره» (شب‌های مهتابی) کدام‌اند؟', opts: ['صبر تا غلبۀ سپیدۀ صبح بر نور مهتاب در دید چشم عادی، در برابر مانع بودن نور مهتاب همچون ابر و کوه و ملاک بودن همان خطّ ابیض معترض', 'قضا کردن نماز صبح در شب‌های مهتابی', 'ادغام نماز مغرب و صبح در شب مهتابی', 'تأخیر نماز تا طلوع شمس در شب مهتابی'], c: 0, exp: 'نور مهتاب همچون کوه و ابر صرفاً مانع رؤیت است یا ملاک تحدید وقت؟ این بحث هفتۀ آینده خواهد بود.' },
+        { q: '۷. ملاک تعیین میزان احتیاط در وقت تقویمی (۲ تا ۴ دقیقه یا ۱۰ دقیقه) در پاسخ استاد چیست؟', opts: ['همواره ۱۰ دقیقه احتیاط واجب است', 'تابع درجۀ اطمینان مکلف به دقت محاسبات نجومی و تقویم است (اگر خطا بیش از ۲ تا ۴ دقیقه نیست، ۱۰ دقیقه وجهی ندارد)', 'اصلاً احتیاط لازم نیست', 'فقط در مناطق کوهستانی احتیاط لازم است'], c: 1, exp: 'ملاک، میزان احتمال خطا در وقت تقویمی و حصول یقین به دخول وقت است.' },
+        { q: '۸. نتیجۀ نهایی مباحث وقت نماز صبح در پایان جلسۀ ۱۸ چیست؟', opts: ['پایان وقت اجزای نماز صبح برای همۀ مکلفین طلوع شمس است و روایات شعاع شمس و تجلّل السماء ناظر به پایان وقت فضیلت‌اند', 'پایان وقت اختیاری طلوع حمرۀ مشرقیه است', 'وقت نماز صبح تا یک ساعت بعد از طلوع ادامه دارد', 'نماز صبح وقت فضیلت ندارد'], c: 0, exp: 'چه از راه نفی تعارض (بیان استاد) و چه از راه جمع عرفی (شیخنا الاستاذ)، وقت اجزاء تا طلوع شمس ثابت است.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#quizContainer'), sc = $('#quizScore'), sum = $('#quizSummary');
+        if (!grid || !sc || !sum) return;
+        sc.textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+        grid.innerHTML = quizData.map((it, i) => {
+          const p = state.qAns[i], done = p !== undefined, ok = done && p === it.c;
+          return '<div class="box-soft"><div style="font-weight:800; color:#0F172A; margin-bottom:10px;">' + it.q + '</div><div style="display:flex; flex-direction:column; gap:7px;">' +
+            it.opts.map((o, oi) => '<button type="button" class="quiz-opt ' + (done ? (oi === it.c ? 'correct' : (oi === p ? 'wrong' : '')) : '') + '" ' + (done ? 'disabled' : '') + ' data-q="' + i + ':' + oi + '">' + o + '</button>').join('') +
+            '</div>' + (done ? '<div class="' + (ok ? 'box-ok' : 'box-danger') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (ok ? 'صحیح!' : 'نادرست.') + '</strong> ' + it.exp + '</div>' : '') + '</div>';
+        }).join('');
+        grid.querySelectorAll('[data-q]').forEach((b) => b.addEventListener('click', () => {
+          const [qi, oi] = b.dataset.q.split(':').map(Number);
+          if (state.qAns[qi] !== undefined) return;
+          state.qAns[qi] = oi; if (oi === quizData[qi].c) state.qScore++;
+          renderQuiz();
+        }));
+        if (Object.keys(state.qAns).length === quizData.length) {
+          const msg = state.qScore >= 7 ? 'عالی! تسلط کامل بر تمامی مباحث جلسه ۱۸ دارید.' : (state.qScore >= 5 ? 'خوب! مرور بخش‌های تفصیلی تسلط شما را کامل‌تر می‌کند.' : 'پیشنهاد می‌شود بخش‌های ۱ تا ۵ را دوباره مرور نمایید.');
+          sum.innerHTML = '<strong>کارنامۀ نهایی:</strong> امتیاز شما <strong>' + toFa(state.qScore) + ' از ۸</strong> — ' + msg;
+          sum.classList.remove('hidden');
+        } else sum.classList.add('hidden');
+      }
+
+      /* ---------- استودیوی ۸ اسلایده آفلاین (همۀ روایات در «» با اعراب صحیح) ---------- */
+      const slides = [
+        { b: 'اسلاید ۱ — جلد', t: 'تحلیل «صَلَاةُ الصِّبْيَانِ» و جمع عرفی روایات وقت نماز صبح', pts: ['درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۸', 'ختام بحث وقت صلاة الصبح و طرح مقدماتی «لیالی مقمره»', 'تاریخ: ۰۹ - ۱۰ - ۱۴۰۵ | تهیه و تنظیم: حجت‌الاسلام قادر بریسم'], q: '«أَفَلَسْنَا فِي وَقْتٍ إِلَى أَنْ يَطْلُعَ شُعَاعُ الشَّمْسِ؟ قَالَ: هَيْهَاتَ!... تِلْكَ صَلَاةُ الصِّبْيَانِ»' },
+        { b: 'اسلاید ۲ — تقریر تعارض', t: 'تقابل دو طایفه روایات نزد آیت‌الله وحید (ق)', pts: ['طایفۀ ۱: صحیحۀ ابی‌بصیر (ب ۲۷، ح ۱ — «هَيْهَاتَ!») و ابن سنان (ب ۲۶، ح ۵ — «وَلَٰكِنَّهُ»).', 'طایفۀ ۲: زراره (ب ۲۷، ح ۶ — «إِلَى طُلُوعِ الشَّمْسِ»)، امیرالمؤمنین ع (ب ۳۰، ح ۲) و عمّار (ب ۳۰، ح ۱).', 'تقریر شیخنا الاستاذ: ظهور طایفۀ اول در پایان وقت اجزاء، معارض با نصّ طایفۀ دوم است.'], q: '«وَقْتُ صَلَاةِ الْغَدَاةِ مَا بَيْنَ طُلُوعِ الْفَجْرِ إِلَى طُلُوعِ الشَّمْسِ»' },
+        { b: 'اسلاید ۳ — نقد تعارض', t: 'تفکیک «صَلَاةُ الصِّبْيَانِ» از «صورة الصلاة»', pts: ['«صورة الصلاة»: نماز غیرجامع‌الشرایط کودکان غیرممیّز (دراز کشیدن و راه رفتن).', '«صَلَاةُ الصِّبْيَانِ»: نماز صحیح و جامع‌الشرایط صبی ممیّز، اما همراه با تخفیف در وقت بیدار کردن!', 'نتیجه: خود «تِلْكَ صَلَاةُ الصِّبْيَانِ» قرینۀ داخل وقت اجزاء بودن (و خروج از فضیلت) است.'], q: '«تِلْكَ صَلَاةُ الصِّبْيَانِ» ◄ صلاة جامع‌الشرایط تخفیفی' },
+        { b: 'اسلاید ۴ — شواهد تربیتی', t: 'پیامد سخت‌گیری در بیدار کردن نوجوانان پیش از فجر', pts: ['ماجرای فرزندان مرحوم آقابزرگ تهرانی و خاطرۀ علینقی منزوی (بیدار کردن ۱۴ ساله‌ای پیش از فجر و ۳.۵ ساعت توقف در حرم سامرا).', 'داستان پسر شیخ جعفر کاشف‌الغطاء: «أُصَلِّي صَلَاةَ اللَّيْلِ بِأَمْرٍ مِنَ الشَّيْخِ جَعْفَرٍ، اللَّهُ أَكْبَرُ!».', 'تخفیفاً کودک را نزدیک طلوع شمس (زمان بیدار شدن مردم) بیدار می‌کنند.'], q: 'تطبیق نکتۀ تربیتی بر تعبیر «صَلَاةُ الصِّبْيَانِ»' },
+        { b: 'اسلاید ۵ — دو وجه جمع عرفی', t: 'ترجیح جمع «فضیلت و اجزاء» بر «اختیاری و اضطراری»', pts: ['وجه ۱ (مقبول): حمل روایات طلوع شمس بر وقت اجزاء و روایات شعاع شمس بر وقت فضیلت.', 'وجه ۲ (مردود): حمل بر وقت اختیاری و اضطراری (چون روایات طلوع شمس عامّ و شبه‌نصّ‌اند).', 'ملاک عرفی: قرینیت نصّ و اظهر («مَنْ أَدْرَكَ رَكْعَةً...») بر ظاهر روایات شعاع شمس.'], q: '«مَنْ أَدْرَكَ مِنَ الْغَدَاةِ رَكْعَةً قَبْلَ طُلُوعِ الشَّمْسِ فَقَدْ أَدْرَكَ الْغَدَاةَ تَامَّةً»' },
+        { b: 'اسلاید ۶ — ختام وقت فجر', t: 'نتیجۀ نهایی مباحث وقت صلاة الصبح', pts: ['وقت اجزای نماز صبح برای همۀ مکلفین تا «طُلُوعِ الشَّمْسِ» ادامه دارد.', 'روایات «شُعَاعُ الشَّمْسِ» و «يَتَجَلَّلَ الصُّبْحُ السَّمَاءَ» ناظر به پایان وقت فضیلت‌اند.', 'بدین ترتیب، بحث وقت صلاة الفجر (مختار و مضطر) به پایان رسید.'], q: '«فَإِنْ صَلَّى رَكْعَةً مِنَ الْغَدَاةِ ثُمَّ طَلَعَتِ الشَّمْسُ فَلْيُتِمَّ الصَّلَاةَ وَقَدْ جَازَتْ صَلَاتُهُ»' },
+        { b: 'اسلاید ۷ — لیالی مقمره و تقویم', t: 'طرح مقدماتی «لیالی مقمره» و احتیاط در وقت تقویمی', pts: ['لیالی مقمره (بحث آینده): آیا باید صبر کرد تا سپیده بر نور مهتاب غلبه کند، یا مهتاب صرفاً مانع دید (چون کوه و ابر) است و ملاک همان خطّ ابیض معترض است؟', 'احتیاط تقویمی: ۲ تا ۴ دقیقه (یا ۱۰ دقیقه) تابع درجۀ اطمینان به دقت محاسبات نجومی است.'], q: 'نور مهتاب مانع رؤیت است نه ملاک تغییر وقت؟ (بحث آینده)' },
+        { b: 'اسلاید ۸ — منابع دقیق', t: 'فهرست روایات و منابع علمی جلسۀ ۱۸ فقه الصلاة', pts: ['وسائل الشیعة، کتاب الصلاة، ابواب المواقیت:', 'ب ۲۶ ح ۵ (ابن سنان) | ب ۲۷ ح ۱ (ابی‌بصیر) | ب ۲۷ ح ۶ (زراره).', 'ب ۳۰ ح ۱ (عمّار ساباطی) | ب ۳۰ ح ۲ (امیرالمؤمنین ع).'], q: 'تهیه و تنظیم: حجت‌الاسلام قادر بریسم' }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList'); if (!box) return;
+        box.innerHTML = slides.map((s, i) => '<button type="button" class="slide-list-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>').join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => b.addEventListener('click', () => { state.slideIdx = Number(b.dataset.sl); renderSlideList(); drawCurrentSlide(); }));
+      }
+
+      function drawSlide(idx) {
+        const cv = $('#slideCanvas'); if (!cv) return;
+        const ctx = cv.getContext('2d'), W = 1080, H = state.ratio === '4:5' ? 1350 : 1920;
+        cv.width = W; cv.height = H;
+        const cs = getComputedStyle(document.documentElement);
+        const d1 = cs.getPropertyValue('--dark-1').trim(), d2 = cs.getPropertyValue('--dark-2').trim(), gold = cs.getPropertyValue('--gold').trim(), goldL = cs.getPropertyValue('--gold-light').trim(), soft = cs.getPropertyValue('--soft-bg').trim(), hd = cs.getPropertyValue('--heading').trim();
+        const ui = '"Vazirmatn", Tahoma, sans-serif', ar = '"Amiri", Tahoma, serif', sl = slides[idx], pad = 74;
+
+        const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, d1); g.addColorStop(1, d2);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = gold; ctx.lineWidth = 6; rr(ctx, 28, 28, W - 56, H - 56, 30); ctx.stroke();
+
+        ctx.direction = 'rtl'; ctx.fillStyle = goldL; ctx.font = '800 25px ' + ui; ctx.textAlign = 'right'; ctx.fillText(sl.b, W - pad, 98);
+        ctx.textAlign = 'left'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(toFa(idx + 1) + ' / ۸', pad, 98);
+
+        ctx.fillStyle = '#FFFBEB'; rr(ctx, pad, 122, W - pad * 2, 50, 12); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = '#0F172A'; ctx.font = '800 22px ' + ui; ctx.textAlign = 'center'; ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 155);
+
+        ctx.textAlign = 'right'; ctx.fillStyle = '#FFFFFF'; ctx.font = '900 ' + (state.ratio === '4:5' ? 40 : 46) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 236, W - pad * 2, state.ratio === '4:5' ? 60 : 70) + 18;
+
+        const ptSize = state.ratio === '4:5' ? 28 : 33, ptLH = state.ratio === '4:5' ? 46 : 54;
+        sl.pts.forEach((p) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const ws = p.split(' '); let line = '', lines = 1;
+          ws.forEach((w) => { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > W - pad * 2 - 70 && line) { lines++; line = w; } else line = t; });
+          const boxH = lines * ptLH + 34;
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, y, W - pad * 2, boxH, 16); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = d1; ctx.beginPath(); ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0F172A'; wrapRTL(ctx, p, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.ratio === '4:5' ? 22 : 30);
+        });
+
+        const hasQR = Boolean(state.qrImg), qY = H - 280, qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2), qX = hasQR ? (pad + 156) : pad;
+        ctx.fillStyle = soft; rr(ctx, qX, qY, qW, 120, 16); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = hd; ctx.font = '700 25px ' + ar; ctx.textAlign = 'center'; wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 42);
+        if (hasQR) {
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, qY - 9, 138, 138, 14); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke(); ctx.drawImage(state.qrImg, pad + 8, qY - 1, 122, 122);
+        }
+
+        ctx.strokeStyle = 'rgba(253,230,138,0.52)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(pad, H - 114); ctx.lineTo(W - pad, H - 114); ctx.stroke();
+        ctx.fillStyle = goldL; ctx.font = '800 21px ' + ui; ctx.textAlign = 'right';
+        ctx.fillText('فقه الصلاة — جلسه ۱۸ | ' + (state.customDate.trim() || '۰۹ - ۱۰ - ۱۴۰۵'), W - pad, H - 70);
+
+        const hTxt = '@doros_araki'; ctx.font = '800 22px ' + ui; const hW = ctx.measureText(hTxt).width;
+        drawEitaaBadgeCanvas(ctx, pad + hW + 10, H - 90, 28);
+        ctx.save(); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = goldL; ctx.fillText(hTxt, pad, H - 70); ctx.restore();
+      }
+      function drawCurrentSlide() { drawSlide(state.slideIdx); }
+
+      function buildCaption() {
+        const ta = $('#captionArea'); if (!ta) return;
+        ta.value = [
+          'درس خارج فقه الصلاة آیت‌الله اراکی (دامت برکاته) — جلسه ۱۸',
+          'تاریخ: ' + (state.customDate.trim() || '۰۹ - ۱۰ - ۱۴۰۵'),
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '',
+          'موضوع: تحلیل «صَلَاةُ الصِّبْيَانِ»، جمع عرفی روایات وقت نماز صبح و طرح مقدماتی حکم «لیالی مقمره»',
+          '',
+          'محورهای کلیدی جلسه:',
+          '۱. تقریر تعارض میان صحیحۀ ابی‌بصیر (ب ۲۷، ح ۱) و ابن سنان (ب ۲۶، ح ۵) با روایات طلوع شمس (زراره ب ۲۷ ح ۶، امیرالمؤمنین ع ب ۳۰ ح ۲، عمّار ب ۳۰ ح ۱) نزد آیت‌الله وحید (ق).',
+          '۲. نقد استاد بر استظهار تعارض: «صَلَاةُ الصِّبْيَانِ» نماز صحیح تخفیفی است نه باطل (برخلاف «صورة الصلاة»)، همراه با شواهد تربیتی (آقابزرگ تهرانی و شیخ جعفر کاشف‌الغطاء).',
+          '۳. جمع عرفی «فضیلت و اجزاء» بر فرض تعارض به قرینیت نصّ و اظهر بر ظاهر و ختام بحث وقت نماز صبح.',
+          '۴. طرح مقدماتی بحث «لیالی مقمره» و ضابطۀ احتیاط در وقت تقویمی (تابع درجۀ اطمینان به دقت محاسبات نجومی).',
+          '',
+          'کانال رسمی ایتا: \u200E@doros_araki\u200E',
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '#فقه_الصلاة #آیت_الله_اراکی #مواقیت_الصلاة #وقت_نماز_صبح #لیالی_مقمره #جلسه_۱۸'
+        ].join('\n');
+      }
+
+      function init() {
+        try {
+          applyTheme(safeGet('fs18_theme', 'sapphire'));
+          applyFont(parseFloat(safeGet('fs18_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeBtn)));
+          $('#fontDec')?.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          $('#fontReset')?.addEventListener('click', () => applyFont(1));
+          $('#fontInc')?.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+          $('#btnViewInfo')?.addEventListener('click', () => switchView('info'));
+          $('#btnViewStudio')?.addEventListener('click', () => switchView('studio'));
+
+          setupScrollSpy();
+
+          $$('[data-st]').forEach((b) => b.addEventListener('click', () => { state.stTab = b.dataset.st; renderStory(); }));
+          renderStory();
+
+          $$('[data-evf]').forEach((b) => b.addEventListener('click', () => { state.evFilter = b.dataset.evf; state.evIdx = 0; renderGallery(); }));
+          renderGallery();
+          $('#evGallery')?.addEventListener('keydown', (e) => {
+            const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+            if (!list.length) return;
+            if (e.key === 'ArrowLeft') { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); }
+            else if (e.key === 'ArrowRight') { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); }
+          });
+
+          renderQuiz();
+          $('#quizResetBtn')?.addEventListener('click', () => { state.qAns = {}; state.qScore = 0; renderQuiz(); toast('آزمونک بازنشانی شد.'); });
+
+          buildCaption();
+          $('#studioDateInput')?.addEventListener('input', (e) => { state.customDate = e.target.value; buildCaption(); if (state.view === 'studio') drawCurrentSlide(); });
+          $('#ratio45')?.addEventListener('click', () => {
+            state.ratio = '4:5';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r45) r45.className = 'btn btn-primary';
+            if (r916) r916.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#ratio916')?.addEventListener('click', () => {
+            state.ratio = '9:16';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r916) r916.className = 'btn btn-primary';
+            if (r45) r45.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#qrInput')?.addEventListener('change', (e) => {
+            const f = e.target.files && e.target.files[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = (ev) => {
+              const im = new Image();
+              im.onload = () => {
+                state.qrImg = im;
+                const st = $('#qrStatus'); if (st) st.textContent = 'QR Code بارگذاری شد: ' + f.name;
+                $('#qrClearBtn')?.classList.remove('hidden');
+                drawCurrentSlide();
+              };
+              im.src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+          });
+          $('#qrClearBtn')?.addEventListener('click', () => {
+            state.qrImg = null;
+            const inp = $('#qrInput'); if (inp) inp.value = '';
+            const st = $('#qrStatus'); if (st) st.textContent = 'درج نشده (اختیاری)';
+            $('#qrClearBtn')?.classList.add('hidden');
+            drawCurrentSlide();
+          });
+          $('#dlCurrentBtn')?.addEventListener('click', () => {
+            drawSlide(state.slideIdx);
+            const a = document.createElement('a');
+            a.download = 'fiqh-salat-s18-slide-0' + (state.slideIdx + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+            a.href = $('#slideCanvas').toDataURL('image/png');
+            a.click();
+            toast('اسلاید ' + toFa(state.slideIdx + 1) + ' دانلود شد.');
+          });
+          $('#dlAllBtn')?.addEventListener('click', () => {
+            slides.forEach((s, i) => setTimeout(() => {
+              drawSlide(i);
+              const a = document.createElement('a');
+              a.download = 'fiqh-salat-s18-slide-0' + (i + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+              a.href = $('#slideCanvas').toDataURL('image/png');
+              a.click();
+              if (i === slides.length - 1) setTimeout(drawCurrentSlide, 280);
+            }, i * 380));
+            toast('در حال دانلود یک‌به‌یک هر ۸ اسلاید...');
+          });
+          $('#copyCapBtn')?.addEventListener('click', () => {
+            const ta = $('#captionArea'); if (!ta) return;
+            ta.select();
+            try { document.execCommand('copy'); toast('کپشن کانال کپی شد.'); } catch (e) { toast('امکان کپی خودکار وجود نداشت.'); }
+          });
+        } catch (err) {
+          console.error('Init error:', err);
+          toast('خطایی در راه‌اندازی رخ داد.');
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>

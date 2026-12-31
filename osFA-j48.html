@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قالب گرافیکی — درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ۱. متغیرهای طراحی و ۴ تم حوزوی با کنتراست استاندارد
+       ===================================================================== */
+    :root,
+    [data-theme="sapphire"] {
+      --dark-1: #0B2545;
+      --dark-2: #134074;
+      --dark-hover: #081B33;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #EFF6FF;
+      --soft-border: #93C5FD;
+      --heading: #0B2545;
+      --bg-page: #F4F7FB;
+    }
+
+    [data-theme="purple"] {
+      --dark-1: #2E1065;
+      --dark-2: #4C1D95;
+      --dark-hover: #1E0A45;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F5F3FF;
+      --soft-border: #C4B5FD;
+      --heading: #2E1065;
+      --bg-page: #F7F5FC;
+    }
+
+    [data-theme="emerald"] {
+      --dark-1: #053A30;
+      --dark-2: #0D5C4B;
+      --dark-hover: #032922;
+      --gold: #D4AF37;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #ECFDF5;
+      --soft-border: #6EE7B7;
+      --heading: #053A30;
+      --bg-page: #F4F8F6;
+    }
+
+    [data-theme="navy"] {
+      --dark-1: #0F172A;
+      --dark-2: #1E293B;
+      --dark-hover: #070B14;
+      --gold: #EAB308;
+      --gold-light: #FDE68A;
+      --gold-dark: #78350F;
+      --soft-bg: #F0F9FF;
+      --soft-border: #7DD3FC;
+      --heading: #0F172A;
+      --bg-page: #F5F8FA;
+    }
+
+    :root {
+      --bg-card: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --bg-slate: #F1F5F9;
+      --bg-amber: #FFFBEB;
+      --bg-ok: #ECFDF5;
+      --bg-danger: #FFF1F2;
+
+      --text-primary: #0F172A;
+      --text-body: #1E293B;
+      --text-muted: #334155;
+      --text-ok: #065F46;
+      --text-danger: #9F1239;
+
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --border-amber: #FCD34D;
+      --border-ok: #6EE7B7;
+      --border-danger: #FDA4AF;
+
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.09);
+      --font-scale: 1;
+    }
+
+    /* =====================================================================
+       ۲. بازنشانی و تایپوگرافی فارسی/عربی
+       ===================================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: calc(16px * var(--font-scale)); }
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.92;
+      overflow-x: hidden;
+    }
+    .arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: 1.22em;
+      line-height: 2.22;
+      font-weight: 700;
+    }
+    .date-rtl {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      direction: rtl;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .eitaa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      direction: rtl;
+      vertical-align: middle;
+      font-weight: 800;
+    }
+    .eitaa-icon { width: 20px; height: 20px; flex-shrink: 0; display: block; border-radius: 5px; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: transparent; color: inherit; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       ۳. نوار بالای چسبان دو‌ردیفه
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.07);
+    }
+    .progress-track { width: 100%; height: 4px; background-color: var(--border-soft); }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--dark-1), var(--gold)); transition: width 0.14s linear; }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background-color: var(--dark-1); color: #FFFFFF;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.08rem; flex-shrink: 0;
+      border: 2px solid var(--gold);
+    }
+    .brand-title { font-size: 0.9rem; font-weight: 800; color: var(--heading); line-height: 1.38; }
+    .brand-sub { font-size: 0.76rem; font-weight: 700; color: var(--gold-dark); margin-top: 2px; }
+
+    .mode-switcher {
+      display: inline-flex;
+      background-color: var(--bg-slate);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .mode-btn {
+      padding: 7px 14px; border-radius: 10px;
+      font-size: 0.82rem; font-weight: 800; color: var(--text-body);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .mode-btn:hover { background-color: #FFFFFF; color: var(--text-primary); }
+    .mode-btn.active { background-color: var(--dark-1); color: #FFFFFF; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2); }
+
+    .header-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-group {
+      display: inline-flex; align-items: center; gap: 6px;
+      background-color: var(--bg-slate); border: 1px solid var(--border);
+      border-radius: 12px; padding: 4px 8px;
+    }
+    .theme-dot {
+      width: 23px; height: 23px; border-radius: 50%;
+      border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .theme-dot:hover { transform: scale(1.14); }
+    .theme-dot.active { box-shadow: 0 0 0 2px var(--dark-1); transform: scale(1.08); }
+    .font-btn { padding: 3px 8px; border-radius: 7px; font-size: 0.78rem; font-weight: 800; color: var(--text-primary); }
+    .font-btn:hover { background-color: #FFFFFF; }
+
+    .sub-nav {
+      display: flex; align-items: center; gap: 6px; overflow-x: auto;
+      padding: 8px 0 10px; border-top: 1px solid var(--border-soft); scrollbar-width: none;
+    }
+    .sub-nav::-webkit-scrollbar { display: none; }
+    .sub-nav a {
+      font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 10px;
+      background-color: var(--bg-slate); color: var(--text-primary);
+      border: 1px solid var(--border-soft); white-space: nowrap; transition: all 0.2s ease;
+    }
+    .sub-nav a:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--soft-border); }
+    .sub-nav a.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    /* =====================================================================
+       ۴. هیرو بنر با نقش هندسی لطیف
+       ===================================================================== */
+    main { padding: 24px 0 52px; display: flex; flex-direction: column; gap: 26px; }
+
+    .hero-card {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(253, 230, 138, 0.11) 0%, transparent 40%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 0px, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 22px),
+        linear-gradient(135deg, var(--dark-1) 0%, var(--dark-2) 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid var(--gold);
+    }
+    @media (min-width: 768px) { .hero-card { padding: 36px; } }
+
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.78rem; color: #E2E8F0; margin-bottom: 14px; }
+    .breadcrumb .sep, .breadcrumb .cur { color: var(--gold-light); font-weight: 800; }
+    .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .hero-pill { font-size: 0.76rem; font-weight: 800; padding: 5px 13px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.14); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.28); }
+    .hero-pill.gold { background-color: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .hero-h1 { font-size: clamp(1.42rem, 2.7vw, 2rem); font-weight: 900; color: #FFFFFF; line-height: 1.58; margin-bottom: 12px; }
+    .hero-h1 span { color: var(--gold-light); }
+    .hero-lead { font-size: 0.92rem; color: #F1F5F9; max-width: 920px; margin-bottom: 20px; line-height: 1.92; }
+
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .meta-card { background-color: rgba(255, 255, 255, 0.11); border: 1px solid rgba(253, 230, 138, 0.32); border-radius: 14px; padding: 12px 15px; }
+    .meta-label { font-size: 0.74rem; color: var(--gold-light); font-weight: 800; margin-bottom: 3px; }
+    .meta-val { font-size: 0.88rem; color: #FFFFFF; font-weight: 800; }
+
+    .hero-axes { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 768px) { .hero-axes { grid-template-columns: repeat(3, 1fr); } }
+    .hero-axis-card {
+      background-color: #FFFFFF; color: #0F172A;
+      border-radius: 16px; padding: 16px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      transition: transform 0.18s ease;
+    }
+    .hero-axis-card:hover { transform: translateY(-2px); }
+    .hero-axis-card h3 { font-size: 0.94rem; font-weight: 900; color: var(--heading); margin-bottom: 6px; }
+    .hero-axis-card p { font-size: 0.82rem; color: #334155; line-height: 1.78; }
+
+    /* =====================================================================
+       ۵. کارت بخش‌ها، نمایشگاه تب‌بندی‌شده و عناصر تعاملی
+       ===================================================================== */
+    .card-section {
+      background-color: var(--bg-card); color: var(--text-body);
+      border: 1px solid var(--border); border-radius: 24px;
+      padding: 22px; box-shadow: var(--shadow-md); scroll-margin-top: 138px;
+    }
+    @media (min-width: 768px) { .card-section { padding: 30px; } }
+
+    .sec-head { border-bottom: 2px solid var(--border-soft); padding-bottom: 14px; margin-bottom: 20px; }
+    .sec-badge {
+      display: inline-block; font-size: 0.74rem; font-weight: 800; padding: 4px 12px;
+      border-radius: 999px; background-color: var(--soft-bg); color: var(--heading);
+      border: 1px solid var(--soft-border); margin-bottom: 8px;
+    }
+    .sec-badge.amber { background-color: var(--bg-amber); color: var(--gold-dark); border-color: var(--border-amber); }
+    .sec-badge.ok { background-color: var(--bg-ok); color: var(--text-ok); border-color: var(--border-ok); }
+    .sec-badge.danger { background-color: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); }
+    .sec-title { font-size: 1.32rem; font-weight: 900; color: var(--heading); line-height: 1.48; }
+    .sec-desc { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .box-white { background-color: #FFFFFF; color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-soft { background-color: var(--bg-soft); color: #1E293B; border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .box-theme { background-color: var(--soft-bg); color: #0F172A; border: 2px solid var(--dark-2); border-radius: 16px; padding: 18px; }
+    .box-ok { background-color: var(--bg-ok); color: #064E3B; border: 2px solid var(--border-ok); border-radius: 16px; padding: 18px; }
+    .box-amber { background-color: var(--bg-amber); color: #0F172A; border: 2px solid var(--border-amber); border-radius: 16px; padding: 18px; }
+    .box-danger { background-color: var(--bg-danger); color: #0F172A; border: 2px solid #E11D48; border-radius: 16px; padding: 18px; }
+
+    .quote-box {
+      background-color: #FFFFFF; color: var(--heading);
+      border: 1px solid var(--border); border-right: 4px solid var(--gold);
+      border-radius: 12px; padding: 14px 18px; margin-top: 10px; font-weight: 700;
+    }
+    .ref-pill {
+      display: inline-block; margin-top: 6px;
+      font-family: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+      font-size: 0.74rem; font-weight: 800;
+      color: var(--gold-dark); background-color: var(--bg-amber);
+      border: 1px solid var(--border-amber); padding: 3px 11px; border-radius: 999px;
+    }
+
+    h3 { font-size: 1.02rem; font-weight: 800; color: #0F172A; margin-bottom: 6px; }
+    p, li { font-size: 0.9rem; color: #1E293B; }
+    .muted { color: #334155; }
+
+    /* نمایشگاه تب‌بندی‌شدهٔ آیات و روایات */
+    .ev-gallery {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .ev-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .ev-tab {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 12px; border-radius: 12px;
+      background: #FFFFFF; color: #0F172A;
+      border: 1.5px solid var(--border);
+      font-size: 0.79rem; font-weight: 800; transition: all 0.16s ease;
+    }
+    .ev-tab:hover { background: var(--soft-bg); border-color: var(--dark-2); color: var(--heading); }
+    .ev-tab.active { background: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18); }
+    .ev-kind {
+      font-size: 0.68rem; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: var(--bg-amber); color: var(--gold-dark); border: 1px solid var(--border-amber);
+    }
+    .ev-tab.active .ev-kind { background: var(--gold-light); color: #0F172A; border-color: var(--gold-light); }
+    .ev-card {
+      background: #FFFFFF; color: #0F172A;
+      border: 2px solid var(--border); outline: 1.5px solid var(--border-amber); outline-offset: -7px;
+      border-radius: 20px; padding: 24px 22px; min-height: 240px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-md); animation: evFadeIn 0.22s ease;
+    }
+    @keyframes evFadeIn { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .ev-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .ev-arabic {
+      font-family: "Amiri", "Traditional Arabic", "Geeza Pro", Tahoma, serif;
+      font-size: clamp(1.22rem, 2.1vw, 1.54rem); line-height: 2.28; font-weight: 700;
+      color: #0F172A; text-align: center;
+      background: var(--bg-soft); border: 1px solid var(--border-soft); border-right: 5px solid var(--gold);
+      border-radius: 14px; padding: 18px 20px; margin: 6px 0 12px;
+    }
+    .ev-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-soft); }
+
+    /* تب‌ها و جریان */
+    .tabs-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      padding: 9px 14px; border-radius: 12px; font-size: 0.81rem; font-weight: 800;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border); transition: all 0.2s ease;
+    }
+    .tab-btn:hover { background-color: var(--soft-bg); color: var(--heading); border-color: var(--dark-2); }
+    .tab-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18); }
+
+    .flow-row { display: grid; grid-template-columns: 1fr; gap: 10px; align-items: center; margin: 12px 0; }
+    @media (min-width: 768px) { .flow-row { grid-template-columns: 1fr auto 1fr auto 1fr; } }
+    .flow-arrow { text-align: center; font-size: 1.4rem; font-weight: 900; color: var(--gold-dark); }
+
+    /* دکمه‌ها و آزمونک */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 12px; font-size: 0.84rem; font-weight: 800; transition: all 0.18s ease; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--dark-1); }
+    .btn-primary:hover { background-color: var(--dark-hover); }
+    .btn-gold { background-color: #FDE68A; color: #0F172A; border: 2px solid #D4AF37; }
+    .btn-gold:hover { background-color: #FCD34D; }
+    .btn-outline { background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border); }
+    .btn-outline:hover { background-color: var(--bg-slate); border-color: var(--dark-1); }
+    .btn-outline.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+
+    .quiz-opt {
+      width: 100%; text-align: right; padding: 11px 14px; border-radius: 12px;
+      background-color: #FFFFFF; color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.85rem; font-weight: 700; transition: all 0.15s ease;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--dark-2); background-color: var(--soft-bg); color: var(--heading); }
+    .quiz-opt.correct { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .quiz-opt.wrong { background-color: #FFF1F2; color: #9F1239; border-color: #E11D48; }
+
+    /* استودیوی تصویر */
+    .studio-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    @media (min-width: 860px) { .studio-layout { grid-template-columns: 330px 1fr; } }
+    .slide-list-btn {
+      width: 100%; text-align: right; padding: 10px 13px; margin-bottom: 7px; border-radius: 12px;
+      background-color: var(--bg-slate); color: #0F172A; border: 2px solid var(--border);
+      font-size: 0.81rem; font-weight: 800; transition: all 0.2s ease;
+    }
+    .slide-list-btn:hover { border-color: var(--dark-2); background-color: var(--soft-bg); }
+    .slide-list-btn.active { background-color: var(--dark-1); color: #FFFFFF; border-color: var(--dark-1); }
+    .studio-input { width: 100%; padding: 8px 11px; border-radius: 10px; border: 1.5px solid var(--border); font-family: inherit; font-size: 0.83rem; color: #0F172A; background-color: #FFFFFF; margin-top: 4px; }
+    .canvas-stage { background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 18px; text-align: center; }
+    #slideCanvas { width: 100%; max-width: 440px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .caption-area { width: 100%; min-height: 175px; margin-top: 10px; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background-color: #FFFFFF; color: #0F172A; font-family: inherit; font-size: 0.84rem; line-height: 1.85; }
+
+    .toast {
+      position: fixed; bottom: 18px; left: 18px; right: 18px; max-width: 390px; z-index: 999;
+      background-color: var(--dark-1); color: #FFFFFF; border: 2px solid var(--gold);
+      border-radius: 14px; padding: 12px 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-size: 0.85rem; font-weight: 800; display: flex; align-items: center; gap: 10px;
+    }
+    footer {
+      background-color: var(--dark-1); color: #FFFFFF; border-top: 3px solid var(--gold);
+      padding: 24px 16px; text-align: center; font-size: 0.86rem;
+      display: flex; flex-direction: column; gap: 7px; align-items: center;
+    }
+    footer strong { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+
+  <!-- اعلان فوری -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FDE68A" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastText"></span>
+  </div>
+
+  <!-- ==================== نوار بالای چسبان ==================== -->
+  <header class="site-header">
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <div class="container">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-icon">۴۸</div>
+          <div>
+            <div class="brand-title">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۸</div>
+            <div class="brand-sub">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+          </div>
+        </div>
+
+        <div class="mode-switcher" role="tablist">
+          <button type="button" id="btnViewInfo" class="mode-btn active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            قالب گرافیکی
+          </button>
+          <button type="button" id="btnViewStudio" class="mode-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+            استودیوی خروجی تصویر
+          </button>
+        </div>
+
+        <div class="header-tools">
+          <!-- آرم رسمی نارنجی ایتا قبل از اسم کانال -->
+          <span class="eitaa-badge" style="padding:5px 10px; border-radius:10px; background:var(--bg-slate); border:1px solid var(--border); color:#0F172A; font-size:0.79rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+              <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+              <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+            </svg>
+            <span dir="ltr">@doros_araki</span>
+          </span>
+
+          <!-- ۴ تم رنگی -->
+          <div class="tool-group" title="تغییر تم رنگی (۴ تم)">
+            <button type="button" class="theme-dot active" data-theme-btn="sapphire" style="background:linear-gradient(135deg,#0B2545 50%,#D4AF37 50%)" aria-label="آبی لاجوردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="purple" style="background:linear-gradient(135deg,#2E1065 50%,#D4AF37 50%)" aria-label="بنفش ارغوانی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="emerald" style="background:linear-gradient(135deg,#053A30 50%,#D4AF37 50%)" aria-label="سبز زمردی"></button>
+            <button type="button" class="theme-dot" data-theme-btn="navy" style="background:linear-gradient(135deg,#0F172A 50%,#EAB308 50%)" aria-label="سرمه‌ای فیروزه‌ای"></button>
+          </div>
+
+          <div class="tool-group" title="تغییر اندازه فونت">
+            <button type="button" id="fontDec" class="font-btn">A-</button>
+            <button type="button" id="fontReset" class="font-btn">A</button>
+            <button type="button" id="fontInc" class="font-btn">A+</button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="subNav" class="sub-nav" aria-label="ناوبری سریع بین بخش‌ها">
+        <a href="#sec1" class="active" data-nav="sec1">۱. سه رکن آیۀ انعام: ۱۳۱</a>
+        <a href="#sec2" data-nav="sec2">۲. اصلاح، سؤال قیامت و شرک</a>
+        <a href="#sec3" data-nav="sec3">۳. نمایشگاه آیات و روایات</a>
+        <a href="#sec4" data-nav="sec4">۴. آزمایشگاه تحلیلی</a>
+        <a href="#sec5" data-nav="sec5">۵. آزمونک (۸ پرسش)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== حالت اول: قالب گرافیکی ==================== -->
+  <main id="viewInfo" class="container">
+
+    <!-- هیرو بنر -->
+    <section class="hero-card" id="top">
+      <div class="breadcrumb">
+        <span>اصول عملیه</span><span class="sep">◄</span>
+        <span>اصل برائت (برائت شرعی)</span><span class="sep">◄</span>
+        <span>بازگشت کوتاه به آیات قرآن کریم (آیۀ هفتم)</span><span class="sep">◄</span>
+        <span class="cur">﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾ (انعام: ۱۳۱)</span>
+      </div>
+
+      <div class="hero-pills">
+        <span class="hero-pill">درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته)</span>
+        <span class="hero-pill gold">تهیه و تنظیم: حجت‌الاسلام قادر بریسم</span>
+        <span class="hero-pill">جلسه ۴۸ | <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></span>
+        <span class="hero-pill eitaa-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+            <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+            <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+          </svg>
+          <span dir="ltr">@doros_araki</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">آیۀ هفتم برائت شرعیه (<span>انعام: ۱۳۱</span>): اثبات <span>«عدم العقاب بلا بیان واصل»</span> و معارف ولایی «إصلاح» و «شرک طاعت»</h1>
+      <p class="hero-lead">
+        بازگشت کوتاه به ادلۀ قرآنی و تقریب استدلال به آیۀ ﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾ برای اثبات برائت در سطح اول از راه تبیین سه واژۀ کلیدی («هلاک اخروی»، «ظلم و باء سببیت»، و «غفلت در تقابل با قصّ»)، همراه با مباحث تفسیری اصلاح و افساد، جمع آیات سؤال قیامت و فلسفۀ عدم مغفرت شرک طاعت.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-card">
+          <div class="meta-label">استاد درس خارج</div>
+          <div class="meta-val">آیت‌الله اراکی (دامت برکاته)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">تهیه و تنظیم</div>
+          <div class="meta-val">حجت‌الاسلام قادر بریسم</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">سال تحصیلی و تاریخ</div>
+          <div class="meta-val">۱۴۰۵–۱۴۰۶ | <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></div>
+        </div>
+      </div>
+
+      <div class="hero-axes">
+        <a href="#sec1" class="hero-axis-card">
+          <h3>۱. سه رکن استدلال به انعام: ۱۳۱</h3>
+          <p>هلاک = قدر متیقن هلاک اخروی (قرینۀ انعام: ۱۳۰)؛ بِظُلْمٍ = باء سببیت در مطلق معصیت (طلاق: ۱)؛ غافلون = عدم العلم الواصل در تقابل با «يَقُصُّونَ عَلَيْكُمْ».</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۲. معنای «إصلاح» و جمع آیات سؤال</h3>
+          <p>اصلاح = تبعیت از ولیّ الهی (هود: ۱۱۷؛ انعام: ۴۸؛ حدیث قدسی کافی، ج ۱، ص ۳۷۶)؛ یک سؤال در قیامت (امامت) و واگذاری حساب تفصیلی به امام (زیارت جامعه).</p>
+        </a>
+        <a href="#sec2" class="hero-axis-card">
+          <h3>۳. دو قسم ظلم و فلسفۀ شرک طاعت</h3>
+          <p>جمع زمر: ۵۳ و نساء: ۴۸؛ مشرک برای خدا حق حاکمیت، کیفر و بخشش قائل نیست (آل عمران: ۱۸۹؛ تغابن: ۱؛ فتح: ۱۴)، پس بخشیده شدن او معنا ندارد!</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۱: سه رکن استدلال به آیۀ انعام: ۱۳۱ ==================== -->
+    <section id="sec1" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge ok">بخش ۱ — بازگشت به ادلۀ قرآنی و آیۀ هفتم برائت</span>
+        <h2 class="sec-title">۱. استدلال سه‌رکنی به آیۀ انعام: ۱۳۱ برای اثبات برائت شرعیه در سطح اول</h2>
+        <p class="sec-desc">در پاسخ به این دغدغه که بعید است در مسئلۀ برائت به این اهمیت هیچ آیه‌ای در قرآن نباشد، آیۀ هفتم با تبیین سه واژۀ کلیدی تقریب شد:</p>
+      </div>
+
+      <div class="quote-box arabic" style="text-align:center; font-size:1.34rem; margin-bottom:16px;">
+        ﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾
+        <div><span class="ref-pill">سورۀ انعام، آیۀ ۱۳۱ (با تقدیر لام: «ذَٰلِكَ لِأَنْ لَمْ يَكُنْ...»)</span></div>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-rk="r1">رکن ۱: «هلاک» = قدر متیقن هلاک اخروی</button>
+        <button type="button" class="tab-btn" data-rk="r2">رکن ۲: «بِظُلْمٍ» = باء سببیت در مطلق معصیت</button>
+        <button type="button" class="tab-btn" data-rk="r3">رکن ۳: «غَافِلُونَ» در تقابل با «يَقُصُّونَ عَلَيْكُمْ»</button>
+      </div>
+      <div id="rkPanel" class="box-soft" style="margin-bottom:16px;"></div>
+
+      <div class="box-ok">
+        <strong>حاصل جمع سه رکن (برائت در سطح اول):</strong> از جمع (۱) هلاک اخروی، (۲) سببیت مطلق معصیت و تعدی از حدود الهی، و (۳) عدم وصول بیان («لم یقصّ علیه الآیات» = «لم یصل إلیه الآیات»)، قاعدۀ <strong>«عدم العقاب بلا بیان واصل»</strong> و اصل برائت شرعیه در سطح اول به دست می‌آید. (ادامۀ بررسی آن در جلسۀ آتی پیگیری خواهد شد.)
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۲: مباحث تفسیری ـ اعتقادی نیمۀ دوم جلسه ==================== -->
+    <section id="sec2" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۲ — معارف کلیدی قرآن در پیوند با «بِظُلْمٍ»</span>
+        <h2 class="sec-title">۲. معنای «إصلاح»، جمع آیات سؤال قیامت، و فلسفۀ عدم مغفرت «شرک طاعت»</h2>
+        <p class="sec-desc">در پاسخ به پرسش پیرامون آیۀ هم‌سیاق ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾ (هود: ۱۱۷)، سه مبحث بنیادین قرآنی تبیین شد:</p>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-th="islah">۱. «إصلاح» و «إفساد» + حدیث قدسی کافی</button>
+        <button type="button" class="tab-btn" data-th="soal">۲. جمع آیات سؤال قیامت و «نعمت ولایت»</button>
+        <button type="button" class="tab-btn" data-th="shirk">۳. دو قسم ظلم و فلسفۀ عدم مغفرت شرک طاعت</button>
+      </div>
+      <div id="thPanel" class="box-soft"></div>
+    </section>
+
+    <!-- ==================== بخش ۳: نمایشگاه تب‌بندی‌شدهٔ ۱۰ آیه و روایت ==================== -->
+    <section id="sec3" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge">بخش ۳ — نمایشگاه جامع شواهد قرآنی و روایی جلسه ۴۸</span>
+        <h2 class="sec-title">۳. نمایشگاه تب‌بندی‌شدهٔ ۱۰ آیه و روایت با اعراب کامل و منابع دقیق</h2>
+        <p class="sec-desc">تمامی آیات در ﴿﴾ و تمامی متون روایی در گیومه «» با اعراب کامل و صحیح درج شده‌اند (پیمایش با فیلتر و جهت‌نما):</p>
+      </div>
+
+      <div class="ev-gallery" id="evGallery" tabindex="0">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+          <h3 style="color:var(--heading); margin:0;">فیلتر شواهد جلسه:</h3>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="btn btn-outline active" data-evf="all">همه (۱۰)</button>
+            <button type="button" class="btn btn-outline" data-evf="ayah">آیات قرآن (۶)</button>
+            <button type="button" class="btn btn-outline" data-evf="hadith">روایات و زیارت (۴)</button>
+          </div>
+        </div>
+        <div id="evTabs" class="ev-tabs" role="tablist"></div>
+        <div id="evCard"></div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۴: آزمایشگاه تحلیلی دو‌ابزاری ==================== -->
+    <section id="sec4" class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">بخش ۴ — آزمایشگاه تحلیلی تعاملی</span>
+        <h2 class="sec-title">۴. تحلیل‌گر «بِظُلْمٍ» (باء سببیت مقابل ظلم الهی) + سنجشگر «دو قسم ظلم»</h2>
+        <p class="sec-desc">تطبیق زندۀ قرائن سه‌گانۀ «بِظُلْمٍ» و تحلیل نسبت میان پذیرش حاکمیت الهی («لَهُ الْمُلْكُ») و امکان مغفرت</p>
+      </div>
+
+      <!-- ابزار الف: تحلیل‌گر معنای «بِظُلْمٍ» -->
+      <div class="box-soft" style="margin-bottom:20px;">
+        <span class="sec-badge">ابزار الف — مقایسۀ دو تفسیر از عبارت «بِظُلْمٍ» در انعام: ۱۳۱</span>
+        <div class="tabs-bar" style="margin-top:10px;">
+          <button type="button" class="tab-btn active" data-zl="sabab">۱. باء سببیت: «بِسَبَبِ ظُلْمِهِمْ» (مختار استاد ✔)</button>
+          <button type="button" class="tab-btn" data-zl="khoda">۲. نفی ظلم از خدا: «ظُلْماً» (مردود ✖)</button>
+        </div>
+        <div id="zlOut"></div>
+      </div>
+
+      <!-- ابزار ب: تفکیک‌گر دو قسم ظلم -->
+      <div class="grid-2">
+        <div class="box-ok">
+          <span class="sec-badge ok">قسم اول: «ظُلْمٌ يُغْفَرُ» (آمرزیدنی)</span>
+          <h3>گناهان و خطاهای جزئیِ همراه با پذیرش ولایت الهی</h3>
+          <p>مشمول ﴿إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا﴾ (<span class="ref-pill" style="margin-top:0;">زمر: ۵۳</span>) و حدیث کافی (ج ۱، ص ۴۰۵): «فَلَا يُبَالِي مَنْ أَخَذَ هَاهُنَا وَهَاهُنَا»؛ زیرا فرد اصل حاکمیت و حق عفو خداوند را پذیرفته است.</p>
+        </div>
+        <div class="box-danger">
+          <span class="sec-badge danger">قسم دوم: «ظُلْمٌ لَا يُغْفَرُ» (ناآمرزیدنی)</span>
+          <h3>شرک طاعت (انکار ولایت و حاکمیت الهی)</h3>
+          <p>مشمول ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ﴾ (<span class="ref-pill" style="margin-top:0;">نساء: ۴۸</span>) و یوسف: ۱۰۶؛ زیرا فرد با قرار دادن مُطاعی در برابر خدا، اصل حق حاکمیت و حق بخشش خدا را منکر شده است.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ۵: آزمونک مرور (۸ پرسش) ==================== -->
+    <section id="sec5" class="card-section">
+      <div class="sec-head" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+        <div>
+          <span class="sec-badge ok">بخش ۵ — خودارزیابی</span>
+          <h2 class="sec-title">۵. آزمونک مرور جامع جلسه ۴۸ (۸ پرسش چهارگزینه‌ای)</h2>
+          <p class="sec-desc">تصحيح فوری همراه با شرح علمی و کارنامۀ پایانی</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span id="quizScore" class="sec-badge amber" style="margin:0;">امتیاز: ۰ از ۸</span>
+          <button type="button" id="quizResetBtn" class="btn btn-outline">شروع مجدد</button>
+        </div>
+      </div>
+      <div id="quizContainer" class="grid-2"></div>
+      <div id="quizSummary" class="box-ok hidden" style="margin-top:16px;"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== حالت دوم: استودیوی خروجی تصویر (۸ اسلاید آفلاین) ==================== -->
+  <section id="viewStudio" class="container hidden" style="padding: 24px 16px 52px;">
+    <div class="card-section">
+      <div class="sec-head">
+        <span class="sec-badge amber">استودیوی آفلاین — Pure HTML5 Canvas</span>
+        <h2 class="sec-title">استودیوی خروجی تصویر — ۸ اسلاید آماده پست (۴:۵) و استوری (۹:۱۶)</h2>
+        <p class="sec-desc">هماهنگ با ۴ تم رنگی، دارای آرم رسمی ایتا کنار @doros_araki، تاریخ راست‌به‌چپ (۰۹ - ۱۰ - ۱۴۰۵) و آپلود اختیاری QR Code.</p>
+      </div>
+
+      <div class="studio-layout">
+        <div>
+          <div style="display:flex; gap:8px; margin-bottom:12px;">
+            <button type="button" id="ratio45" class="btn btn-primary" style="flex:1;">۴:۵ (پست)</button>
+            <button type="button" id="ratio916" class="btn btn-outline" style="flex:1;">۹:۱۶ (استوری)</button>
+          </div>
+          <div id="slideList"></div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <label for="studioDateInput" style="font-size:0.8rem; font-weight:800; color:var(--heading);">تاریخ جلسه (روز - ماه - سال):</label>
+            <input type="text" id="studioDateInput" class="studio-input" value="۰۹ - ۱۰ - ۱۴۰۵" />
+          </div>
+          <div class="box-soft" style="padding:12px; margin:10px 0;">
+            <div style="font-size:0.8rem; font-weight:800; margin-bottom:6px; color:var(--heading);">افزودن اختیاری QR Code:</div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <label for="qrInput" class="btn btn-outline" style="cursor:pointer; padding:7px 12px; font-size:0.79rem;">آپلود تصویر QR</label>
+              <input type="file" id="qrInput" accept="image/*" class="hidden" />
+              <button type="button" id="qrClearBtn" class="btn btn-outline hidden" style="padding:7px 12px; font-size:0.79rem;">حذف QR</button>
+            </div>
+            <div id="qrStatus" class="muted" style="font-size:0.74rem; margin-top:5px;">درج نشده (اختیاری)</div>
+          </div>
+          <button type="button" id="dlCurrentBtn" class="btn btn-primary" style="width:100%; margin-bottom:8px;">دانلود این اسلاید (PNG)</button>
+          <button type="button" id="dlAllBtn" class="btn btn-gold" style="width:100%;">دانلود همۀ ۸ اسلاید</button>
+        </div>
+
+        <div class="canvas-stage">
+          <canvas id="slideCanvas" width="1080" height="1350"></canvas>
+          <div style="text-align:right; margin-top:16px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--heading);">کپشن آمادۀ کانال (@doros_araki):</strong>
+              <button type="button" id="copyCapBtn" class="btn btn-outline">کپی کپشن</button>
+            </div>
+            <textarea id="captionArea" class="caption-area" readonly="readonly"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== فوتر ==================== -->
+  <footer>
+    <div><strong>درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۸ | تاریخ: <span class="date-rtl"><span>۰۹</span> - <span>۱۰</span> - <span>۱۴۰۵</span></span></strong></div>
+    <div>تهیه و تنظیم: حجت‌الاسلام قادر بریسم</div>
+    <div>
+      <span class="eitaa-badge" style="color:var(--gold-light); font-size:0.95rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true" class="eitaa-icon">
+          <rect x="0" y="0" width="100" height="100" rx="26" ry="26" fill="#EE7A00"/>
+          <path fill="#FFFFFF" d="M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z"/>
+        </svg>
+        <span dir="ltr">@doros_araki</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- ==================== جاوااسکریپت مستقل و ایمن ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+      const toFa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      const EITAA_PATH_D = 'M 100 49.5 C 92 53.5 83 66.5 70.5 79 C 59 89.5 45.5 92.5 33 88 C 17 81.5 10.5 63 13.5 45 C 16.5 27 34 12 58 10.5 C 74 9.5 85.5 18 87 30.5 C 87.5 38 78 44.5 67 49.5 C 55 55 46.5 61 41 69 C 39.5 71 38 71.5 37.5 70 C 38.5 64 41 57 44.5 52.5 C 40.5 50.5 36.5 47.5 33.5 43 C 32.5 41 33.5 38.5 36.5 38.5 C 43 38.5 50 35 51.5 30.5 C 52.5 27.5 48 25 41 26.5 C 32 28.5 26.5 38 26.5 50.5 C 26.5 62.5 32 72 42.5 74.5 C 54 77.5 66 71.5 76.5 60.5 C 84.5 52 91 43 100 40.5 Z';
+
+      const state = {
+        theme: 'sapphire',
+        fontScale: 1,
+        view: 'info',
+        rk: 'r1',
+        th: 'islah',
+        evFilter: 'all',
+        evIdx: 0,
+        zl: 'sabab',
+        qAns: {},
+        qScore: 0,
+        ratio: '4:5',
+        slideIdx: 0,
+        qrImg: null,
+        customDate: '۰۹ - ۱۰ - ۱۴۰۵'
+      };
+
+      let toastTimer = null;
+      function toast(m) {
+        const el = $('#toast'), tx = $('#toastText');
+        if (!el || !tx) return;
+        tx.textContent = m; el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      }
+
+      function safeGet(k, fb) { try { const v = localStorage.getItem(k); return v !== null ? v : fb; } catch (e) { return fb; } }
+      function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+      function rr(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+      }
+
+      function wrapRTL(ctx, text, x, y, maxW, lh) {
+        const ws = String(text).split(' '); let line = '', cy = y;
+        for (let i = 0; i < ws.length; i++) {
+          const t = line ? line + ' ' + ws[i] : ws[i];
+          if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, cy); line = ws[i]; cy += lh; }
+          else line = t;
+        }
+        if (line) { ctx.fillText(line, x, cy); cy += lh; }
+        return cy;
+      }
+
+      function drawEitaaBadgeCanvas(ctx, x, y, size) {
+        ctx.save(); ctx.translate(x, y);
+        ctx.fillStyle = '#EE7A00'; rr(ctx, 0, 0, size, size, size * 0.26); ctx.fill();
+        ctx.scale(size / 100, size / 100);
+        if (typeof Path2D !== 'undefined') { ctx.fillStyle = '#FFFFFF'; ctx.fill(new Path2D(EITAA_PATH_D)); }
+        ctx.restore();
+      }
+
+      function applyTheme(t) {
+        const valid = ['sapphire', 'purple', 'emerald', 'navy'];
+        state.theme = valid.includes(t) ? t : 'sapphire';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        $$('[data-theme-btn]').forEach((b) => b.classList.toggle('active', b.dataset.themeBtn === state.theme));
+        safeSet('uf48_theme', state.theme);
+        if (state.view === 'studio') drawCurrentSlide();
+      }
+
+      function applyFont(s) {
+        const clamped = Math.max(0.85, Math.min(1.25, Number(s) || 1));
+        state.fontScale = clamped;
+        document.documentElement.style.setProperty('--font-scale', String(clamped));
+        safeSet('uf48_font', String(clamped));
+      }
+
+      function switchView(v) {
+        state.view = v;
+        $('#btnViewInfo')?.classList.toggle('active', v === 'info');
+        $('#btnViewStudio')?.classList.toggle('active', v === 'studio');
+        $('#viewInfo')?.classList.toggle('hidden', v !== 'info');
+        $('#viewStudio')?.classList.toggle('hidden', v !== 'studio');
+        $('#subNav')?.classList.toggle('hidden', v !== 'info');
+        if (v === 'studio') { renderSlideList(); drawCurrentSlide(); }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function setupScrollSpy() {
+        window.addEventListener('scroll', () => {
+          const bar = $('#progressBar'); if (!bar) return;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          bar.style.width = (dh > 0 ? (window.scrollY / dh) * 100 : 0) + '%';
+        });
+        const secs = $$('main > section.card-section');
+        if (typeof IntersectionObserver !== 'undefined' && secs.length) {
+          const io = new IntersectionObserver((entries) => {
+            if (state.view !== 'info') return;
+            entries.forEach((en) => {
+              if (en.isIntersecting) {
+                $$('#subNav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === en.target.id));
+              }
+            });
+          }, { rootMargin: '-22% 0px -62% 0px', threshold: 0.01 });
+          secs.forEach((s) => io.observe(s));
+        }
+      }
+
+      /* ---------- بخش ۱: سه رکن استدلال به انعام: ۱۳۱ ---------- */
+      const rkTabs = {
+        r1:
+          '<span class="sec-badge">رکن اول — مراد از «هلاک»</span>' +
+          '<h3>قدر متیقن «هلاک»، عقاب و هلاک اخروی است</h3>' +
+          '<p>به قرینۀ سیاق آیۀ قبل (<span class="ref-pill" style="margin-top:0;">سوره انعام: ۱۳۰</span>): ﴿يَا مَعْشَرَ الْجِنِّ وَالْإِنْسِ أَلَمْ يَأْتِكُمْ رُسُلٌ مِنْكُمْ يَقُصُّونَ عَلَيْكُمْ آيَاتِي وَيُنْذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا﴾، که ناظر به لقای روز قیامت است، آیۀ ۱۳۱ در صدد تعلیل هلاک اخروی است («ذَٰلِكَ لِأَنْ لَمْ يَكُنْ...»). بنابراین، ولو آیه مطلق و اعم از دنیا و آخرت باشد، <strong>قدر متیقن آن هلاک اخروی است</strong> و اشکال اختصاص به عذاب دنیوی (همچون اسراء: ۱۵) بر آن وارد نیست.</p>',
+        r2:
+          '<span class="sec-badge amber">رکن دوم — مراد از «ظلم» و «باء» در «بِظُلْمٍ»</span>' +
+          '<h3>مطلق معصیت + باء سببیت («بِسَبَبِ ظُلْمِهِمْ»)</h3>' +
+          '<p style="margin-bottom:8px;">۱. واژۀ «ظلم» به قرینۀ قضیۀ حقیقیۀ ﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾ (<span class="ref-pill" style="margin-top:0;">طلاق: ۱</span>) ظهور در مطلق مخالفت با اوامر و نواهی الهی و معصیت دارد.<br/>۲. «باء» در «بِظُلْمٍ» <strong>باء تسبیب و سببیت</strong> است (به سبب ظلمی که خود مردم مرتکب شده‌اند)، نه «ظلماً» به معنای نفی ظلم از خدا؛ به سه قرینه: (الف) ظالم نبودن خدا بدیهی است (﴿وَمَا رَبُّكَ بِظَلَّامٍ لِلْعَبِيدِ﴾ — <span class="ref-pill" style="margin-top:0;">فصلت: ۴۶</span>)؛ (ب) آیۀ مشابه ﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ...﴾ (<span class="ref-pill" style="margin-top:0;">نساء: ۱۶۰</span>)؛ (ج) قید ﴿وَأَهْلُهَا غَافِلُونَ﴾ که با نفی ظلم از خدا تناسبی ندارد.</p>',
+        r3:
+          '<span class="sec-badge ok">رکن سوم — مراد از «غفلت» و تقابل با «قَصَّ»</span>' +
+          '<h3>«غَافِلُونَ» = «لَمْ يَصِلْ إِلَيْهِ الْآيَاتُ» (عدم العلم الواصل)</h3>' +
+          '<p>در آیۀ ۱۳۰ فرمود: ﴿يَقُصُّونَ عَلَيْكُمْ آيَاتِي﴾. واژۀ «قَصَّ» در قرآن کریم به معنای <strong>مباشرت در اخبار و وصول بیان متکرر و دنباله‌دار</strong> به مخاطب است؛ مانند: ﴿فَلَمَّا جَاءَهُ وَقَصَّ عَلَيْهِ الْقَصَصَ قَالَ لَا تَخَفْ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ﴾ (<span class="ref-pill" style="margin-top:0;">قصص: ۲۵</span>) و ﴿فَارْتَدَّا عَلَىٰ آثَارِهِمَا قَصَصًا﴾ (<span class="ref-pill" style="margin-top:0;">کهف: ۶۲–۶۴</span>). پس «غَافِلُونَ» در تقابل با «قَصَّ» یعنی بیان به او نرسیده است (عدم البیان الواصل) ◄ <strong>عدم العقاب بلا بیان واصل</strong>.</p>'
+      };
+
+      function renderRK() {
+        const panel = $('#rkPanel'); if (!panel) return;
+        $$('[data-rk]').forEach((b) => b.classList.toggle('active', b.dataset.rk === state.rk));
+        panel.innerHTML = rkTabs[state.rk];
+      }
+
+      /* ---------- بخش ۲: مباحث تفسیری ـ اعتقادی ---------- */
+      const thTabs = {
+        islah:
+          '<span class="sec-badge">۱. معنای قرآنی «إصلاح» و «إفساد»</span>' +
+          '<h3>«إصلاح» = تبعیت از ولیّ الهی (هود: ۱۱۷؛ انعام: ۴۸؛ اعراف: ۵۶)</h3>' +
+          '<p>در آیۀ ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾ (<span class="ref-pill" style="margin-top:0;">هود: ۱۱۷</span>) و ﴿فَمَنْ آمَنَ وَأَصْلَحَ...﴾ (<span class="ref-pill" style="margin-top:0;">انعام: ۴۸</span>) و ﴿وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا﴾ (<span class="ref-pill" style="margin-top:0;">اعراف: ۵۶</span>)، اصلاح به معنای پذیرش نبوت، تبعیت از ولیّ الهی و تن دادن به قانون خداست؛ و افساد یعنی عدم تبعیت از حاکمیت خدا. دو روایت کلیدی کافی این معنا را روشن می‌کنند:</p>' +
+          '<div class="quote-box arabic">«لَأُعَذِّبَنَّ كُلَّ رَعِيَّةٍ فِي الْإِسْلَامِ دَانَتْ بِوَلَايَةِ كُلِّ إِمَامٍ جَائِرٍ لَيْسَ مِنَ اللَّهِ وَإِنْ كَانَتِ الرَّعِيَّةُ فِي أَعْمَالِهَا بَرَّةً تَقِيَّةً، وَلَأَعْفُوَنَّ عَنْ كُلَّ رَعِيَّةٍ فِي الْإِسْلَامِ دَانَتْ بِوَلَايَةِ كُلِّ إِمَامٍ عَادِلٍ مِنَ اللَّهِ وَإِنْ كَانَتِ الرَّعِيَّةُ فِي أَنْفُسِهَا ظَالِمَةً مُسِيئَةً» <div><span class="ref-pill">الکافی، ج ۱، ص ۳۷۶</span></div></div>' +
+          '<p style="margin-top:8px;">و در روایت دیگر (<span class="ref-pill" style="margin-top:0;">الکافی، ج ۱، ص ۴۰۵</span>) دربارۀ خطاهای جزئی پیرو امام عادل: <span class="arabic" style="font-size:1.05em;">«فَلَا يُبَالِي مَنْ أَخَذَ هَاهُنَا وَهَاهُنَا»</span>؛ مهم خط اصلی و جهت‌گیری درست است.</p>',
+        soal:
+          '<span class="sec-badge amber">۲. جمع آیات سؤال در قیامت و معنای «نعیم»</span>' +
+          '<h3>یک سؤال الهی (امامت) و واگذاری حساب تفصیلی به خود امام</h3>' +
+          '<p>در قرآن دو دسته آیه داریم: نفی سؤال از گناهان (﴿وَلَا يُسْأَلُ عَنْ ذُنُوبِهِمُ الْمُجْرِمُونَ﴾ <span class="ref-pill" style="margin-top:0;">قصص: ۷۸</span>؛ <span class="ref-pill" style="margin-top:0;">الرحمن: ۳۹</span>) و اثبات سؤال (<span class="ref-pill" style="margin-top:0;">اعراف: ۶</span>؛ <span class="ref-pill" style="margin-top:0;">صافات: ۲۴</span>). وجه جمع: سؤال الهی یک سؤال است: <strong>«امام تو که بود؟»</strong> (﴿يَوْمَ نَدْعُو كُلَّ أُنَاسٍ بِإِمَامِهِمْ...﴾ — <span class="ref-pill" style="margin-top:0;">اسراء: ۷۱–۷۲</span>؛ «أعمی» یعنی کوری نسبت به امامت) و نیز ﴿ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ﴾ (<span class="ref-pill" style="margin-top:0;">تکاثر: ۸</span>) یعنی نعمت تامّۀ ولایت (<span class="ref-pill" style="margin-top:0;">مائده: ۳</span>). پس از جدایی صف‌ها، حساب تفصیلی به خود امام واگذار می‌شود:</p>' +
+          '<div class="quote-box arabic">«وَفَصْلُ الْخِطَابِ عِنْدَكُمْ... وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ» <div><span class="ref-pill">زیارت جامعۀ کبیره</span></div></div>',
+        shirk:
+          '<span class="sec-badge danger">۳. دو قسم ظلم و فلسفۀ عدم مغفرت «شرک طاعت»</span>' +
+          '<h3>چرا خداوند همۀ گناهان را می‌آمرزد جز شرک؟</h3>' +
+          '<p>تعدی مطلق از حدود الهی (<span class="ref-pill" style="margin-top:0;">طلاق: ۱</span>) ظلم است بر دو قسم: <strong>«ظُلْمٌ يُغْفَرُ»</strong> (﴿إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا﴾ — <span class="ref-pill" style="margin-top:0;">زمر: ۵۳</span>) و <strong>«ظُلْمٌ لَا يُغْفَرُ»</strong> (﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ...﴾ — <span class="ref-pill" style="margin-top:0;">نساء: ۴۸</span>). مراد از شرک، <strong>«شرک طاعت»</strong> (<span class="ref-pill" style="margin-top:0;">یوسف: ۱۰۶</span>) یعنی قرار دادن مُطاعی در برابر خدا و نپذیرفتن امام (نماد اطاعت خدا: <span class="ref-pill" style="margin-top:0;">نساء: ۸۰</span> و حدیث نبوی <span class="arabic" style="font-size:1.05em;">«مَنْ أَطَاعَ عَلِيّاً فَقَدْ أَطَاعَنِي»</span>) است.</p>' +
+          '<div class="box-white" style="margin-top:10px;"><strong>فلسفۀ دقیق عدم مغفرت شرک:</strong> لازمهٔ حاکمیت (<span class="ref-pill" style="margin-top:0;">آل عمران: ۱۸۹</span>؛ <span class="ref-pill" style="margin-top:0;">تغابن: ۱</span>؛ <span class="ref-pill" style="margin-top:0;">فتح: ۱۴</span>: ﴿يَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ﴾) داشتن حق کیفر و حق بخشش («لَهُ أَنْ يُعَذِّبَ وَلَهُ أَلَّا يُعَذِّبَ») است. مشرک برای خدا حق حاکمیت و حق بخشش قائل نیست؛ و وقتی خودِ فرد برای خدا حق بخشش قائل نباشد، بخشیده شدن از سوی خدا معنایی ندارد!</div>'
+      };
+
+      function renderTh() {
+        const panel = $('#thPanel'); if (!panel) return;
+        $$('[data-th]').forEach((b) => b.classList.toggle('active', b.dataset.th === state.th));
+        panel.innerHTML = thTabs[state.th];
+      }
+
+      /* ---------- بخش ۳: نمایشگاه ۱۰ آیه و روایت (همۀ روایات در «» با اعراب کامل) ---------- */
+      const galleryItems = [
+        { kind: 'ayah', kindLabel: 'آیه ۱', tab: '۱. انعام: ۱۳۰–۱۳۱ (محور بحث)', badge: 'آیۀ هفتم برائت و قرینۀ سیاق آن', arabic: '﴿يَا مَعْشَرَ الْجِنِّ وَالْإِنْسِ أَلَمْ يَأْتِكُمْ رُسُلٌ مِنْكُمْ يَقُصُّونَ عَلَيْكُمْ آيَاتِي وَيُنْذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا... * ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾', ref: 'سورۀ انعام، آیات ۱۳۰ و ۱۳۱', note: 'مستند سه رکن استدلال بر برائت شرعیه در سطح اول: هلاک اخروی، باء سببیت در «بِظُلْمٍ»، و تقابل «غَافِلُونَ» با «يَقُصُّونَ عَلَيْكُمْ».' },
+        { kind: 'ayah', kindLabel: 'آیه ۲', tab: '۲. طلاق: ۱ (ظلم = معصیت)', badge: 'قضیۀ حقیقیه در معنای «ظلم»', arabic: '﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾', ref: 'سورۀ طلاق، آیۀ ۱', note: 'اثبات ظهور واژۀ «ظلم» در مطلق مخالفت با اوامر و نواهی الهی (تعدی مطلق، نه مقید به عِلماً).' },
+        { kind: 'ayah', kindLabel: 'آیه ۳', tab: '۳. قصص: ۲۵ و کهف: ۶۴ (معنای قصّ)', badge: 'شواهد مباشرت و وصول در «قَصَّ»', arabic: '﴿فَلَمَّا جَاءَهُ وَقَصَّ عَلَيْهِ الْقَصَصَ قَالَ لَا تَخَفْ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ﴾ — ﴿فَارْتَدَّا عَلَىٰ آثَارِهِمَا قَصَصًا﴾', ref: 'سورۀ قصص: ۲۵ | سورۀ کهف: ۶۲–۶۴', note: '«قصّ علیه» ظهور در مباشرت اخبار و وصول بیان متکرر و دنباله‌دار به مخاطب دارد.' },
+        { kind: 'ayah', kindLabel: 'آیه ۴', tab: '۴. فصلت: ۴۶ و نساء: ۱۶۰ (باء سببیت)', badge: 'قرائن باء سببیت در «بِظُلْمٍ»', arabic: '﴿وَمَا رَبُّكَ بِظَلَّامٍ لِلْعَبِيدِ﴾ — ﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ...﴾', ref: 'سورۀ فصلت: ۴۶ | سورۀ نساء: ۱۶۰', note: 'ظالم نبودن خداوند بدیهی است؛ «بِظُلْمٍ» در انعام: ۱۳۱ و هود: ۱۱۷ به معنای «بسبب ظلمهم» است.' },
+        { kind: 'ayah', kindLabel: 'آیه ۵', tab: '۵. هود: ۱۱۷ و انعام: ۴۸ (إصلاح)', badge: 'معنای قرآنی اصلاح و افساد', arabic: '﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾ — ﴿فَمَنْ آمَنَ وَأَصْلَحَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ﴾', ref: 'هود: ۱۱۷ | انعام: ۴۸ | اعراف: ۵۶', note: 'اصلاح یعنی تبعیت از ولیّ و رهبر الهی و پذیرش حاکمیت قانون خدا.' },
+        { kind: 'ayah', kindLabel: 'آیه ۶', tab: '۶. زمر: ۵۳، نساء: ۴۸ و فتح: ۱۴', badge: 'دو قسم ظلم و حق حاکمیت الهی', arabic: '﴿إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا﴾ — ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ...﴾ — ﴿يَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ﴾', ref: 'زمر: ۵۳ | نساء: ۴۸ و ۸۰ | آل عمران: ۱۸۹ | تغابن: ۱ | فتح: ۱۴', note: 'آمرزش تمام گناهان مشروط به نبود شرک طاعت (پذیرش حاکمیت و حق عفو الهی) است.' },
+        { kind: 'hadith', kindLabel: 'روایت ۱', tab: '۷. حدیث قدسی ولایت (کافی)', badge: 'معیار عذاب و عفو رعیت در اسلام', arabic: '«لَأُعَذِّبَنَّ كُلَّ رَعِيَّةٍ فِي الْإِسْلَامِ دَانَتْ بِوَلَايَةِ كُلِّ إِمَامٍ جَائِرٍ لَيْسَ مِنَ اللَّهِ وَإِنْ كَانَتِ الرَّعِيَّةُ فِي أَعْمَالِهَا بَرَّةً تَقِيَّةً، وَلَأَعْفُوَنَّ عَنْ كُلَّ رَعِيَّةٍ فِي الْإِسْلَامِ دَانَتْ بِوَلَايَةِ كُلِّ إِمَامٍ عَادِلٍ مِنَ اللَّهِ وَإِنْ كَانَتِ الرَّعِيَّةُ فِي أَنْفُسِهَا ظَالِمَةً مُسِيئَةً»', ref: 'الکافی، ج ۱، ص ۳۷۶', note: 'تبیین‌کنندۀ دقیق معنای «بِظُلْمٍ» و «وَأَهْلُهَا مُصْلِحُونَ» در سورۀ هود: ۱۱۷.' },
+        { kind: 'hadith', kindLabel: 'روایت ۲', tab: '۸. روایت خطاهای جزئی (کافی)', badge: 'ملاک خط اصلی و جهت‌گیری درست', arabic: '«فَلَا يُبَالِي مَنْ أَخَذَ هَاهُنَا وَهَاهُنَا»', ref: 'الکافی، ج ۱، ص ۴۰۵', note: 'اگر رعیت از امام عادل تبعیت کند، خداوند به خطاهای جزئی و این‌سو و آن‌سو رفتن‌های او مؤاخذۀ نابودکننده ندارد.' },
+        { kind: 'hadith', kindLabel: 'زیارت', tab: '۹. زیارت جامعۀ کبیره', badge: 'واگذاری حساب تفصیلی به امام (ع)', arabic: '«وَفَصْلُ الْخِطَابِ عِنْدَكُمْ... وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ»', ref: 'زیارت جامعۀ کبیره (در کنار اسراء: ۷۱–۷۲ و تکاثر: ۸)', note: 'توجیه‌کنندۀ جمع آیات نفی سؤال (قصص: ۷۸؛ رحمن: ۳۹) و اثبات سؤال (اعراف: ۶؛ صافات: ۲۴).' },
+        { kind: 'hadith', kindLabel: 'روایت ۳', tab: '۱۰. حدیث نبوی «مَنْ أَطَاعَ عَلِيّاً»', badge: 'امام به عنوان نماد اطاعت الهی', arabic: '«مَنْ أَطَاعَ عَلِيّاً فَقَدْ أَطَاعَنِي»', ref: 'حدیث نبوی (ص) در کنار سورۀ نساء: ۸۰ و یوسف: ۱۰۶', note: 'وجوب اطاعت امام فی‌نفسه نیست بلکه از آن جهت است که اطاعت او عین اطاعت رسول (ص) و خداوند است.' }
+      ];
+
+      function renderGallery() {
+        const tabs = $('#evTabs'), card = $('#evCard');
+        if (!tabs || !card) return;
+        $$('[data-evf]').forEach((b) => b.classList.toggle('active', b.dataset.evf === state.evFilter));
+        const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+        if (state.evIdx >= list.length) state.evIdx = 0;
+        const cur = list[state.evIdx];
+
+        tabs.innerHTML = list.map((it, idx) =>
+          '<button type="button" role="tab" aria-selected="' + (idx === state.evIdx ? 'true' : 'false') + '" class="ev-tab ' + (idx === state.evIdx ? 'active' : '') + '" data-ev="' + idx + '">' +
+            '<span class="ev-kind">' + it.kindLabel + '</span><span>' + it.tab + '</span>' +
+          '</button>'
+        ).join('');
+
+        card.innerHTML =
+          '<div class="ev-card">' +
+            '<div>' +
+              '<div class="ev-card-top"><span class="sec-badge amber" style="margin:0;">' + cur.badge + '</span><span class="ref-pill" style="margin:0;">' + cur.ref + '</span></div>' +
+              '<div class="ev-arabic">' + cur.arabic + '</div>' +
+              '<p class="muted" style="text-align:center; font-size:0.9rem;">' + cur.note + '</p>' +
+            '</div>' +
+            '<div class="ev-nav">' +
+              '<button type="button" id="evPrev" class="btn btn-outline">→ قبلی</button>' +
+              '<span style="font-weight:800; color:var(--heading); font-size:0.84rem;">' + toFa(state.evIdx + 1) + ' از ' + toFa(list.length) + '</span>' +
+              '<button type="button" id="evNext" class="btn btn-outline">بعدی ←</button>' +
+            '</div>' +
+          '</div>';
+
+        tabs.querySelectorAll('[data-ev]').forEach((b) => b.addEventListener('click', () => { state.evIdx = Number(b.dataset.ev); renderGallery(); }));
+        $('#evPrev')?.addEventListener('click', () => { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); });
+        $('#evNext')?.addEventListener('click', () => { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); });
+      }
+
+      /* ---------- بخش ۴: تحلیل‌گر «بِظُلْمٍ» ---------- */
+      const zlMap = {
+        sabab: '<div class="box-ok"><span class="sec-badge ok">تفسیر صحیح و شبه‌نص (مختار استاد) ✔</span><h3>«لَمْ يَكُنْ يُهْلِكُ الْقُرَىٰ بِسَبَبِ ظُلْمٍ ارْتَكَبُوهُ وَأَهْلُهَا غَافِلُونَ»</h3><p>کاملاً هماهنگ با قید «وَأَهْلُهَا غَافِلُونَ»، سیاق آیۀ ۱۳۰، آیۀ نساء: ۱۶۰ (﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا﴾) و آیۀ هود: ۱۱۷؛ و مبنای اثبات «عدم العقاب بلا بیان واصل».</p></div>',
+        khoda: '<div class="box-danger"><span class="sec-badge danger">تفسیر نادرست و ناسازگار با قرائن ✖</span><h3>«لَمْ يَكُنْ مُهْلِكَ الْقُرَىٰ ظُلْماً» (نفی ظلم از خدا)</h3><p>اولاً ظالم نبودن خدا بدیهی و بی‌نیاز از این نفی است (فصلت: ۴۶)؛ ثانیاً با قید «وَأَهْلُهَا غَافِلُونَ» تناسبی ندارد، زیرا خدا چه مردم غافل باشند و چه نباشند هرگز ظلم نمی‌کند!</p></div>'
+      };
+
+      function renderZl() {
+        const out = $('#zlOut'); if (!out) return;
+        $$('[data-zl]').forEach((b) => b.classList.toggle('active', b.dataset.zl === state.zl));
+        out.innerHTML = zlMap[state.zl];
+      }
+
+      /* ---------- بخش ۵: آزمونک ۸ پرسشی ---------- */
+      const quizData = [
+        { q: '۱. چرا در آیۀ انعام: ۱۳۱ (﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾) اشکال اختصاص به عذاب دنیوی وارد نیست؟', opts: ['زیرا به قرینۀ آیۀ قبل (انعام: ۱۳۰: ﴿لِقَاءَ يَوْمِكُمْ هَٰذَا﴾) قدر متیقن آن هلاک و عقاب اخروی است', 'زیرا کلمۀ «قری» فقط به معنای دوزخ است', 'زیرا در دنیا هیچ عذابی وجود ندارد', 'زیرا آیه مکی نیست'], c: 0, exp: 'در آیۀ ۱۳۰ سخن از روز قیامت است و آیۀ ۱۳۱ در صدد تعلیل همان هلاک اخروی است.' },
+        { q: '۲. کدام آیۀ شریفه شاهد ظهور «ظلم» در مطلق مخالفت با اوامر و نواهی الهی و معصیت است؟', opts: ['﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾ (طلاق: ۱)', '﴿آتِنَا غَدَاءَنَا﴾ (کهف: ۶۲)', '﴿قُلْ لَا أَجِدُ...﴾ (انعام: ۱۴۵)', '﴿لَا يُكَلِّفُ اللَّهُ نَفْسًا...﴾ (طلاق: ۷)'], c: 0, exp: 'قضیۀ حقیقیۀ طلاق: ۱ نشان می‌دهد هر تعدی مطلق از حدود الهی، ظلم (لااقل ظلم به نفس) است.' },
+        { q: '۳. دلیل ردّ تفسیر «بِظُلْمٍ» به معنای نفی ظلم از ساحت خدا («ظلماً») و اثبات «باء سببیت» چیست؟', opts: ['ظالم نبودن خدا بدیهی است (فصلت: ۴۶)، با قید «وَأَهْلُهَا غَافِلُونَ» تناسب ندارد، و آیۀ نساء: ۱۶۰ (﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا﴾) مؤید باء سببیت است', 'در زبان عربی «باء» هرگز معنای حال نمی‌دهد', 'فقط به دلیل اجماع نحویین', 'زیرا قید «غافلون» به معنای ظالمون است'], c: 0, exp: 'چه اهل قریه‌ها غافل باشند و چه نباشند، خدا هرگز ظلم نمی‌کند؛ پس مراد «بسبب ظلمهم» است.' },
+        { q: '۴. چرا «غَافِلُونَ» در انعام: ۱۳۱ بر «عدم العلم الواصل / عدم البیان الواصل» دلالت دارد؟', opts: ['به قرینۀ تقابل با تعبیر ﴿يَقُصُّونَ عَلَيْكُمْ آيَاتِي﴾ در آیۀ ۱۳۰؛ زیرا «قَصَّ» در قرآن (قصص: ۲۵؛ کهف: ۶۴) به معنای مباشرت در اخبار و وصول بیان به مخاطب است', 'زیرا غفلت در لغت فقط به معنای خواب است', 'زیرا آیۀ ۱۳۰ هیچ ارتباطی با ۱۳۱ ندارد', 'زیرا «قصّ» به معنای صدور بیان بدون وصول است'], c: 0, exp: 'غافل در مقابل «قصّ علیه الآیات» یعنی «لم یصل إلیه الآیات».' },
+        { q: '۵. معنای قرآنی «إصلاح» در آیۀ ﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾ (هود: ۱۱۷) به استشهاد حدیث قدسی کافی (ج ۱، ص ۳۷۶) چیست؟', opts: ['تبعیت از ولیّ و امام الهی و پذیرش حاکمیت قانون خدا', 'نداشتن هیچ‌گونه خطای جزئی در تمام عمر', 'تنها عمران و آبادانی کشاورزی', 'عزلت‌نشینی از جامعه'], c: 0, exp: 'حدیث قدسی کافی (ج ۱، ص ۳۷۶) و انعام: ۴۸ و اعراف: ۵۶ روشن می‌کنند اصلاح یعنی تبعیت از ولیّ الهی.' },
+        { q: '۶. وجه جمع میان آیات نفی سؤال در قیامت (قصص: ۷۸؛ رحمن: ۳۹) و اثبات سؤال (اعراف: ۶؛ صافات: ۲۴) چیست؟', opts: ['سؤال الهی یک سؤال است: «امام تو که بود؟» (اسراء: ۷۱–۷۲؛ تکاثر: ۸ = نعمت ولایت) و پس از جدایی صف‌ها حساب تفصیلی به خود امام واگذار می‌شود (زیارت جامعه)', 'آیات نفی سؤال نسخ شده‌اند', 'در قیامت اصلاً هیچ سؤالی نیست', 'فقط از ملائکه سؤال می‌شود'], c: 0, exp: '«وَفَصْلُ الْخِطَابِ عِنْدَكُمْ... وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ».' },
+        { q: '۷. مراد از «ظُلْمٌ لَا يُغْفَرُ» در جمع میان زمر: ۵۳ و نساء: ۴۸ چیست؟', opts: ['«شرک طاعت» (یوسف: ۱۰۶) یعنی قرار دادن مطاعی در برابر خدا و نپذیرفتن امام الهی', 'همۀ گناهان کبیره', 'خطاهای جزئی پیروان امام عادل', 'فراموشی در نماز'], c: 0, exp: 'امام نماد اطاعت خداست (نساء: ۸۰ و حدیث نبوی «مَنْ أَطَاعَ عَلِيّاً فَقَدْ أَطَاعَنِي»).' },
+        { q: '۸. فلسفۀ دقیق اینکه خداوند شرک را نمی‌آمرزد (﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ﴾) در بیان استاد چیست؟', opts: ['حق کیفر و حق بخشش از مختصات حاکم است («لَهُ الْمُلْكُ» — فتح: ۱۴)؛ مشرک برای خدا حق حاکمیت و حق بخشش قائل نیست، پس بخشیده شدن او معنا ندارد', 'زیرا رحمت الهی محدود است', 'زیرا شرک هیچ ارتباطی به حاکمیت ندارد', 'فقط یک حکم تعبدی بی‌توجیه است'], c: 0, exp: 'وقتی خودِ فرد برای خدا حق بخشش قائل نباشد، دیگر بخشیده شدن از سوی خدا معنایی ندارد.' }
+      ];
+
+      function renderQuiz() {
+        const grid = $('#quizContainer'), sc = $('#quizScore'), sum = $('#quizSummary');
+        if (!grid || !sc || !sum) return;
+        sc.textContent = 'امتیاز: ' + toFa(state.qScore) + ' از ۸';
+        grid.innerHTML = quizData.map((it, i) => {
+          const p = state.qAns[i], done = p !== undefined, ok = done && p === it.c;
+          return '<div class="box-soft"><div style="font-weight:800; color:#0F172A; margin-bottom:10px;">' + it.q + '</div><div style="display:flex; flex-direction:column; gap:7px;">' +
+            it.opts.map((o, oi) => '<button type="button" class="quiz-opt ' + (done ? (oi === it.c ? 'correct' : (oi === p ? 'wrong' : '')) : '') + '" ' + (done ? 'disabled' : '') + ' data-q="' + i + ':' + oi + '">' + o + '</button>').join('') +
+            '</div>' + (done ? '<div class="' + (ok ? 'box-ok' : 'box-danger') + '" style="margin-top:10px; padding:10px 12px; font-size:0.83rem;"><strong>' + (ok ? 'صحیح!' : 'نادرست.') + '</strong> ' + it.exp + '</div>' : '') + '</div>';
+        }).join('');
+        grid.querySelectorAll('[data-q]').forEach((b) => b.addEventListener('click', () => {
+          const [qi, oi] = b.dataset.q.split(':').map(Number);
+          if (state.qAns[qi] !== undefined) return;
+          state.qAns[qi] = oi; if (oi === quizData[qi].c) state.qScore++;
+          renderQuiz();
+        }));
+        if (Object.keys(state.qAns).length === quizData.length) {
+          const msg = state.qScore >= 7 ? 'عالی! تسلط کامل بر تمامی مباحث جلسه ۴۸ دارید.' : (state.qScore >= 5 ? 'خوب! مرور بخش‌های تفصیلی تسلط شما را کامل‌تر می‌کند.' : 'پیشنهاد می‌شود بخش‌های ۱ تا ۴ را دوباره مرور نمایید.');
+          sum.innerHTML = '<strong>کارنامۀ نهایی:</strong> امتیاز شما <strong>' + toFa(state.qScore) + ' از ۸</strong> — ' + msg;
+          sum.classList.remove('hidden');
+        } else sum.classList.add('hidden');
+      }
+
+      /* ---------- استودیوی ۸ اسلایده آفلاین ---------- */
+      const slides = [
+        { b: 'اسلاید ۱ — جلد', t: 'آیۀ هفتم برائت (انعام: ۱۳۱): عدم العقاب بلا بیان واصل', pts: ['درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۸', 'بازگشت کوتاه به ادلۀ قرآنی و تقریب سه‌رکنی برای اثبات برائت در سطح اول', 'تاریخ: ۰۹ - ۱۰ - ۱۴۰۵ | تهیه و تنظیم: حجت‌الاسلام قادر بریسم'], q: '﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾ (انعام: ۱۳۱)' },
+        { b: 'اسلاید ۲ — رکن ۱ (هلاک)', t: 'قدر متیقن «هلاک» در انعام: ۱۳۱، هلاک اخروی است', pts: ['به قرینۀ سیاق آیۀ قبل (انعام: ۱۳۰): ﴿...وَيُنْذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا﴾ (روز قیامت).', '«ذَٰلِكَ أَنْ لَمْ يَكُنْ» با تقدیر لام («لِأَنْ لَمْ يَكُنْ») در صدد تعلیل هلاک اخروی است.', 'لذا اشکال اختصاص به عذاب دنیوی (همچون اسراء: ۱۵) بر این آیه وارد نیست.'], q: '﴿...يَقُصُّونَ عَلَيْكُمْ آيَاتِي وَيُنْذِرُونَكُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا﴾ (انعام: ۱۳۰)' },
+        { b: 'اسلاید ۳ — رکن ۲ (بِظُلْمٍ)', t: 'ظهور «ظلم» در معصیت و «باء سببیت» در بِظُلْمٍ', pts: ['«ظلم» به قرینۀ قضیۀ حقیقیۀ طلاق: ۱ (﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾) = مطلق معصیت.', '«باء» در «بِظُلْمٍ» باء سببیت («بسبب ظلمهم») است، نه نفی ظلم از خدا (فصلت: ۴۶).', 'قرائن: آیۀ نساء: ۱۶۰ (﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا﴾) و قید ﴿وَأَهْلُهَا غَافِلُونَ﴾.'], q: '﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾ (طلاق: ۱)' },
+        { b: 'اسلاید ۴ — رکن ۳ (غَافِلُونَ)', t: 'تقابل «غَافِلُونَ» با «يَقُصُّونَ عَلَيْكُمْ» ◄ عدم العلم الواصل', pts: ['«قَصَّ» در قرآن (قصص: ۲۵؛ کهف: ۶۲–۶۴) به معنای مباشرت در اخبار و وصول بیان متکرر است.', '«غَافِلُونَ» در تقابل با «قَصَّ» یعنی «لَمْ يُقَصَّ عَلَيْهِ الْآيَاتُ» = «لَمْ يَصِلْ إِلَيْهِ الْآيَاتُ».', 'حاصل سه رکن: اثبات «عدم العقاب بلا بیان واصل» و اصل برائت در سطح اول.'], q: '﴿فَلَمَّا جَاءَهُ وَقَصَّ عَلَيْهِ الْقَصَصَ...﴾ (قصص: ۲۵)' },
+        { b: 'اسلاید ۵ — معنای «إصلاح»', t: 'إصلاح = تبعیت از ولیّ الهی (هود: ۱۱۷ و کافی)', pts: ['در هود: ۱۱۷، انعام: ۴۸ و اعراف: ۵۶، «إصلاح» یعنی تبعیت از رهبر الهی و قانون خدا.', 'حدیث قدسی (کافی، ج ۱، ص ۳۷۶): «لَأُعَذِّبَنَّ كُلَّ رَعِيَّةٍ... دَانَتْ بِوَلَايَةِ كُلِّ إِمَامٍ جَائِرٍ... وَلَأَعْفُوَنَّ...».', 'و در خطاهای جزئی پیرو امام عادل (کافی، ج ۱، ص ۴۰۵): «فَلَا يُبَالِي مَنْ أَخَذَ هَاهُنَا وَهَاهُنَا».'], q: '﴿وَمَا كَانَ رَبُّكَ لِيُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا مُصْلِحُونَ﴾ (هود: ۱۱۷)' },
+        { b: 'اسلاید ۶ — سؤال قیامت', t: 'جمع آیات نفی و اثبات سؤال و معنای «نعیم»', pts: ['جمع قصص: ۷۸ و رحمن: ۳۹ با اعراف: ۶ و صافات: ۲۴: یک سؤال الهی = «امام تو که بود؟» (اسراء: ۷۱–۷۲).', '﴿ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ﴾ (تکاثر: ۸) = نعمت تامّۀ ولایت (مائده: ۳).', 'زیارت جامعه: «وَفَصْلُ الْخِطَابِ عِنْدَكُمْ... وَإِيَابُ الْخَلْقِ إِلَيْكُمْ وَحِسَابُهُمْ عَلَيْكُمْ».'], q: '﴿يَوْمَ نَدْعُو كُلَّ أُنَاسٍ بِإِمَامِهِمْ...﴾ (اسراء: ۷۱)' },
+        { b: 'اسلاید ۷ — فلسفۀ عدم مغفرت شرک', t: 'دو قسم ظلم (یُغفر و لا یُغفر) و «شرک طاعت»', pts: ['جمع زمر: ۵۳ و نساء: ۴۸: همۀ گناهان آمرزیده می‌شود مشروط به نبود «شرک طاعت» (یوسف: ۱۰۶).', 'امام نماد اطاعت خداست: نساء: ۸۰ و حدیث نبوی «مَنْ أَطَاعَ عَلِيّاً فَقَدْ أَطَاعَنِي».', 'فلسفه: حق بخشش از مختصات حاکم است (فتح: ۱۴)؛ مشرک منکر حق بخشش خداست، پس آمرزشش بی‌معناست!'], q: '﴿يَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ﴾ (فتح: ۱۴)' },
+        { b: 'اسلاید ۸ — منابع دقیق', t: 'فهرست آیات و روایات جلسۀ ۴۸ اصول فقه', pts: ['آیات: انعام (۴۸، ۱۳۰، ۱۳۱) | طلاق (۱) | قصص (۲۵، ۷۸) | کهف (۶۲–۶۴) | هود (۱۱۷) | زمر (۵۳) | نساء (۴۸، ۸۰، ۱۶۰).', 'روایات: الکافی (ج ۱، ص ۳۷۶ و ص ۴۰۵) | زیارت جامعۀ کبیره | «مَنْ أَطَاعَ عَلِيّاً فَقَدْ أَطَاعَنِي».', 'تاریخ: ۰۹ - ۱۰ - ۱۴۰۵ | تهیه و تنظیم: حجت‌الاسلام قادر بریسم.'], q: 'کانال رسمی دروس خارج آیت‌الله اراکی @doros_araki' }
+      ];
+
+      function renderSlideList() {
+        const box = $('#slideList'); if (!box) return;
+        box.innerHTML = slides.map((s, i) => '<button type="button" class="slide-list-btn ' + (i === state.slideIdx ? 'active' : '') + '" data-sl="' + i + '">' + s.b + '</button>').join('');
+        box.querySelectorAll('[data-sl]').forEach((b) => b.addEventListener('click', () => { state.slideIdx = Number(b.dataset.sl); renderSlideList(); drawCurrentSlide(); }));
+      }
+
+      function drawSlide(idx) {
+        const cv = $('#slideCanvas'); if (!cv) return;
+        const ctx = cv.getContext('2d'), W = 1080, H = state.ratio === '4:5' ? 1350 : 1920;
+        cv.width = W; cv.height = H;
+        const cs = getComputedStyle(document.documentElement);
+        const d1 = cs.getPropertyValue('--dark-1').trim(), d2 = cs.getPropertyValue('--dark-2').trim(), gold = cs.getPropertyValue('--gold').trim(), goldL = cs.getPropertyValue('--gold-light').trim(), soft = cs.getPropertyValue('--soft-bg').trim(), hd = cs.getPropertyValue('--heading').trim();
+        const ui = '"Vazirmatn", Tahoma, sans-serif', ar = '"Amiri", Tahoma, serif', sl = slides[idx], pad = 74;
+
+        const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, d1); g.addColorStop(1, d2);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = gold; ctx.lineWidth = 6; rr(ctx, 28, 28, W - 56, H - 56, 30); ctx.stroke();
+
+        ctx.direction = 'rtl'; ctx.fillStyle = goldL; ctx.font = '800 25px ' + ui; ctx.textAlign = 'right'; ctx.fillText(sl.b, W - pad, 98);
+        ctx.textAlign = 'left'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(toFa(idx + 1) + ' / ۸', pad, 98);
+
+        ctx.fillStyle = '#FFFBEB'; rr(ctx, pad, 122, W - pad * 2, 50, 12); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = '#0F172A'; ctx.font = '800 22px ' + ui; ctx.textAlign = 'center'; ctx.fillText('تهیه و تنظیم: حجت‌الاسلام قادر بریسم', W / 2, 155);
+
+        ctx.textAlign = 'right'; ctx.fillStyle = '#FFFFFF'; ctx.font = '900 ' + (state.ratio === '4:5' ? 40 : 46) + 'px ' + ui;
+        let y = wrapRTL(ctx, sl.t, W - pad, 236, W - pad * 2, state.ratio === '4:5' ? 60 : 70) + 18;
+
+        const ptSize = state.ratio === '4:5' ? 28 : 33, ptLH = state.ratio === '4:5' ? 46 : 54;
+        sl.pts.forEach((p) => {
+          ctx.font = '700 ' + ptSize + 'px ' + ui;
+          const ws = p.split(' '); let line = '', lines = 1;
+          ws.forEach((w) => { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > W - pad * 2 - 70 && line) { lines++; line = w; } else line = t; });
+          const boxH = lines * ptLH + 34;
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, y, W - pad * 2, boxH, 16); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = d1; ctx.beginPath(); ctx.arc(W - pad - 24, y + 34, 7, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0F172A'; wrapRTL(ctx, p, W - pad - 46, y + 46, W - pad * 2 - 70, ptLH);
+          y += boxH + (state.ratio === '4:5' ? 22 : 30);
+        });
+
+        const hasQR = Boolean(state.qrImg), qY = H - 280, qW = hasQR ? (W - pad * 2 - 156) : (W - pad * 2), qX = hasQR ? (pad + 156) : pad;
+        ctx.fillStyle = soft; rr(ctx, qX, qY, qW, 120, 16); ctx.fill();
+        ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = hd; ctx.font = '700 25px ' + ar; ctx.textAlign = 'center'; wrapRTL(ctx, sl.q, qX + qW / 2, qY + 54, qW - 44, 42);
+        if (hasQR) {
+          ctx.fillStyle = '#FFFFFF'; rr(ctx, pad, qY - 9, 138, 138, 14); ctx.fill();
+          ctx.strokeStyle = gold; ctx.lineWidth = 2; ctx.stroke(); ctx.drawImage(state.qrImg, pad + 8, qY - 1, 122, 122);
+        }
+
+        ctx.strokeStyle = 'rgba(253,230,138,0.52)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(pad, H - 114); ctx.lineTo(W - pad, H - 114); ctx.stroke();
+        ctx.fillStyle = goldL; ctx.font = '800 21px ' + ui; ctx.textAlign = 'right';
+        ctx.fillText('اصول فقه — جلسه ۴۸ | ' + (state.customDate.trim() || '۰۹ - ۱۰ - ۱۴۰۵'), W - pad, H - 70);
+
+        const hTxt = '@doros_araki'; ctx.font = '800 22px ' + ui; const hW = ctx.measureText(hTxt).width;
+        drawEitaaBadgeCanvas(ctx, pad + hW + 10, H - 90, 28);
+        ctx.save(); ctx.direction = 'ltr'; ctx.textAlign = 'left'; ctx.fillStyle = goldL; ctx.fillText(hTxt, pad, H - 70); ctx.restore();
+      }
+      function drawCurrentSlide() { drawSlide(state.slideIdx); }
+
+      function buildCaption() {
+        const ta = $('#captionArea'); if (!ta) return;
+        ta.value = [
+          'درس خارج اصول فقه آیت‌الله اراکی (دامت برکاته) — جلسه ۴۸',
+          'تاریخ: ' + (state.customDate.trim() || '۰۹ - ۱۰ - ۱۴۰۵'),
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '',
+          'موضوع: آیۀ هفتم برائت شرعیه ﴿ذَٰلِكَ أَنْ لَمْ يَكُنْ رَبُّكَ مُهْلِكَ الْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَافِلُونَ﴾ (سوره انعام: ۱۳۱)',
+          '',
+          'محورهای کلیدی جلسه:',
+          '۱. استدلال سه‌رکنی برای اثبات برائت در سطح اول: (۱) هلاک اخروی (قرینۀ انعام: ۱۳۰)؛ (۲) ظلم به معنای مطلق معصیت (طلاق: ۱) و باء سببیت (فصلت: ۴۶؛ نساء: ۱۶۰)؛ (۳) غفلت در تقابل با «يَقُصُّونَ عَلَيْكُمْ» (قصص: ۲۵؛ کهف: ۶۴) ◄ عدم العقاب بلا بیان واصل.',
+          '۲. معنای قرآنی «إصلاح» (هود: ۱۱۷؛ انعام: ۴۸؛ اعراف: ۵۶) به استشهاد حدیث قدسی کافی (ج ۱، ص ۳۷۶) و روایت خطاهای جزئی (ج ۱، ص ۴۰۵).',
+          '۳. جمع آیات سؤال قیامت (اسراء: ۷۱–۷۲؛ تکاثر: ۸؛ زیارت جامعه) و فلسفۀ عدم مغفرت «شرک طاعت» (زمر: ۵۳؛ نساء: ۴۸؛ فتح: ۱۴).',
+          '',
+          'کانال رسمی ایتا: \u200E@doros_araki\u200E',
+          'تهیه و تنظیم: حجت‌الاسلام قادر بریسم',
+          '#اصول_فقه #آیت_الله_اراکی #اصل_برائت #برائت_شرعیه #سوره_انعام #جلسه_۴۸'
+        ].join('\n');
+      }
+
+      function init() {
+        try {
+          applyTheme(safeGet('uf48_theme', 'sapphire'));
+          applyFont(parseFloat(safeGet('uf48_font', '1')));
+
+          $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeBtn)));
+          $('#fontDec')?.addEventListener('click', () => applyFont(state.fontScale - 0.08));
+          $('#fontReset')?.addEventListener('click', () => applyFont(1));
+          $('#fontInc')?.addEventListener('click', () => applyFont(state.fontScale + 0.08));
+          $('#btnViewInfo')?.addEventListener('click', () => switchView('info'));
+          $('#btnViewStudio')?.addEventListener('click', () => switchView('studio'));
+
+          setupScrollSpy();
+
+          $$('[data-rk]').forEach((b) => b.addEventListener('click', () => { state.rk = b.dataset.rk; renderRK(); }));
+          renderRK();
+
+          $$('[data-th]').forEach((b) => b.addEventListener('click', () => { state.th = b.dataset.th; renderTh(); }));
+          renderTh();
+
+          $$('[data-evf]').forEach((b) => b.addEventListener('click', () => { state.evFilter = b.dataset.evf; state.evIdx = 0; renderGallery(); }));
+          renderGallery();
+          $('#evGallery')?.addEventListener('keydown', (e) => {
+            const list = galleryItems.filter((it) => state.evFilter === 'all' || it.kind === state.evFilter);
+            if (!list.length) return;
+            if (e.key === 'ArrowLeft') { state.evIdx = (state.evIdx + 1) % list.length; renderGallery(); }
+            else if (e.key === 'ArrowRight') { state.evIdx = (state.evIdx + list.length - 1) % list.length; renderGallery(); }
+          });
+
+          $$('[data-zl]').forEach((b) => b.addEventListener('click', () => { state.zl = b.dataset.zl; renderZl(); }));
+          renderZl();
+
+          renderQuiz();
+          $('#quizResetBtn')?.addEventListener('click', () => { state.qAns = {}; state.qScore = 0; renderQuiz(); toast('آزمونک بازنشانی شد.'); });
+
+          buildCaption();
+          $('#studioDateInput')?.addEventListener('input', (e) => { state.customDate = e.target.value; buildCaption(); if (state.view === 'studio') drawCurrentSlide(); });
+          $('#ratio45')?.addEventListener('click', () => {
+            state.ratio = '4:5';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r45) r45.className = 'btn btn-primary';
+            if (r916) r916.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#ratio916')?.addEventListener('click', () => {
+            state.ratio = '9:16';
+            const r45 = $('#ratio45'), r916 = $('#ratio916');
+            if (r916) r916.className = 'btn btn-primary';
+            if (r45) r45.className = 'btn btn-outline';
+            drawCurrentSlide();
+          });
+          $('#qrInput')?.addEventListener('change', (e) => {
+            const f = e.target.files && e.target.files[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = (ev) => {
+              const im = new Image();
+              im.onload = () => {
+                state.qrImg = im;
+                const st = $('#qrStatus'); if (st) st.textContent = 'QR Code بارگذاری شد: ' + f.name;
+                $('#qrClearBtn')?.classList.remove('hidden');
+                drawCurrentSlide();
+              };
+              im.src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+          });
+          $('#qrClearBtn')?.addEventListener('click', () => {
+            state.qrImg = null;
+            const inp = $('#qrInput'); if (inp) inp.value = '';
+            const st = $('#qrStatus'); if (st) st.textContent = 'درج نشده (اختیاری)';
+            $('#qrClearBtn')?.classList.add('hidden');
+            drawCurrentSlide();
+          });
+          $('#dlCurrentBtn')?.addEventListener('click', () => {
+            drawSlide(state.slideIdx);
+            const a = document.createElement('a');
+            a.download = 'usul-fiqh-s48-slide-0' + (state.slideIdx + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+            a.href = $('#slideCanvas').toDataURL('image/png');
+            a.click();
+            toast('اسلاید ' + toFa(state.slideIdx + 1) + ' دانلود شد.');
+          });
+          $('#dlAllBtn')?.addEventListener('click', () => {
+            slides.forEach((s, i) => setTimeout(() => {
+              drawSlide(i);
+              const a = document.createElement('a');
+              a.download = 'usul-fiqh-s48-slide-0' + (i + 1) + '-' + state.ratio.replace(':', 'x') + '.png';
+              a.href = $('#slideCanvas').toDataURL('image/png');
+              a.click();
+              if (i === slides.length - 1) setTimeout(drawCurrentSlide, 280);
+            }, i * 380));
+            toast('در حال دانلود یک‌به‌یک هر ۸ اسلاید...');
+          });
+          $('#copyCapBtn')?.addEventListener('click', () => {
+            const ta = $('#captionArea'); if (!ta) return;
+            ta.select();
+            try { document.execCommand('copy'); toast('کپشن کانال کپی شد.'); } catch (e) { toast('امکان کپی خودکار وجود نداشت.'); }
+          });
+        } catch (err) {
+          console.error('Init error:', err);
+          toast('خطایی در راه‌اندازی رخ داد.');
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>
